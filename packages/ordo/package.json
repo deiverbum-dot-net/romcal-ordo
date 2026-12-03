@@ -1,0 +1,14 @@
+{
+  "name": "@deiverbum/ordo",
+  "version": "0.1.0",
+  "description": "Companion to romcal: Mass readings (Ordo Lectionum Missae) and Liturgy of the Hours references for each liturgical day. References only, no texts.",
+  "license": "MIT AND CC0-1.0",
+  "type": "module",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }, "./data/*": "./data/*" },
+  "files": ["dist", "data", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc -p .", "test": "node --test test/*.test.mjs" },
+  "engines": { "node": ">=22" },
+  "peerDependencies": { "romcal": ">=3.0.0-dev.145" },
+  "peerDependenciesMeta": { "romcal": { "optional": true } },
+  "devDependencies": { "typescript": "^5.7.0" }
+}

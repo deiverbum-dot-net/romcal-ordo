@@ -1,0 +1,19 @@
+# Data format
+
+All files are in `packages/ordo/data`.
+
+| File | Key → value |
+|---|---|
+| `lectionary.json` | number in the *Ordo Lectionum Missae* → readings (`slot`, `ref`, `short`, `alt`, `year`…) |
+| `lectionary.meta.json` | number → what the Mass is for, links |
+| `hours.json` | Latin key → `{ volume, page, hours }` |
+| `sanctoral.json` | romcal id → its Mass and office |
+| `hymns.json` | id → `incipit`, `uses`, `stanzas`, `doxology`, `variableStanzas` |
+| `patristic.json` | id → `author`, `source`, `incipit`, `uses` |
+| `antiphons.vulgate.json` | address → antiphon found word for word in the Vulgate |
+
+An address is `key|hour|index`. Psalms are numbered as in the Vulgate; `psalmHebrew` converts.
+Keys: `adventus/1/feria-2`, `per-annum/19/feria-3`, `sancti/4/08-11`, `commune/4/virginum`, `psalterium/4/3/feria-3`.
+
+`verified: false` marks a reading that could not be checked twice.
+More detail, in French: [fr/DONNEES.md](fr/DONNEES.md).

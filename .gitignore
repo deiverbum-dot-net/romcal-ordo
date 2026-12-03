@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# Raw text read from copyrighted books: never publish
+data-src/*.json
+data-src/*.txt
+*.texts*.json
+private/
