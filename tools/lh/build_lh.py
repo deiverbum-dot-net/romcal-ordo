@@ -498,7 +498,11 @@ for k, o in texts.items():
                 st = new
             if st or bd: bodies[f"{k}|{hn}|{i}"] = dict(type=e["type"], incipit=e.get("incipit"), author=e.get("author"), source=e.get("source"), title=e.get("title"), **({"stanzas": st} if st else {"paragraphs": bd}))
 if len(sys.argv) > 4: json.dump(bodies, open(sys.argv[4], "w"), ensure_ascii=False, indent=0)
-json.dump(refs, open(sys.argv[2], "w"), ensure_ascii=False, separators=(",", ":"))
-json.dump(texts, open(sys.argv[3], "w"), ensure_ascii=False, separators=(",", ":"))
+def dump(d, path):
+    """One entry per line: easy to read, small Git diffs."""
+    J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+    with open(path, "w", encoding="utf8") as f: f.write("{\n" + ",\n".join(J(k) + ":" + J(v) for k, v in d.items()) + "\n}\n")
+dump(refs, sys.argv[2])
+dump(texts, sys.argv[3])
 print(len(refs), "offices ;", dict(stat)); print("ignorés", skipped); print("à voir", len(odd))
 for o in odd: print("  ", str(o)[:170])

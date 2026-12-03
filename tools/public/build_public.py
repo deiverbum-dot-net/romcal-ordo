@@ -36,6 +36,10 @@ for k in [k for k, d in hy.items() if "stanzas" not in d]:
     c = own if len(own) == 1 else c
     if len(c) == 1: hy[c[0]]["uses"] += hy.pop(k)["uses"]
 for k in [k for k, d in hy.items() if re.match(r"(?i)(ante |pro |feria |dominica |ut ad|ii\b)", d["incipit"])]: print("not a hymn:", hy.pop(k)["incipit"])
-def w(f, d): json.dump(d, open(f"{out}/{f}", "w"), ensure_ascii=False, separators=(",", ":"))
+def dump(d, path):
+    """One entry per line: easy to read, small Git diffs."""
+    J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+    with open(path, "w", encoding="utf8") as f: f.write("{\n" + ",\n".join(J(k) + ":" + J(v) for k, v in d.items()) + "\n}\n")
+def w(f, d): dump(d, f"{out}/{f}")
 w("hymns.json", dict(sorted(hy.items()))); w("patristic.json", dict(sorted(pa.items()))); w("antiphons.vulgate.json", an)
 print("hymns", len(hy), "with doxology", sum(bool(d.get("doxology")) for d in hy.values()), "| patristic", len(pa), "| antiphons", len(an), "distinct", len(set(an.values())))

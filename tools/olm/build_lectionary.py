@@ -179,6 +179,10 @@ for n, L in out.items():
 out["mater-ecclesiae"] = [dict(slot="lectio-1", ref="Gen 3, 9-15. 20"), dict(slot="lectio-1", ref="Act 1, 12-14", alt=True), dict(slot="psalmus", ref="Ps 86, 1-2. 3 et 5. 6-7"), dict(slot="evangelium", ref="Io 19, 25-34")]
 for n, L in out.items():
     if any("slot" not in e for e in L): print("sans nature", n, [e for e in L if "slot" not in e][:2])
-json.dump(meta, open(os.path.join(os.path.dirname(sys.argv[5]), "lectionary.meta.json"), "w"), ensure_ascii=False, separators=(",", ":"))
-json.dump(dict(sorted(out.items(), key=lambda kv: (int((re.match(r"\d+", kv[0]) or ["9999"])[0]), kv[0]))), open(sys.argv[5], "w"), ensure_ascii=False, separators=(",", ":"))
+def dump(d, path):
+    """One entry per line: easy to read, small Git diffs."""
+    J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+    with open(path, "w", encoding="utf8") as f: f.write("{\n" + ",\n".join(J(k) + ":" + J(v) for k, v in d.items()) + "\n}\n")
+dump(meta, os.path.join(os.path.dirname(sys.argv[5]), "lectionary.meta.json"))
+dump(dict(sorted(out.items(), key=lambda kv: (int((re.match(r"\d+", kv[0]) or ["9999"])[0]), kv[0]))), sys.argv[5])
 print("corrections", used, "| communs repris", diff, "| contrôles", dict(stat), "| refs hors NV", bad, "| formulaires", len(out))

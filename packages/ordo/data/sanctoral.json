@@ -1,899 +1,223 @@
 {
-"basil_the_great_and_gregory_nazianzen_bishops": {
-"mass": "510",
-"hours": "01-02"
-},
-"most_holy_name_of_jesus": {
-"mass": "510bis",
-"hours": "01-03"
-},
-"raymond_of_penyafort_priest": {
-"mass": "511",
-"hours": "01-07"
-},
-"hilary_of_poitiers_bishop": {
-"mass": "512",
-"hours": "01-13"
-},
-"anthony_of_egypt_abbot": {
-"mass": "513",
-"hours": "01-17"
-},
-"fabian_i_pope": {
-"mass": "514",
-"hours": "01-20"
-},
-"sebastian_of_milan_martyr": {
-"mass": "515",
-"hours": "01-20/2"
-},
-"agnes_of_rome_virgin": {
-"mass": "516",
-"hours": "01-21"
-},
-"vincent_of_saragossa_deacon": {
-"mass": "517",
-"hours": "01-22"
-},
-"francis_de_sales_bishop": {
-"mass": "518",
-"hours": "01-24"
-},
-"conversion_of_saint_paul_the_apostle": {
-"mass": "519",
-"hours": "01-25"
-},
-"timothy_of_ephesus_and_titus_of_crete_bishops": {
-"mass": "520",
-"hours": "01-26",
-"proper": [
-"lectio-1"
-]
-},
-"angela_merici_virgin": {
-"mass": "521",
-"hours": "01-27"
-},
-"thomas_aquinas_priest": {
-"mass": "522",
-"hours": "01-28"
-},
-"john_bosco_priest": {
-"mass": "523",
-"hours": "01-31"
-},
-"presentation_of_the_lord": {
-"mass": "524",
-"hours": "02-02"
-},
-"blaise_of_sebaste_bishop": {
-"mass": "525",
-"hours": "02-03"
-},
-"ansgar_of_hamburg_bishop": {
-"mass": "526",
-"hours": "02-03/2"
-},
-"agatha_of_sicily_virgin": {
-"mass": "527",
-"hours": "02-05"
-},
-"paul_miki_and_companions_martyrs": {
-"mass": "528",
-"hours": "02-06"
-},
-"jerome_emiliani": {
-"mass": "529",
-"hours": "02-08"
-},
-"josephine_bakhita_virgin": {
-"mass": "529bis",
-"hours": "02-08/2"
-},
-"scholastica_of_nursia_virgin": {
-"mass": "530",
-"hours": "02-10"
-},
-"our_lady_of_lourdes": {
-"mass": "531",
-"hours": "02-11"
-},
-"cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
-"mass": "532",
-"hours": "02-14"
-},
-"seven_holy_founders_of_the_servite_order": {
-"mass": "533",
-"hours": "02-17"
-},
-"peter_damian_bishop": {
-"mass": "534",
-"hours": "02-21"
-},
-"chair_of_saint_peter_the_apostle": {
-"mass": "535",
-"hours": "02-22"
-},
-"polycarp_of_smyrna_bishop": {
-"mass": "536",
-"hours": "02-23"
-},
-"gregory_of_narek_abbot": {},
-"casimir_of_poland": {
-"mass": "537",
-"hours": "03-04"
-},
-"perpetua_of_carthage_and_felicity_of_carthage_martyrs": {
-"mass": "538",
-"hours": "03-07"
-},
-"john_of_god_duarte_cidade_religious": {
-"mass": "539",
-"hours": "03-08"
-},
-"frances_of_rome_religious": {
-"mass": "540",
-"hours": "03-09"
-},
-"patrick_of_ireland_bishop": {
-"mass": "541",
-"hours": "03-17"
-},
-"cyril_of_jerusalem_bishop": {
-"mass": "542",
-"hours": "03-18"
-},
-"joseph_spouse_of_mary": {
-"mass": "543",
-"hours": "03-19"
-},
-"turibius_of_mogrovejo_bishop": {
-"mass": "544",
-"hours": "03-23"
-},
-"annunciation_of_the_lord": {
-"mass": "545",
-"hours": "03-25"
-},
-"francis_of_paola_hermit": {
-"mass": "546",
-"hours": "04-02"
-},
-"isidore_of_seville_bishop": {
-"mass": "547",
-"hours": "04-04"
-},
-"vincent_ferrer_priest": {
-"mass": "548",
-"hours": "04-05"
-},
-"john_baptist_de_la_salle_priest": {
-"mass": "549",
-"hours": "04-07"
-},
-"stanislaus_of_szczepanow_bishop": {
-"mass": "550",
-"hours": "04-11"
-},
-"martin_i_pope": {
-"mass": "551",
-"hours": "04-13"
-},
-"anselm_of_canterbury_bishop": {
-"mass": "552",
-"hours": "04-21"
-},
-"george_of_lydda_martyr": {
-"mass": "553",
-"hours": "04-23"
-},
-"adalbert_of_prague_bishop": {
-"mass": "553bis",
-"hours": "04-23/2"
-},
-"fidelis_of_sigmaringen_priest": {
-"mass": "554",
-"hours": "04-24"
-},
-"mark_evangelist": {
-"mass": "555",
-"hours": "04-25"
-},
-"peter_chanel_priest": {
-"mass": "556",
-"hours": "04-28"
-},
-"louis_grignion_de_montfort_priest": {
-"mass": "556bis",
-"hours": "04-28/2"
-},
-"catherine_of_siena_virgin": {
-"mass": "557",
-"hours": "04-29"
-},
-"pius_v_pope": {
-"mass": "558",
-"hours": "04-30"
-},
-"joseph_the_worker": {
-"mass": "559",
-"hours": "05-01"
-},
-"athanasius_of_alexandria_bishop": {
-"mass": "560",
-"hours": "05-02"
-},
-"philip_and_james_apostles": {
-"mass": "561",
-"hours": "05-03"
-},
-"john_of_avila_priest": {},
-"nereus_of_terracina_and_achilleus_of_terracina_martyrs": {
-"mass": "562",
-"hours": "05-12"
-},
-"pancras_of_rome_martyr": {
-"mass": "563",
-"hours": "05-12/2"
-},
-"our_lady_of_fatima": {
-"mass": "563bis",
-"hours": "05-13"
-},
-"matthias_apostle": {
-"mass": "564",
-"hours": "05-14"
-},
-"john_i_pope": {
-"mass": "565",
-"hours": "05-18"
-},
-"bernardine_of_siena_priest": {
-"mass": "566",
-"hours": "05-20"
-},
-"christopher_magallanes_priest_and_companions_martyrs": {
-"mass": "566bis",
-"hours": "05-21"
-},
-"rita_of_cascia_religious": {
-"mass": "566ter",
-"hours": "05-22"
-},
-"mary_mother_of_the_church": {
-"mass": "mater-ecclesiae",
-"proper": [
-"lectio-1",
-"psalmus",
-"evangelium"
-]
-},
-"bede_the_venerable_priest": {
-"mass": "567",
-"hours": "05-25"
-},
-"gregory_vii_pope": {
-"mass": "568",
-"hours": "05-25/2"
-},
-"mary_magdalene_de_pazzi_virgin": {
-"mass": "569",
-"hours": "05-25/3"
-},
-"philip_neri_priest": {
-"mass": "570",
-"hours": "05-26"
-},
-"augustine_of_canterbury_bishop": {
-"mass": "571",
-"hours": "05-27"
-},
-"paul_vi_pope": {},
-"visitation_of_mary": {
-"mass": "572",
-"hours": "05-31"
-},
-"immaculate_heart_of_mary": {
-"mass": "573",
-"hours": "cor-immaculatum",
-"proper": [
-"evangelium"
-]
-},
-"justin_martyr": {
-"mass": "574",
-"hours": "06-01"
-},
-"marcellinus_of_rome_and_peter_the_exorcist_martyrs": {
-"mass": "575",
-"hours": "06-02"
-},
-"charles_lwanga_and_companions_martyrs": {
-"mass": "576",
-"hours": "06-03"
-},
-"boniface_of_mainz_bishop": {
-"mass": "577",
-"hours": "06-05"
-},
-"norbert_of_xanten_bishop": {
-"mass": "578",
-"hours": "06-06"
-},
-"ephrem_the_syrian_deacon": {
-"mass": "579",
-"hours": "06-09"
-},
-"barnabas_apostle": {
-"mass": "580",
-"hours": "06-11",
-"proper": [
-"lectio-1"
-]
-},
-"anthony_of_padua_priest": {
-"mass": "581",
-"hours": "06-13"
-},
-"romuald_of_ravenna_abbot": {
-"mass": "582",
-"hours": "06-19"
-},
-"aloysius_gonzaga_religious": {
-"mass": "583",
-"hours": "06-21"
-},
-"paulinus_of_nola_bishop": {
-"mass": "584",
-"hours": "06-22"
-},
-"john_fisher_bishop_and_thomas_more_martyrs": {
-"mass": "585",
-"hours": "06-22/2"
-},
-"nativity_of_john_the_baptist": {
-"mass": "587",
-"hours": "06-24",
-"vigil": "586"
-},
-"cyril_of_alexandria_bishop": {
-"mass": "588",
-"hours": "06-27"
-},
-"irenaeus_of_lyon_bishop": {
-"mass": "589",
-"hours": "06-28"
-},
-"peter_and_paul_apostles": {
-"mass": "591",
-"hours": "06-29",
-"vigil": "590"
-},
-"first_martyrs_of_the_holy_roman_church": {
-"mass": "592",
-"hours": "06-30"
-},
-"thomas_apostle": {
-"mass": "593",
-"hours": "07-03"
-},
-"elizabeth_of_portugal": {
-"mass": "594",
-"hours": "07-04"
-},
-"anthony_zaccaria_priest": {
-"mass": "595",
-"hours": "07-05"
-},
-"maria_goretti_virgin": {
-"mass": "596",
-"hours": "07-06"
-},
-"augustine_zhao_rong_priest_and_companions_martyrs": {
-"mass": "596bis",
-"hours": "07-09"
-},
-"benedict_of_nursia_abbot": {
-"mass": "597",
-"hours": "07-11"
-},
-"henry_ii_emperor": {
-"mass": "598",
-"hours": "07-13"
-},
-"camillus_de_lellis_priest": {
-"mass": "599",
-"hours": "07-14"
-},
-"bonaventure_of_bagnoregio_bishop": {
-"mass": "600",
-"hours": "07-15"
-},
-"our_lady_of_mount_carmel": {
-"mass": "601",
-"hours": "07-16"
-},
-"apollinaris_of_ravenna_bishop": {
-"mass": "601bis",
-"hours": "07-20"
-},
-"lawrence_of_brindisi_priest": {
-"mass": "602",
-"hours": "07-21"
-},
-"mary_magdalene": {
-"mass": "603",
-"hours": "07-22"
-},
-"bridget_of_sweden_religious": {
-"mass": "604",
-"hours": "07-23"
-},
-"sharbel_makhluf_priest": {
-"mass": "604bis",
-"hours": "07-24"
-},
-"james_apostle": {
-"mass": "605",
-"hours": "07-25"
-},
-"joachim_and_anne_parents_of_mary": {
-"mass": "606",
-"hours": "07-26"
-},
-"martha_of_bethany_mary_of_bethany_and_lazarus_of_bethany": {
-"mass": "607",
-"hours": "07-29",
-"proper": [
-"evangelium"
-]
-},
-"peter_chrysologus_bishop": {
-"mass": "608",
-"hours": "07-30"
-},
-"ignatius_of_loyola_priest": {
-"mass": "609",
-"hours": "07-31"
-},
-"alphonsus_mary_liguori_bishop": {
-"mass": "610",
-"hours": "08-01"
-},
-"eusebius_of_vercelli_bishop": {
-"mass": "611",
-"hours": "08-02"
-},
-"peter_julian_eymard_priest": {
-"mass": "611bis",
-"hours": "08-02/2"
-},
-"john_mary_vianney_priest": {
-"mass": "612",
-"hours": "08-04"
-},
-"dedication_of_the_basilica_of_saint_mary_major": {
-"mass": "613",
-"hours": "08-05"
-},
-"transfiguration_of_the_lord": {
-"mass": "614",
-"hours": "08-06"
-},
-"sixtus_ii_pope_and_companions_martyrs": {
-"mass": "615",
-"hours": "08-07"
-},
-"cajetan_of_thiene_priest": {
-"mass": "616",
-"hours": "08-07/2"
-},
-"dominic_de_guzman_priest": {
-"mass": "617",
-"hours": "08-08"
-},
-"teresa_benedicta_of_the_cross_stein_virgin": {
-"mass": "617bis",
-"hours": "08-09"
-},
-"lawrence_of_rome_deacon": {
-"mass": "618",
-"hours": "08-10"
-},
-"clare_of_assisi_virgin": {
-"mass": "619",
-"hours": "08-11"
-},
-"jane_frances_de_chantal_religious": {
-"mass": "691",
-"hours": "12-12/2"
-},
-"pontian_i_pope_and_hippolytus_of_rome_priest": {
-"mass": "620",
-"hours": "08-13"
-},
-"maximilian_mary_raymund_kolbe_priest": {
-"mass": "620bis",
-"hours": "08-14"
-},
-"assumption_of_the_blessed_virgin_mary": {
-"mass": "622",
-"hours": "08-15",
-"vigil": "621"
-},
-"stephen_i_of_hungary": {
-"mass": "623",
-"hours": "08-16"
-},
-"john_eudes_priest": {
-"mass": "624",
-"hours": "08-19"
-},
-"bernard_of_clairvaux_abbot": {
-"mass": "625",
-"hours": "08-20"
-},
-"pius_x_pope": {
-"mass": "626",
-"hours": "08-21"
-},
-"queenship_of_the_blessed_virgin_mary": {
-"mass": "627",
-"hours": "08-22"
-},
-"rose_of_lima_virgin": {
-"mass": "628",
-"hours": "08-23"
-},
-"bartholomew_apostle": {
-"mass": "629",
-"hours": "08-24"
-},
-"louis_ix_of_france": {
-"mass": "630",
-"hours": "08-25"
-},
-"joseph_of_calasanz_priest": {
-"mass": "631",
-"hours": "08-25/2"
-},
-"monica_of_hippo": {
-"mass": "632",
-"hours": "08-27"
-},
-"augustine_of_hippo_bishop": {
-"mass": "633",
-"hours": "08-28"
-},
-"passion_of_saint_john_the_baptist": {
-"mass": "634",
-"hours": "08-29",
-"proper": [
-"evangelium"
-]
-},
-"gregory_i_the_great_pope": {
-"mass": "635",
-"hours": "09-03"
-},
-"teresa_of_calcutta_virgin": {},
-"nativity_of_the_blessed_virgin_mary": {
-"mass": "636",
-"hours": "09-08"
-},
-"peter_claver_priest": {
-"mass": "636bis",
-"hours": "09-09"
-},
-"most_holy_name_of_mary": {
-"mass": "636ter",
-"hours": "09-12"
-},
-"john_chrysostom_bishop": {
-"mass": "637",
-"hours": "09-13"
-},
-"exaltation_of_the_holy_cross": {
-"mass": "638",
-"hours": "09-14"
-},
-"our_lady_of_sorrows": {
-"mass": "639",
-"hours": "09-15",
-"proper": [
-"evangelium"
-]
-},
-"cornelius_i_pope_and_cyprian_of_carthage_bishop_martyrs": {
-"mass": "640",
-"hours": "09-16"
-},
-"robert_bellarmine_bishop": {
-"mass": "641",
-"hours": "09-17"
-},
-"hildegard_of_bingen_abbess": {},
-"januarius_i_of_benevento_bishop": {
-"mass": "642",
-"hours": "09-19"
-},
-"andrew_kim_tae_gon_priest_paul_chong_ha_sang_and_companions_martyrs": {
-"mass": "642bis",
-"hours": "09-20"
-},
-"matthew_apostle": {
-"mass": "643",
-"hours": "09-21"
-},
-"pius_francesco_forgione_priest": {
-"mass": "643bis",
-"hours": "09-23"
-},
-"cosmas_of_cilicia_and_damian_of_cilicia_martyrs": {
-"mass": "644",
-"hours": "09-26"
-},
-"vincent_de_paul_priest": {
-"mass": "645",
-"hours": "09-27"
-},
-"wenceslaus_i_of_bohemia_martyr": {
-"mass": "646",
-"hours": "09-28"
-},
-"lawrence_ruiz_and_companions_martyrs": {
-"mass": "646bis",
-"hours": "09-28/2"
-},
-"michael_gabriel_and_raphael_archangels": {
-"mass": "647",
-"hours": "09-29"
-},
-"jerome_of_stridon_priest": {
-"mass": "648",
-"hours": "09-30"
-},
-"therese_of_the_child_jesus_and_the_holy_face_of_lisieux_virgin": {
-"mass": "649",
-"hours": "10-01"
-},
-"holy_guardian_angels": {
-"mass": "650",
-"hours": "10-02",
-"proper": [
-"evangelium"
-]
-},
-"francis_of_assisi": {
-"mass": "651",
-"hours": "10-04"
-},
-"faustina_kowalska_virgin": {},
-"bruno_of_cologne_priest": {
-"mass": "652",
-"hours": "10-06"
-},
-"our_lady_of_the_rosary": {
-"mass": "653",
-"hours": "10-07"
-},
-"denis_of_paris_bishop_and_companions_martyrs": {
-"mass": "654",
-"hours": "10-09"
-},
-"john_leonardi_priest": {
-"mass": "655",
-"hours": "10-09/2"
-},
-"john_henry_newman_priest": {},
-"john_xxiii_pope": {
-"mass": "655bis"
-},
-"callistus_i_pope": {
-"mass": "656",
-"hours": "10-14"
-},
-"teresa_of_jesus_of_avila_virgin": {
-"mass": "657",
-"hours": "10-15"
-},
-"hedwig_of_silesia_religious": {
-"mass": "658",
-"hours": "10-16"
-},
-"margaret_mary_alacoque_virgin": {
-"mass": "659",
-"hours": "10-16/2"
-},
-"ignatius_of_antioch_bishop": {
-"mass": "660",
-"hours": "10-17"
-},
-"luke_evangelist": {
-"mass": "661",
-"hours": "10-18"
-},
-"john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs": {
-"mass": "662",
-"hours": "10-19"
-},
-"paul_of_the_cross_priest": {
-"mass": "663",
-"hours": "10-19/2"
-},
-"john_paul_ii_pope": {
-"mass": "663bis"
-},
-"john_of_capistrano_priest": {
-"mass": "664",
-"hours": "10-23"
-},
-"anthony_mary_claret_bishop": {
-"mass": "665",
-"hours": "10-24"
-},
-"simon_and_jude_apostles": {
-"mass": "666",
-"hours": "10-28"
-},
-"all_saints": {
-"mass": "667",
-"hours": "11-01"
-},
-"commemoration_of_all_the_faithful_departed": {
-"mass": "668",
-"hours": "11-02",
-"massSee": [
-"1011",
-"1012",
-"1013",
-"1014",
-"1015",
-"1016"
-]
-},
-"martin_de_porres_religious": {
-"mass": "669",
-"hours": "11-03"
-},
-"charles_borromeo_bishop": {
-"mass": "670",
-"hours": "11-04"
-},
-"dedication_of_the_lateran_basilica": {
-"mass": "671",
-"hours": "11-09"
-},
-"leo_i_the_great_pope": {
-"mass": "672",
-"hours": "11-10"
-},
-"martin_of_tours_bishop": {
-"mass": "673",
-"hours": "11-11"
-},
-"josaphat_kuntsevych_bishop": {
-"mass": "674",
-"hours": "11-12"
-},
-"albert_the_great_bishop": {
-"mass": "675",
-"hours": "11-15"
-},
-"margaret_of_scotland": {
-"mass": "676",
-"hours": "11-16"
-},
-"gertrude_the_great_virgin": {
-"mass": "677",
-"hours": "11-16/2"
-},
-"elizabeth_of_hungary_religious": {
-"mass": "678",
-"hours": "11-17"
-},
-"dedication_of_the_basilicas_of_saints_peter_and_paul_apostles": {
-"mass": "679",
-"hours": "11-18",
-"proper": [
-"lectio-1",
-"evangelium"
-]
-},
-"presentation_of_the_blessed_virgin_mary": {
-"mass": "680",
-"hours": "11-21"
-},
-"cecilia_of_rome_virgin": {
-"mass": "681",
-"hours": "11-22"
-},
-"clement_i_pope": {
-"mass": "682",
-"hours": "11-23"
-},
-"columban_of_luxeuil_abbot": {
-"mass": "683",
-"hours": "11-23/2"
-},
-"andrew_dung_lac_priest_and_companions_martyrs": {
-"mass": "683bis",
-"hours": "11-24"
-},
-"catherine_of_alexandria_virgin": {
-"mass": "683ter",
-"hours": "11-25"
-},
-"andrew_apostle": {
-"mass": "684",
-"hours": "11-30"
-},
-"francis_xavier_priest": {
-"mass": "685",
-"hours": "12-03"
-},
-"john_damascene_priest": {
-"mass": "686",
-"hours": "12-04"
-},
-"nicholas_of_myra_bishop": {
-"mass": "687",
-"hours": "12-06"
-},
-"ambrose_of_milan_bishop": {
-"mass": "688",
-"hours": "12-07"
-},
-"immaculate_conception_of_the_blessed_virgin_mary": {
-"mass": "689",
-"hours": "12-08"
-},
-"juan_diego_cuauhtlatoatzin": {
-"mass": "689bis",
-"hours": "12-09"
-},
-"our_lady_of_loreto": {},
-"damasus_i_pope": {
-"mass": "690",
-"hours": "12-11"
-},
-"our_lady_of_guadalupe": {
-"mass": "691bis",
-"hours": "12-12"
-},
-"lucy_of_syracuse_virgin": {
-"mass": "692",
-"hours": "12-13"
-},
-"john_of_the_cross_priest": {
-"mass": "693",
-"hours": "12-14"
-},
-"peter_canisius_priest": {
-"mass": "694",
-"hours": "12-21"
-},
-"john_of_kanty_priest": {
-"mass": "695",
-"hours": "12-23"
-},
-"stephen_the_first_martyr": {
-"mass": "696",
-"hours": "12-26"
-},
-"john_apostle": {
-"mass": "697",
-"hours": "12-27"
-},
-"holy_innocents_martyrs": {
-"mass": "698",
-"hours": "12-28"
-},
-"thomas_becket_bishop": {
-"mass": "699",
-"hours": "12-29"
-},
-"sylvester_i_pope": {
-"hours": "12-31"
-}
+"basil_the_great_and_gregory_nazianzen_bishops":{"mass":"510","hours":"01-02"},
+"most_holy_name_of_jesus":{"mass":"510bis","hours":"01-03"},
+"raymond_of_penyafort_priest":{"mass":"511","hours":"01-07"},
+"hilary_of_poitiers_bishop":{"mass":"512","hours":"01-13"},
+"anthony_of_egypt_abbot":{"mass":"513","hours":"01-17"},
+"fabian_i_pope":{"mass":"514","hours":"01-20"},
+"sebastian_of_milan_martyr":{"mass":"515","hours":"01-20/2"},
+"agnes_of_rome_virgin":{"mass":"516","hours":"01-21"},
+"vincent_of_saragossa_deacon":{"mass":"517","hours":"01-22"},
+"francis_de_sales_bishop":{"mass":"518","hours":"01-24"},
+"conversion_of_saint_paul_the_apostle":{"mass":"519","hours":"01-25"},
+"timothy_of_ephesus_and_titus_of_crete_bishops":{"mass":"520","hours":"01-26","proper":["lectio-1"]},
+"angela_merici_virgin":{"mass":"521","hours":"01-27"},
+"thomas_aquinas_priest":{"mass":"522","hours":"01-28"},
+"john_bosco_priest":{"mass":"523","hours":"01-31"},
+"presentation_of_the_lord":{"mass":"524","hours":"02-02"},
+"blaise_of_sebaste_bishop":{"mass":"525","hours":"02-03"},
+"ansgar_of_hamburg_bishop":{"mass":"526","hours":"02-03/2"},
+"agatha_of_sicily_virgin":{"mass":"527","hours":"02-05"},
+"paul_miki_and_companions_martyrs":{"mass":"528","hours":"02-06"},
+"jerome_emiliani":{"mass":"529","hours":"02-08"},
+"josephine_bakhita_virgin":{"mass":"529bis","hours":"02-08/2"},
+"scholastica_of_nursia_virgin":{"mass":"530","hours":"02-10"},
+"our_lady_of_lourdes":{"mass":"531","hours":"02-11"},
+"cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop":{"mass":"532","hours":"02-14"},
+"seven_holy_founders_of_the_servite_order":{"mass":"533","hours":"02-17"},
+"peter_damian_bishop":{"mass":"534","hours":"02-21"},
+"chair_of_saint_peter_the_apostle":{"mass":"535","hours":"02-22"},
+"polycarp_of_smyrna_bishop":{"mass":"536","hours":"02-23"},
+"gregory_of_narek_abbot":{},
+"casimir_of_poland":{"mass":"537","hours":"03-04"},
+"perpetua_of_carthage_and_felicity_of_carthage_martyrs":{"mass":"538","hours":"03-07"},
+"john_of_god_duarte_cidade_religious":{"mass":"539","hours":"03-08"},
+"frances_of_rome_religious":{"mass":"540","hours":"03-09"},
+"patrick_of_ireland_bishop":{"mass":"541","hours":"03-17"},
+"cyril_of_jerusalem_bishop":{"mass":"542","hours":"03-18"},
+"joseph_spouse_of_mary":{"mass":"543","hours":"03-19"},
+"turibius_of_mogrovejo_bishop":{"mass":"544","hours":"03-23"},
+"annunciation_of_the_lord":{"mass":"545","hours":"03-25"},
+"francis_of_paola_hermit":{"mass":"546","hours":"04-02"},
+"isidore_of_seville_bishop":{"mass":"547","hours":"04-04"},
+"vincent_ferrer_priest":{"mass":"548","hours":"04-05"},
+"john_baptist_de_la_salle_priest":{"mass":"549","hours":"04-07"},
+"stanislaus_of_szczepanow_bishop":{"mass":"550","hours":"04-11"},
+"martin_i_pope":{"mass":"551","hours":"04-13"},
+"anselm_of_canterbury_bishop":{"mass":"552","hours":"04-21"},
+"george_of_lydda_martyr":{"mass":"553","hours":"04-23"},
+"adalbert_of_prague_bishop":{"mass":"553bis","hours":"04-23/2"},
+"fidelis_of_sigmaringen_priest":{"mass":"554","hours":"04-24"},
+"mark_evangelist":{"mass":"555","hours":"04-25"},
+"peter_chanel_priest":{"mass":"556","hours":"04-28"},
+"louis_grignion_de_montfort_priest":{"mass":"556bis","hours":"04-28/2"},
+"catherine_of_siena_virgin":{"mass":"557","hours":"04-29"},
+"pius_v_pope":{"mass":"558","hours":"04-30"},
+"joseph_the_worker":{"mass":"559","hours":"05-01"},
+"athanasius_of_alexandria_bishop":{"mass":"560","hours":"05-02"},
+"philip_and_james_apostles":{"mass":"561","hours":"05-03"},
+"john_of_avila_priest":{},
+"nereus_of_terracina_and_achilleus_of_terracina_martyrs":{"mass":"562","hours":"05-12"},
+"pancras_of_rome_martyr":{"mass":"563","hours":"05-12/2"},
+"our_lady_of_fatima":{"mass":"563bis","hours":"05-13"},
+"matthias_apostle":{"mass":"564","hours":"05-14"},
+"john_i_pope":{"mass":"565","hours":"05-18"},
+"bernardine_of_siena_priest":{"mass":"566","hours":"05-20"},
+"christopher_magallanes_priest_and_companions_martyrs":{"mass":"566bis","hours":"05-21"},
+"rita_of_cascia_religious":{"mass":"566ter","hours":"05-22"},
+"mary_mother_of_the_church":{"mass":"mater-ecclesiae","proper":["lectio-1","psalmus","evangelium"]},
+"bede_the_venerable_priest":{"mass":"567","hours":"05-25"},
+"gregory_vii_pope":{"mass":"568","hours":"05-25/2"},
+"mary_magdalene_de_pazzi_virgin":{"mass":"569","hours":"05-25/3"},
+"philip_neri_priest":{"mass":"570","hours":"05-26"},
+"augustine_of_canterbury_bishop":{"mass":"571","hours":"05-27"},
+"paul_vi_pope":{},
+"visitation_of_mary":{"mass":"572","hours":"05-31"},
+"immaculate_heart_of_mary":{"mass":"573","hours":"cor-immaculatum","proper":["evangelium"]},
+"justin_martyr":{"mass":"574","hours":"06-01"},
+"marcellinus_of_rome_and_peter_the_exorcist_martyrs":{"mass":"575","hours":"06-02"},
+"charles_lwanga_and_companions_martyrs":{"mass":"576","hours":"06-03"},
+"boniface_of_mainz_bishop":{"mass":"577","hours":"06-05"},
+"norbert_of_xanten_bishop":{"mass":"578","hours":"06-06"},
+"ephrem_the_syrian_deacon":{"mass":"579","hours":"06-09"},
+"barnabas_apostle":{"mass":"580","hours":"06-11","proper":["lectio-1"]},
+"anthony_of_padua_priest":{"mass":"581","hours":"06-13"},
+"romuald_of_ravenna_abbot":{"mass":"582","hours":"06-19"},
+"aloysius_gonzaga_religious":{"mass":"583","hours":"06-21"},
+"paulinus_of_nola_bishop":{"mass":"584","hours":"06-22"},
+"john_fisher_bishop_and_thomas_more_martyrs":{"mass":"585","hours":"06-22/2"},
+"nativity_of_john_the_baptist":{"mass":"587","hours":"06-24","vigil":"586"},
+"cyril_of_alexandria_bishop":{"mass":"588","hours":"06-27"},
+"irenaeus_of_lyon_bishop":{"mass":"589","hours":"06-28"},
+"peter_and_paul_apostles":{"mass":"591","hours":"06-29","vigil":"590"},
+"first_martyrs_of_the_holy_roman_church":{"mass":"592","hours":"06-30"},
+"thomas_apostle":{"mass":"593","hours":"07-03"},
+"elizabeth_of_portugal":{"mass":"594","hours":"07-04"},
+"anthony_zaccaria_priest":{"mass":"595","hours":"07-05"},
+"maria_goretti_virgin":{"mass":"596","hours":"07-06"},
+"augustine_zhao_rong_priest_and_companions_martyrs":{"mass":"596bis","hours":"07-09"},
+"benedict_of_nursia_abbot":{"mass":"597","hours":"07-11"},
+"henry_ii_emperor":{"mass":"598","hours":"07-13"},
+"camillus_de_lellis_priest":{"mass":"599","hours":"07-14"},
+"bonaventure_of_bagnoregio_bishop":{"mass":"600","hours":"07-15"},
+"our_lady_of_mount_carmel":{"mass":"601","hours":"07-16"},
+"apollinaris_of_ravenna_bishop":{"mass":"601bis","hours":"07-20"},
+"lawrence_of_brindisi_priest":{"mass":"602","hours":"07-21"},
+"mary_magdalene":{"mass":"603","hours":"07-22"},
+"bridget_of_sweden_religious":{"mass":"604","hours":"07-23"},
+"sharbel_makhluf_priest":{"mass":"604bis","hours":"07-24"},
+"james_apostle":{"mass":"605","hours":"07-25"},
+"joachim_and_anne_parents_of_mary":{"mass":"606","hours":"07-26"},
+"martha_of_bethany_mary_of_bethany_and_lazarus_of_bethany":{"mass":"607","hours":"07-29","proper":["evangelium"]},
+"peter_chrysologus_bishop":{"mass":"608","hours":"07-30"},
+"ignatius_of_loyola_priest":{"mass":"609","hours":"07-31"},
+"alphonsus_mary_liguori_bishop":{"mass":"610","hours":"08-01"},
+"eusebius_of_vercelli_bishop":{"mass":"611","hours":"08-02"},
+"peter_julian_eymard_priest":{"mass":"611bis","hours":"08-02/2"},
+"john_mary_vianney_priest":{"mass":"612","hours":"08-04"},
+"dedication_of_the_basilica_of_saint_mary_major":{"mass":"613","hours":"08-05"},
+"transfiguration_of_the_lord":{"mass":"614","hours":"08-06"},
+"sixtus_ii_pope_and_companions_martyrs":{"mass":"615","hours":"08-07"},
+"cajetan_of_thiene_priest":{"mass":"616","hours":"08-07/2"},
+"dominic_de_guzman_priest":{"mass":"617","hours":"08-08"},
+"teresa_benedicta_of_the_cross_stein_virgin":{"mass":"617bis","hours":"08-09"},
+"lawrence_of_rome_deacon":{"mass":"618","hours":"08-10"},
+"clare_of_assisi_virgin":{"mass":"619","hours":"08-11"},
+"jane_frances_de_chantal_religious":{"mass":"691","hours":"12-12/2"},
+"pontian_i_pope_and_hippolytus_of_rome_priest":{"mass":"620","hours":"08-13"},
+"maximilian_mary_raymund_kolbe_priest":{"mass":"620bis","hours":"08-14"},
+"assumption_of_the_blessed_virgin_mary":{"mass":"622","hours":"08-15","vigil":"621"},
+"stephen_i_of_hungary":{"mass":"623","hours":"08-16"},
+"john_eudes_priest":{"mass":"624","hours":"08-19"},
+"bernard_of_clairvaux_abbot":{"mass":"625","hours":"08-20"},
+"pius_x_pope":{"mass":"626","hours":"08-21"},
+"queenship_of_the_blessed_virgin_mary":{"mass":"627","hours":"08-22"},
+"rose_of_lima_virgin":{"mass":"628","hours":"08-23"},
+"bartholomew_apostle":{"mass":"629","hours":"08-24"},
+"louis_ix_of_france":{"mass":"630","hours":"08-25"},
+"joseph_of_calasanz_priest":{"mass":"631","hours":"08-25/2"},
+"monica_of_hippo":{"mass":"632","hours":"08-27"},
+"augustine_of_hippo_bishop":{"mass":"633","hours":"08-28"},
+"passion_of_saint_john_the_baptist":{"mass":"634","hours":"08-29","proper":["evangelium"]},
+"gregory_i_the_great_pope":{"mass":"635","hours":"09-03"},
+"teresa_of_calcutta_virgin":{},
+"nativity_of_the_blessed_virgin_mary":{"mass":"636","hours":"09-08"},
+"peter_claver_priest":{"mass":"636bis","hours":"09-09"},
+"most_holy_name_of_mary":{"mass":"636ter","hours":"09-12"},
+"john_chrysostom_bishop":{"mass":"637","hours":"09-13"},
+"exaltation_of_the_holy_cross":{"mass":"638","hours":"09-14"},
+"our_lady_of_sorrows":{"mass":"639","hours":"09-15","proper":["evangelium"]},
+"cornelius_i_pope_and_cyprian_of_carthage_bishop_martyrs":{"mass":"640","hours":"09-16"},
+"robert_bellarmine_bishop":{"mass":"641","hours":"09-17"},
+"hildegard_of_bingen_abbess":{},
+"januarius_i_of_benevento_bishop":{"mass":"642","hours":"09-19"},
+"andrew_kim_tae_gon_priest_paul_chong_ha_sang_and_companions_martyrs":{"mass":"642bis","hours":"09-20"},
+"matthew_apostle":{"mass":"643","hours":"09-21"},
+"pius_francesco_forgione_priest":{"mass":"643bis","hours":"09-23"},
+"cosmas_of_cilicia_and_damian_of_cilicia_martyrs":{"mass":"644","hours":"09-26"},
+"vincent_de_paul_priest":{"mass":"645","hours":"09-27"},
+"wenceslaus_i_of_bohemia_martyr":{"mass":"646","hours":"09-28"},
+"lawrence_ruiz_and_companions_martyrs":{"mass":"646bis","hours":"09-28/2"},
+"michael_gabriel_and_raphael_archangels":{"mass":"647","hours":"09-29"},
+"jerome_of_stridon_priest":{"mass":"648","hours":"09-30"},
+"therese_of_the_child_jesus_and_the_holy_face_of_lisieux_virgin":{"mass":"649","hours":"10-01"},
+"holy_guardian_angels":{"mass":"650","hours":"10-02","proper":["evangelium"]},
+"francis_of_assisi":{"mass":"651","hours":"10-04"},
+"faustina_kowalska_virgin":{},
+"bruno_of_cologne_priest":{"mass":"652","hours":"10-06"},
+"our_lady_of_the_rosary":{"mass":"653","hours":"10-07"},
+"denis_of_paris_bishop_and_companions_martyrs":{"mass":"654","hours":"10-09"},
+"john_leonardi_priest":{"mass":"655","hours":"10-09/2"},
+"john_henry_newman_priest":{},
+"john_xxiii_pope":{"mass":"655bis"},
+"callistus_i_pope":{"mass":"656","hours":"10-14"},
+"teresa_of_jesus_of_avila_virgin":{"mass":"657","hours":"10-15"},
+"hedwig_of_silesia_religious":{"mass":"658","hours":"10-16"},
+"margaret_mary_alacoque_virgin":{"mass":"659","hours":"10-16/2"},
+"ignatius_of_antioch_bishop":{"mass":"660","hours":"10-17"},
+"luke_evangelist":{"mass":"661","hours":"10-18"},
+"john_de_brebeuf_isaac_jogues_priests_and_companions_martyrs":{"mass":"662","hours":"10-19"},
+"paul_of_the_cross_priest":{"mass":"663","hours":"10-19/2"},
+"john_paul_ii_pope":{"mass":"663bis"},
+"john_of_capistrano_priest":{"mass":"664","hours":"10-23"},
+"anthony_mary_claret_bishop":{"mass":"665","hours":"10-24"},
+"simon_and_jude_apostles":{"mass":"666","hours":"10-28"},
+"all_saints":{"mass":"667","hours":"11-01"},
+"commemoration_of_all_the_faithful_departed":{"mass":"668","hours":"11-02","massSee":["1011","1012","1013","1014","1015","1016"]},
+"martin_de_porres_religious":{"mass":"669","hours":"11-03"},
+"charles_borromeo_bishop":{"mass":"670","hours":"11-04"},
+"dedication_of_the_lateran_basilica":{"mass":"671","hours":"11-09"},
+"leo_i_the_great_pope":{"mass":"672","hours":"11-10"},
+"martin_of_tours_bishop":{"mass":"673","hours":"11-11"},
+"josaphat_kuntsevych_bishop":{"mass":"674","hours":"11-12"},
+"albert_the_great_bishop":{"mass":"675","hours":"11-15"},
+"margaret_of_scotland":{"mass":"676","hours":"11-16"},
+"gertrude_the_great_virgin":{"mass":"677","hours":"11-16/2"},
+"elizabeth_of_hungary_religious":{"mass":"678","hours":"11-17"},
+"dedication_of_the_basilicas_of_saints_peter_and_paul_apostles":{"mass":"679","hours":"11-18","proper":["lectio-1","evangelium"]},
+"presentation_of_the_blessed_virgin_mary":{"mass":"680","hours":"11-21"},
+"cecilia_of_rome_virgin":{"mass":"681","hours":"11-22"},
+"clement_i_pope":{"mass":"682","hours":"11-23"},
+"columban_of_luxeuil_abbot":{"mass":"683","hours":"11-23/2"},
+"andrew_dung_lac_priest_and_companions_martyrs":{"mass":"683bis","hours":"11-24"},
+"catherine_of_alexandria_virgin":{"mass":"683ter","hours":"11-25"},
+"andrew_apostle":{"mass":"684","hours":"11-30"},
+"francis_xavier_priest":{"mass":"685","hours":"12-03"},
+"john_damascene_priest":{"mass":"686","hours":"12-04"},
+"nicholas_of_myra_bishop":{"mass":"687","hours":"12-06"},
+"ambrose_of_milan_bishop":{"mass":"688","hours":"12-07"},
+"immaculate_conception_of_the_blessed_virgin_mary":{"mass":"689","hours":"12-08"},
+"juan_diego_cuauhtlatoatzin":{"mass":"689bis","hours":"12-09"},
+"our_lady_of_loreto":{},
+"damasus_i_pope":{"mass":"690","hours":"12-11"},
+"our_lady_of_guadalupe":{"mass":"691bis","hours":"12-12"},
+"lucy_of_syracuse_virgin":{"mass":"692","hours":"12-13"},
+"john_of_the_cross_priest":{"mass":"693","hours":"12-14"},
+"peter_canisius_priest":{"mass":"694","hours":"12-21"},
+"john_of_kanty_priest":{"mass":"695","hours":"12-23"},
+"stephen_the_first_martyr":{"mass":"696","hours":"12-26"},
+"john_apostle":{"mass":"697","hours":"12-27"},
+"holy_innocents_martyrs":{"mass":"698","hours":"12-28"},
+"thomas_becket_bishop":{"mass":"699","hours":"12-29"},
+"sylvester_i_pope":{"hours":"12-31"}
 }
