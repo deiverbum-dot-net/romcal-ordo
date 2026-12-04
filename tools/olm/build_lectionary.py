@@ -180,9 +180,8 @@ out["mater-ecclesiae"] = [dict(slot="lectio-1", ref="Gen 3, 9-15. 20"), dict(slo
 for n, L in out.items():
     if any("slot" not in e for e in L): print("sans nature", n, [e for e in L if "slot" not in e][:2])
 def dump(d, path):
-    """One entry per line: easy to read, small Git diffs."""
-    J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
-    with open(path, "w", encoding="utf8") as f: f.write("{\n" + ",\n".join(J(k) + ":" + J(v) for k, v in d.items()) + "\n}\n")
+    """Indented JSON: easy to read and review."""
+    with open(path, "w", encoding="utf8") as f: json.dump(d, f, ensure_ascii=False, indent=2); f.write("\n")
 dump(meta, os.path.join(os.path.dirname(sys.argv[5]), "lectionary.meta.json"))
 dump(dict(sorted(out.items(), key=lambda kv: (int((re.match(r"\d+", kv[0]) or ["9999"])[0]), kv[0]))), sys.argv[5])
 print("corrections", used, "| communs repris", diff, "| contrôles", dict(stat), "| refs hors NV", bad, "| formulaires", len(out))

@@ -276,8 +276,8 @@ def main():
             if not item["sure"]: doubts.append((n, item["slot"], item["col"], item.get("book"), item.get("ch"), item.get("v"), item.get("w"), item.get("e"), item.get("second"), {k: x[:70] for k, x in raws.items()}))
             rec["items"].append(item)
         out.append(rec)
-    json.dump(out, open(sys.argv[5], "w"), ensure_ascii=False, indent=0)
-    json.dump(doubts, open(sys.argv[5].replace(".json", ".doubts.json"), "w"), ensure_ascii=False, indent=0)
+    json.dump(out, open(sys.argv[5], "w"), ensure_ascii=False, indent=2)
+    json.dump(doubts, open(sys.argv[5].replace(".json", ".doubts.json"), "w"), ensure_ascii=False, indent=2)
     print(dict(stat))
 
 main()

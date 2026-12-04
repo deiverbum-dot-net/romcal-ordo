@@ -346,7 +346,7 @@ def proc(e):
 for off in offices:
     for h in off["hours"]:
         h["els"] = [proc(e) for e in elements(h.pop("lines"))]
-json.dump(offices, open(sys.argv[2], "w"), ensure_ascii=False, indent=0)
+json.dump(offices, open(sys.argv[2], "w"), ensure_ascii=False, indent=2)
 print(len(offices), "offices")
 
 if "--diag" in sys.argv:

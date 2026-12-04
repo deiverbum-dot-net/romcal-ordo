@@ -560,11 +560,10 @@ for k, o in texts.items():
                 if len(new) > 2 and re.search(r"(?i)patr|trin|deit|spirit|fili|christ|iesu|tibi|genit", na(" ".join(new[-1]["lines"]))): new[-1]["doxology"] = True
                 st = new
             if st or bd: bodies[f"{k}|{hn}|{i}"] = dict(type=e["type"], incipit=e.get("incipit"), author=e.get("author"), source=e.get("source"), title=e.get("title"), **({"stanzas": st} if st else {"paragraphs": bd}))
-if len(sys.argv) > 4: json.dump(bodies, open(sys.argv[4], "w"), ensure_ascii=False, indent=0)
+if len(sys.argv) > 4: json.dump(bodies, open(sys.argv[4], "w"), ensure_ascii=False, indent=2)
 def dump(d, path):
-    """One entry per line: easy to read, small Git diffs."""
-    J = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
-    with open(path, "w", encoding="utf8") as f: f.write("{\n" + ",\n".join(J(k) + ":" + J(v) for k, v in d.items()) + "\n}\n")
+    """Indented JSON: easy to read and review."""
+    with open(path, "w", encoding="utf8") as f: json.dump(d, f, ensure_ascii=False, indent=2); f.write("\n")
 dump(refs, sys.argv[2])
 dump(texts, sys.argv[3])
 print(len(refs), "offices ;", dict(stat)); print("ignorés", skipped); print("à voir", len(odd))

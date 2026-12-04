@@ -1,294 +1,985 @@
 {
-"743":{"section":"initiatio-christiana"},
-"744":{"see":["22","23","24"],"section":"initiatio-christiana"},
-"745":{"see":["28"],"section":"initiatio-christiana"},
-"746":{"see":["31"],"section":"initiatio-christiana"},
-"747":{"see":["34"],"section":"initiatio-christiana"},
-"748":{"section":"initiatio-christiana"},
-"749":{"section":"initiatio-christiana"},
-"750":{"see":["41"],"section":"initiatio-christiana"},
-"751":{"section":"initiatio-christiana"},
-"752":{"section":"initiatio-christiana"},
-"753":{"section":"initiatio-christiana"},
-"754":{"section":"initiatio-christiana"},
-"755":{"section":"initiatio-christiana"},
-"756":{"section":"baptisma-parvulorum"},
-"757":{"section":"baptisma-parvulorum"},
-"758":{"section":"baptisma-parvulorum"},
-"759":{"section":"baptisma-parvulorum"},
-"760":{"section":"baptisma-parvulorum"},
-"761":{"section":"admissio-in-plenam-communionem"},
-"762":{"section":"admissio-in-plenam-communionem"},
-"763":{"section":"admissio-in-plenam-communionem"},
-"764":{"section":"confirmatio"},
-"765":{"section":"confirmatio"},
-"766":{"section":"confirmatio"},
-"767":{"section":"confirmatio"},
-"768":{"section":"confirmatio"},
-"769":{"see":["751","752","753","754","755","976","977","978","979","980","981"],"section":"prima-communio"},
-"770":{"section":"ordines-sacri"},
-"771":{"section":"ordines-sacri"},
-"772":{"section":"ordines-sacri"},
-"773":{"section":"ordines-sacri"},
-"774":{"section":"ordines-sacri"},
-"775":{"section":"admissio-candidatorum"},
-"776":{"section":"admissio-candidatorum"},
-"777":{"section":"admissio-candidatorum"},
-"778":{"section":"admissio-candidatorum"},
-"779":{"section":"admissio-candidatorum"},
-"780":{"section":"lectoratus"},
-"781":{"section":"lectoratus"},
-"782":{"section":"lectoratus"},
-"783":{"section":"lectoratus"},
-"784":{"section":"lectoratus"},
-"785":{"section":"acolythatus"},
-"786":{"section":"acolythatus"},
-"787":{"section":"acolythatus"},
-"788":{"section":"acolythatus"},
-"789":{"section":"acolythatus"},
-"790":{"section":"unctio-infirmorum"},
-"791":{"section":"unctio-infirmorum"},
-"792":{"section":"unctio-infirmorum"},
-"793":{"section":"unctio-infirmorum"},
-"794":{"section":"unctio-infirmorum"},
-"795":{"section":"unctio-infirmorum"},
-"796":{"section":"viaticum"},
-"797":{"section":"viaticum"},
-"798":{"section":"viaticum"},
-"799":{"section":"viaticum"},
-"800":{"section":"viaticum"},
-"801":{"section":"matrimonium"},
-"802":{"section":"matrimonium"},
-"803":{"section":"matrimonium"},
-"804":{"section":"matrimonium"},
-"805":{"section":"matrimonium"},
-"806":{"section":"benedictio-abbatis"},
-"807":{"section":"benedictio-abbatis"},
-"808":{"section":"benedictio-abbatis"},
-"809":{"section":"benedictio-abbatis"},
-"810":{"section":"benedictio-abbatis"},
-"811":{"section":"consecratio-virginum-et-professio-religiosa"},
-"812":{"section":"consecratio-virginum-et-professio-religiosa"},
-"813":{"section":"consecratio-virginum-et-professio-religiosa"},
-"814":{"section":"consecratio-virginum-et-professio-religiosa"},
-"815":{"section":"consecratio-virginum-et-professio-religiosa"},
-"816":{"section":"dedicatio-ecclesiae"},
-"817":{"section":"dedicatio-altaris"},
-"818":{"section":"dedicatio-altaris"},
-"819":{"section":"dedicatio-altaris"},
-"820":{"section":"dedicatio-altaris"},
-"821":{"section":"dedicatio-altaris"},
-"822":{"section":"dedicatio-altaris"},
-"823":{"section":"benedictio-calicis"},
-"824":{"section":"benedictio-calicis"},
-"825":{"section":"benedictio-calicis"},
-"826":{"section":"benedictio-calicis"},
-"827":{"section":"pro-ecclesia"},
-"828":{"section":"pro-ecclesia"},
-"829":{"section":"pro-ecclesia"},
-"830":{"section":"pro-ecclesia"},
-"831":{"section":"pro-ecclesia"},
-"832":{"see":["535","591"],"section":"pro-papa"},
-"833":{"section":"pro-eligendo-papa"},
-"834":{"section":"pro-eligendo-papa"},
-"835":{"section":"pro-eligendo-papa"},
-"836":{"section":"pro-eligendo-papa"},
-"837":{"section":"pro-eligendo-papa"},
-"838":{"section":"pro-concilio"},
-"839":{"section":"pro-concilio"},
-"840":{"section":"pro-concilio"},
-"841":{"section":"pro-concilio"},
-"842":{"section":"pro-concilio"},
-"843":{"section":"pro-sacerdotibus"},
-"844":{"section":"pro-sacerdotibus"},
-"845":{"section":"pro-sacerdotibus"},
-"846":{"section":"pro-sacerdotibus"},
-"847":{"section":"pro-sacerdotibus"},
-"848":{"section":"pro-ministris"},
-"849":{"section":"pro-ministris"},
-"850":{"section":"pro-ministris"},
-"851":{"section":"pro-ministris"},
-"852":{"section":"pro-religiosis"},
-"853":{"section":"pro-religiosis"},
-"854":{"section":"pro-religiosis"},
-"855":{"section":"pro-religiosis"},
-"856":{"section":"pro-religiosis"},
-"857":{"section":"pro-vocationibus"},
-"858":{"section":"pro-vocationibus"},
-"859":{"section":"pro-vocationibus"},
-"860":{"section":"pro-vocationibus"},
-"861":{"section":"pro-vocationibus"},
-"862":{"section":"pro-laicis"},
-"863":{"section":"pro-laicis"},
-"864":{"section":"pro-laicis"},
-"865":{"section":"pro-laicis"},
-"866":{"section":"pro-laicis"},
-"867":{"section":"pro-unitate"},
-"868":{"section":"pro-unitate"},
-"869":{"section":"pro-unitate"},
-"870":{"section":"pro-unitate"},
-"871":{"section":"pro-unitate"},
-"872":{"section":"pro-evangelizatione"},
-"873":{"section":"pro-evangelizatione"},
-"874":{"section":"pro-evangelizatione"},
-"875":{"section":"pro-evangelizatione"},
-"876":{"section":"pro-evangelizatione"},
-"877":{"section":"pro-persecutis"},
-"878":{"section":"pro-persecutis"},
-"879":{"section":"pro-persecutis"},
-"880":{"section":"pro-persecutis"},
-"881":{"section":"pro-persecutis"},
-"882":{"section":"pro-patria"},
-"883":{"section":"pro-patria"},
-"884":{"section":"pro-patria"},
-"885":{"section":"pro-patria"},
-"886":{"section":"pro-patria"},
-"887":{"section":"pro-pace"},
-"888":{"section":"pro-pace"},
-"889":{"section":"pro-pace"},
-"890":{"section":"pro-pace"},
-"891":{"section":"pro-pace"},
-"892":{"section":"pro-reconciliatione"},
-"893":{"section":"pro-reconciliatione"},
-"894":{"section":"pro-reconciliatione"},
-"895":{"section":"pro-reconciliatione"},
-"896":{"section":"pro-reconciliatione"},
-"897":{"section":"tempore-belli"},
-"898":{"section":"tempore-belli"},
-"899":{"section":"tempore-belli"},
-"900":{"section":"tempore-belli"},
-"901":{"section":"tempore-belli"},
-"902":{"section":"initio-anni"},
-"903":{"section":"initio-anni"},
-"904":{"section":"initio-anni"},
-"905":{"section":"initio-anni"},
-"906":{"section":"initio-anni"},
-"907":{"section":"pro-labore"},
-"908":{"section":"pro-labore"},
-"909":{"section":"pro-labore"},
-"910":{"section":"pro-labore"},
-"911":{"section":"pro-labore"},
-"912":{"section":"pro-agris"},
-"913":{"section":"pro-agris"},
-"914":{"section":"pro-agris"},
-"915":{"section":"pro-agris"},
-"916":{"section":"pro-agris"},
-"917":{"section":"post-collectos-fructus"},
-"918":{"section":"post-collectos-fructus"},
-"919":{"section":"post-collectos-fructus"},
-"920":{"section":"post-collectos-fructus"},
-"921":{"section":"post-collectos-fructus"},
-"922":{"section":"tempore-famis"},
-"923":{"section":"tempore-famis"},
-"924":{"section":"tempore-famis"},
-"925":{"section":"tempore-famis"},
-"926":{"section":"tempore-famis"},
-"927":{"section":"pro-profugis"},
-"928":{"section":"pro-profugis"},
-"929":{"section":"pro-profugis"},
-"930":{"section":"pro-profugis"},
-"931":{"section":"pro-profugis"},
-"932":{"section":"pro-captivis"},
-"933":{"section":"pro-infirmis"},
-"934":{"section":"pro-infirmis"},
-"935":{"section":"pro-infirmis"},
-"936":{"section":"pro-infirmis"},
-"937":{"section":"pro-infirmis"},
-"938":{"section":"in-quacumque-necessitate"},
-"939":{"section":"in-quacumque-necessitate"},
-"940":{"section":"in-quacumque-necessitate"},
-"941":{"section":"in-quacumque-necessitate"},
-"942":{"section":"in-quacumque-necessitate"},
-"943":{"section":"pro-gratiis-agendis"},
-"944":{"section":"pro-gratiis-agendis"},
-"945":{"section":"pro-gratiis-agendis"},
-"946":{"section":"pro-gratiis-agendis"},
-"947":{"section":"pro-gratiis-agendis"},
-"948":{"section":"pro-remissione-peccatorum"},
-"949":{"section":"pro-remissione-peccatorum"},
-"950":{"section":"pro-remissione-peccatorum"},
-"951":{"section":"pro-remissione-peccatorum"},
-"952":{"section":"pro-remissione-peccatorum"},
-"953":{"section":"pro-caritate-et-concordia"},
-"954":{"section":"pro-caritate-et-concordia"},
-"955":{"section":"pro-caritate-et-concordia"},
-"956":{"section":"pro-caritate-et-concordia"},
-"957":{"see":["17"],"section":"pro-familia"},
-"958":{"section":"pro-affligentibus"},
-"959":{"section":"pro-affligentibus"},
-"960":{"section":"pro-affligentibus"},
-"961":{"section":"pro-affligentibus"},
-"962":{"section":"pro-affligentibus"},
-"963":{"section":"pro-bona-morte"},
-"964":{"section":"pro-bona-morte"},
-"965":{"section":"pro-bona-morte"},
-"966":{"section":"pro-bona-morte"},
-"967":{"section":"pro-bona-morte"},
-"968":{"see":["164","165","166"],"section":"de-trinitate"},
-"969":{"section":"de-cruce"},
-"970":{"section":"de-cruce"},
-"971":{"section":"de-cruce"},
-"972":{"section":"de-cruce"},
-"973":{"section":"de-cruce"},
-"974":{"section":"de-cruce"},
-"975":{"section":"de-cruce"},
-"976":{"section":"de-eucharistia"},
-"977":{"section":"de-eucharistia"},
-"978":{"section":"de-eucharistia"},
-"979":{"section":"de-eucharistia"},
-"980":{"section":"de-eucharistia"},
-"981":{"section":"de-eucharistia"},
-"982":{"section":"de-christo-sacerdote"},
-"983":{"section":"de-nomine-iesu"},
-"984":{"section":"de-nomine-iesu"},
-"985":{"section":"de-nomine-iesu"},
-"986":{"section":"de-nomine-iesu"},
-"987":{"section":"de-nomine-iesu"},
-"988":{"section":"de-nomine-iesu"},
-"989":{"section":"de-sanguine-christi"},
-"990":{"section":"de-sanguine-christi"},
-"991":{"section":"de-sanguine-christi"},
-"992":{"section":"de-sanguine-christi"},
-"993":{"section":"de-sanguine-christi"},
-"994":{"section":"de-sanguine-christi"},
-"995":{"section":"de-corde-iesu"},
-"996":{"section":"de-corde-iesu"},
-"997":{"section":"de-corde-iesu"},
-"998":{"section":"de-corde-iesu"},
-"999":{"section":"de-corde-iesu"},
-"1000":{"section":"de-corde-iesu"},
-"1001":{"see":["63","764","765","766","767","768"],"section":"de-spiritu-sancto"},
-"1002":{"section":"de-beata-maria"},
-"1003":{"see":["647","650"],"section":"de-angelis"},
-"1004":{"see":["543","559"],"section":"de-sancto-ioseph"},
-"1005":{"see":["666"],"section":"de-apostolis"},
-"1006":{"see":["679"],"section":"de-petro-et-paulo"},
-"1007":{"see":["535"],"section":"de-petro"},
-"1008":{"see":["519"],"section":"de-paulo"},
-"1009":{"see":["666"],"section":"de-uno-apostolo"},
-"1010":{"see":["667"],"section":"de-omnibus-sanctis"},
-"1011":{"section":"defunctorum"},
-"1012":{"section":"defunctorum"},
-"1013":{"section":"defunctorum"},
-"1014":{"section":"defunctorum"},
-"1015":{"section":"defunctorum"},
-"1016":{"section":"defunctorum"},
-"1017":{"section":"exsequiae-parvuli-baptizati"},
-"1018":{"section":"exsequiae-parvuli-baptizati"},
-"1019":{"section":"exsequiae-parvuli-baptizati"},
-"1020":{"section":"exsequiae-parvuli-baptizati"},
-"1021":{"section":"exsequiae-parvuli-baptizati"},
-"1022":{"section":"exsequiae-parvuli-baptizati"},
-"1023":{"section":"exsequiae-parvuli-non-baptizati"},
-"1024":{"section":"exsequiae-parvuli-non-baptizati"},
-"1025":{"section":"exsequiae-parvuli-non-baptizati"},
-"1026":{"section":"exsequiae-parvuli-non-baptizati"},
-"529bis":{"alleluiaFrom":{"olm":"735","item":2}},
-"563bis":{"alleluiaFrom":{"olm":"711","item":5}},
-"617bis":{"alleluiaFrom":{"olm":"735","item":3}},
-"683ter":{"alleluiaFrom":{"olm":"717","item":6}},
-"1002nom":{"section":"de-beata-maria"},
-"968bis":{"see":["989","990","991","992","993","994","995","996","997","998","999","1000"],"section":"de-misericordia-dei"},
-"1002bis":{"section":"de-maria-regina-apostolorum"},
-"1003bis":{"see":["586","587","634"],"section":"de-ioanne-baptista"}
+  "743": {
+    "section": "initiatio-christiana"
+  },
+  "744": {
+    "see": [
+      "22",
+      "23",
+      "24"
+    ],
+    "section": "initiatio-christiana"
+  },
+  "745": {
+    "see": [
+      "28"
+    ],
+    "section": "initiatio-christiana"
+  },
+  "746": {
+    "see": [
+      "31"
+    ],
+    "section": "initiatio-christiana"
+  },
+  "747": {
+    "see": [
+      "34"
+    ],
+    "section": "initiatio-christiana"
+  },
+  "748": {
+    "section": "initiatio-christiana"
+  },
+  "749": {
+    "section": "initiatio-christiana"
+  },
+  "750": {
+    "see": [
+      "41"
+    ],
+    "section": "initiatio-christiana"
+  },
+  "751": {
+    "section": "initiatio-christiana"
+  },
+  "752": {
+    "section": "initiatio-christiana"
+  },
+  "753": {
+    "section": "initiatio-christiana"
+  },
+  "754": {
+    "section": "initiatio-christiana"
+  },
+  "755": {
+    "section": "initiatio-christiana"
+  },
+  "756": {
+    "section": "baptisma-parvulorum"
+  },
+  "757": {
+    "section": "baptisma-parvulorum"
+  },
+  "758": {
+    "section": "baptisma-parvulorum"
+  },
+  "759": {
+    "section": "baptisma-parvulorum"
+  },
+  "760": {
+    "section": "baptisma-parvulorum"
+  },
+  "761": {
+    "section": "admissio-in-plenam-communionem"
+  },
+  "762": {
+    "section": "admissio-in-plenam-communionem"
+  },
+  "763": {
+    "section": "admissio-in-plenam-communionem"
+  },
+  "764": {
+    "section": "confirmatio"
+  },
+  "765": {
+    "section": "confirmatio"
+  },
+  "766": {
+    "section": "confirmatio"
+  },
+  "767": {
+    "section": "confirmatio"
+  },
+  "768": {
+    "section": "confirmatio"
+  },
+  "769": {
+    "see": [
+      "751",
+      "752",
+      "753",
+      "754",
+      "755",
+      "976",
+      "977",
+      "978",
+      "979",
+      "980",
+      "981"
+    ],
+    "section": "prima-communio"
+  },
+  "770": {
+    "section": "ordines-sacri"
+  },
+  "771": {
+    "section": "ordines-sacri"
+  },
+  "772": {
+    "section": "ordines-sacri"
+  },
+  "773": {
+    "section": "ordines-sacri"
+  },
+  "774": {
+    "section": "ordines-sacri"
+  },
+  "775": {
+    "section": "admissio-candidatorum"
+  },
+  "776": {
+    "section": "admissio-candidatorum"
+  },
+  "777": {
+    "section": "admissio-candidatorum"
+  },
+  "778": {
+    "section": "admissio-candidatorum"
+  },
+  "779": {
+    "section": "admissio-candidatorum"
+  },
+  "780": {
+    "section": "lectoratus"
+  },
+  "781": {
+    "section": "lectoratus"
+  },
+  "782": {
+    "section": "lectoratus"
+  },
+  "783": {
+    "section": "lectoratus"
+  },
+  "784": {
+    "section": "lectoratus"
+  },
+  "785": {
+    "section": "acolythatus"
+  },
+  "786": {
+    "section": "acolythatus"
+  },
+  "787": {
+    "section": "acolythatus"
+  },
+  "788": {
+    "section": "acolythatus"
+  },
+  "789": {
+    "section": "acolythatus"
+  },
+  "790": {
+    "section": "unctio-infirmorum"
+  },
+  "791": {
+    "section": "unctio-infirmorum"
+  },
+  "792": {
+    "section": "unctio-infirmorum"
+  },
+  "793": {
+    "section": "unctio-infirmorum"
+  },
+  "794": {
+    "section": "unctio-infirmorum"
+  },
+  "795": {
+    "section": "unctio-infirmorum"
+  },
+  "796": {
+    "section": "viaticum"
+  },
+  "797": {
+    "section": "viaticum"
+  },
+  "798": {
+    "section": "viaticum"
+  },
+  "799": {
+    "section": "viaticum"
+  },
+  "800": {
+    "section": "viaticum"
+  },
+  "801": {
+    "section": "matrimonium"
+  },
+  "802": {
+    "section": "matrimonium"
+  },
+  "803": {
+    "section": "matrimonium"
+  },
+  "804": {
+    "section": "matrimonium"
+  },
+  "805": {
+    "section": "matrimonium"
+  },
+  "806": {
+    "section": "benedictio-abbatis"
+  },
+  "807": {
+    "section": "benedictio-abbatis"
+  },
+  "808": {
+    "section": "benedictio-abbatis"
+  },
+  "809": {
+    "section": "benedictio-abbatis"
+  },
+  "810": {
+    "section": "benedictio-abbatis"
+  },
+  "811": {
+    "section": "consecratio-virginum-et-professio-religiosa"
+  },
+  "812": {
+    "section": "consecratio-virginum-et-professio-religiosa"
+  },
+  "813": {
+    "section": "consecratio-virginum-et-professio-religiosa"
+  },
+  "814": {
+    "section": "consecratio-virginum-et-professio-religiosa"
+  },
+  "815": {
+    "section": "consecratio-virginum-et-professio-religiosa"
+  },
+  "816": {
+    "section": "dedicatio-ecclesiae"
+  },
+  "817": {
+    "section": "dedicatio-altaris"
+  },
+  "818": {
+    "section": "dedicatio-altaris"
+  },
+  "819": {
+    "section": "dedicatio-altaris"
+  },
+  "820": {
+    "section": "dedicatio-altaris"
+  },
+  "821": {
+    "section": "dedicatio-altaris"
+  },
+  "822": {
+    "section": "dedicatio-altaris"
+  },
+  "823": {
+    "section": "benedictio-calicis"
+  },
+  "824": {
+    "section": "benedictio-calicis"
+  },
+  "825": {
+    "section": "benedictio-calicis"
+  },
+  "826": {
+    "section": "benedictio-calicis"
+  },
+  "827": {
+    "section": "pro-ecclesia"
+  },
+  "828": {
+    "section": "pro-ecclesia"
+  },
+  "829": {
+    "section": "pro-ecclesia"
+  },
+  "830": {
+    "section": "pro-ecclesia"
+  },
+  "831": {
+    "section": "pro-ecclesia"
+  },
+  "832": {
+    "see": [
+      "535",
+      "591"
+    ],
+    "section": "pro-papa"
+  },
+  "833": {
+    "section": "pro-eligendo-papa"
+  },
+  "834": {
+    "section": "pro-eligendo-papa"
+  },
+  "835": {
+    "section": "pro-eligendo-papa"
+  },
+  "836": {
+    "section": "pro-eligendo-papa"
+  },
+  "837": {
+    "section": "pro-eligendo-papa"
+  },
+  "838": {
+    "section": "pro-concilio"
+  },
+  "839": {
+    "section": "pro-concilio"
+  },
+  "840": {
+    "section": "pro-concilio"
+  },
+  "841": {
+    "section": "pro-concilio"
+  },
+  "842": {
+    "section": "pro-concilio"
+  },
+  "843": {
+    "section": "pro-sacerdotibus"
+  },
+  "844": {
+    "section": "pro-sacerdotibus"
+  },
+  "845": {
+    "section": "pro-sacerdotibus"
+  },
+  "846": {
+    "section": "pro-sacerdotibus"
+  },
+  "847": {
+    "section": "pro-sacerdotibus"
+  },
+  "848": {
+    "section": "pro-ministris"
+  },
+  "849": {
+    "section": "pro-ministris"
+  },
+  "850": {
+    "section": "pro-ministris"
+  },
+  "851": {
+    "section": "pro-ministris"
+  },
+  "852": {
+    "section": "pro-religiosis"
+  },
+  "853": {
+    "section": "pro-religiosis"
+  },
+  "854": {
+    "section": "pro-religiosis"
+  },
+  "855": {
+    "section": "pro-religiosis"
+  },
+  "856": {
+    "section": "pro-religiosis"
+  },
+  "857": {
+    "section": "pro-vocationibus"
+  },
+  "858": {
+    "section": "pro-vocationibus"
+  },
+  "859": {
+    "section": "pro-vocationibus"
+  },
+  "860": {
+    "section": "pro-vocationibus"
+  },
+  "861": {
+    "section": "pro-vocationibus"
+  },
+  "862": {
+    "section": "pro-laicis"
+  },
+  "863": {
+    "section": "pro-laicis"
+  },
+  "864": {
+    "section": "pro-laicis"
+  },
+  "865": {
+    "section": "pro-laicis"
+  },
+  "866": {
+    "section": "pro-laicis"
+  },
+  "867": {
+    "section": "pro-unitate"
+  },
+  "868": {
+    "section": "pro-unitate"
+  },
+  "869": {
+    "section": "pro-unitate"
+  },
+  "870": {
+    "section": "pro-unitate"
+  },
+  "871": {
+    "section": "pro-unitate"
+  },
+  "872": {
+    "section": "pro-evangelizatione"
+  },
+  "873": {
+    "section": "pro-evangelizatione"
+  },
+  "874": {
+    "section": "pro-evangelizatione"
+  },
+  "875": {
+    "section": "pro-evangelizatione"
+  },
+  "876": {
+    "section": "pro-evangelizatione"
+  },
+  "877": {
+    "section": "pro-persecutis"
+  },
+  "878": {
+    "section": "pro-persecutis"
+  },
+  "879": {
+    "section": "pro-persecutis"
+  },
+  "880": {
+    "section": "pro-persecutis"
+  },
+  "881": {
+    "section": "pro-persecutis"
+  },
+  "882": {
+    "section": "pro-patria"
+  },
+  "883": {
+    "section": "pro-patria"
+  },
+  "884": {
+    "section": "pro-patria"
+  },
+  "885": {
+    "section": "pro-patria"
+  },
+  "886": {
+    "section": "pro-patria"
+  },
+  "887": {
+    "section": "pro-pace"
+  },
+  "888": {
+    "section": "pro-pace"
+  },
+  "889": {
+    "section": "pro-pace"
+  },
+  "890": {
+    "section": "pro-pace"
+  },
+  "891": {
+    "section": "pro-pace"
+  },
+  "892": {
+    "section": "pro-reconciliatione"
+  },
+  "893": {
+    "section": "pro-reconciliatione"
+  },
+  "894": {
+    "section": "pro-reconciliatione"
+  },
+  "895": {
+    "section": "pro-reconciliatione"
+  },
+  "896": {
+    "section": "pro-reconciliatione"
+  },
+  "897": {
+    "section": "tempore-belli"
+  },
+  "898": {
+    "section": "tempore-belli"
+  },
+  "899": {
+    "section": "tempore-belli"
+  },
+  "900": {
+    "section": "tempore-belli"
+  },
+  "901": {
+    "section": "tempore-belli"
+  },
+  "902": {
+    "section": "initio-anni"
+  },
+  "903": {
+    "section": "initio-anni"
+  },
+  "904": {
+    "section": "initio-anni"
+  },
+  "905": {
+    "section": "initio-anni"
+  },
+  "906": {
+    "section": "initio-anni"
+  },
+  "907": {
+    "section": "pro-labore"
+  },
+  "908": {
+    "section": "pro-labore"
+  },
+  "909": {
+    "section": "pro-labore"
+  },
+  "910": {
+    "section": "pro-labore"
+  },
+  "911": {
+    "section": "pro-labore"
+  },
+  "912": {
+    "section": "pro-agris"
+  },
+  "913": {
+    "section": "pro-agris"
+  },
+  "914": {
+    "section": "pro-agris"
+  },
+  "915": {
+    "section": "pro-agris"
+  },
+  "916": {
+    "section": "pro-agris"
+  },
+  "917": {
+    "section": "post-collectos-fructus"
+  },
+  "918": {
+    "section": "post-collectos-fructus"
+  },
+  "919": {
+    "section": "post-collectos-fructus"
+  },
+  "920": {
+    "section": "post-collectos-fructus"
+  },
+  "921": {
+    "section": "post-collectos-fructus"
+  },
+  "922": {
+    "section": "tempore-famis"
+  },
+  "923": {
+    "section": "tempore-famis"
+  },
+  "924": {
+    "section": "tempore-famis"
+  },
+  "925": {
+    "section": "tempore-famis"
+  },
+  "926": {
+    "section": "tempore-famis"
+  },
+  "927": {
+    "section": "pro-profugis"
+  },
+  "928": {
+    "section": "pro-profugis"
+  },
+  "929": {
+    "section": "pro-profugis"
+  },
+  "930": {
+    "section": "pro-profugis"
+  },
+  "931": {
+    "section": "pro-profugis"
+  },
+  "932": {
+    "section": "pro-captivis"
+  },
+  "933": {
+    "section": "pro-infirmis"
+  },
+  "934": {
+    "section": "pro-infirmis"
+  },
+  "935": {
+    "section": "pro-infirmis"
+  },
+  "936": {
+    "section": "pro-infirmis"
+  },
+  "937": {
+    "section": "pro-infirmis"
+  },
+  "938": {
+    "section": "in-quacumque-necessitate"
+  },
+  "939": {
+    "section": "in-quacumque-necessitate"
+  },
+  "940": {
+    "section": "in-quacumque-necessitate"
+  },
+  "941": {
+    "section": "in-quacumque-necessitate"
+  },
+  "942": {
+    "section": "in-quacumque-necessitate"
+  },
+  "943": {
+    "section": "pro-gratiis-agendis"
+  },
+  "944": {
+    "section": "pro-gratiis-agendis"
+  },
+  "945": {
+    "section": "pro-gratiis-agendis"
+  },
+  "946": {
+    "section": "pro-gratiis-agendis"
+  },
+  "947": {
+    "section": "pro-gratiis-agendis"
+  },
+  "948": {
+    "section": "pro-remissione-peccatorum"
+  },
+  "949": {
+    "section": "pro-remissione-peccatorum"
+  },
+  "950": {
+    "section": "pro-remissione-peccatorum"
+  },
+  "951": {
+    "section": "pro-remissione-peccatorum"
+  },
+  "952": {
+    "section": "pro-remissione-peccatorum"
+  },
+  "953": {
+    "section": "pro-caritate-et-concordia"
+  },
+  "954": {
+    "section": "pro-caritate-et-concordia"
+  },
+  "955": {
+    "section": "pro-caritate-et-concordia"
+  },
+  "956": {
+    "section": "pro-caritate-et-concordia"
+  },
+  "957": {
+    "see": [
+      "17"
+    ],
+    "section": "pro-familia"
+  },
+  "958": {
+    "section": "pro-affligentibus"
+  },
+  "959": {
+    "section": "pro-affligentibus"
+  },
+  "960": {
+    "section": "pro-affligentibus"
+  },
+  "961": {
+    "section": "pro-affligentibus"
+  },
+  "962": {
+    "section": "pro-affligentibus"
+  },
+  "963": {
+    "section": "pro-bona-morte"
+  },
+  "964": {
+    "section": "pro-bona-morte"
+  },
+  "965": {
+    "section": "pro-bona-morte"
+  },
+  "966": {
+    "section": "pro-bona-morte"
+  },
+  "967": {
+    "section": "pro-bona-morte"
+  },
+  "968": {
+    "see": [
+      "164",
+      "165",
+      "166"
+    ],
+    "section": "de-trinitate"
+  },
+  "969": {
+    "section": "de-cruce"
+  },
+  "970": {
+    "section": "de-cruce"
+  },
+  "971": {
+    "section": "de-cruce"
+  },
+  "972": {
+    "section": "de-cruce"
+  },
+  "973": {
+    "section": "de-cruce"
+  },
+  "974": {
+    "section": "de-cruce"
+  },
+  "975": {
+    "section": "de-cruce"
+  },
+  "976": {
+    "section": "de-eucharistia"
+  },
+  "977": {
+    "section": "de-eucharistia"
+  },
+  "978": {
+    "section": "de-eucharistia"
+  },
+  "979": {
+    "section": "de-eucharistia"
+  },
+  "980": {
+    "section": "de-eucharistia"
+  },
+  "981": {
+    "section": "de-eucharistia"
+  },
+  "982": {
+    "section": "de-christo-sacerdote"
+  },
+  "983": {
+    "section": "de-nomine-iesu"
+  },
+  "984": {
+    "section": "de-nomine-iesu"
+  },
+  "985": {
+    "section": "de-nomine-iesu"
+  },
+  "986": {
+    "section": "de-nomine-iesu"
+  },
+  "987": {
+    "section": "de-nomine-iesu"
+  },
+  "988": {
+    "section": "de-nomine-iesu"
+  },
+  "989": {
+    "section": "de-sanguine-christi"
+  },
+  "990": {
+    "section": "de-sanguine-christi"
+  },
+  "991": {
+    "section": "de-sanguine-christi"
+  },
+  "992": {
+    "section": "de-sanguine-christi"
+  },
+  "993": {
+    "section": "de-sanguine-christi"
+  },
+  "994": {
+    "section": "de-sanguine-christi"
+  },
+  "995": {
+    "section": "de-corde-iesu"
+  },
+  "996": {
+    "section": "de-corde-iesu"
+  },
+  "997": {
+    "section": "de-corde-iesu"
+  },
+  "998": {
+    "section": "de-corde-iesu"
+  },
+  "999": {
+    "section": "de-corde-iesu"
+  },
+  "1000": {
+    "section": "de-corde-iesu"
+  },
+  "1001": {
+    "see": [
+      "63",
+      "764",
+      "765",
+      "766",
+      "767",
+      "768"
+    ],
+    "section": "de-spiritu-sancto"
+  },
+  "1002": {
+    "section": "de-beata-maria"
+  },
+  "1003": {
+    "see": [
+      "647",
+      "650"
+    ],
+    "section": "de-angelis"
+  },
+  "1004": {
+    "see": [
+      "543",
+      "559"
+    ],
+    "section": "de-sancto-ioseph"
+  },
+  "1005": {
+    "see": [
+      "666"
+    ],
+    "section": "de-apostolis"
+  },
+  "1006": {
+    "see": [
+      "679"
+    ],
+    "section": "de-petro-et-paulo"
+  },
+  "1007": {
+    "see": [
+      "535"
+    ],
+    "section": "de-petro"
+  },
+  "1008": {
+    "see": [
+      "519"
+    ],
+    "section": "de-paulo"
+  },
+  "1009": {
+    "see": [
+      "666"
+    ],
+    "section": "de-uno-apostolo"
+  },
+  "1010": {
+    "see": [
+      "667"
+    ],
+    "section": "de-omnibus-sanctis"
+  },
+  "1011": {
+    "section": "defunctorum"
+  },
+  "1012": {
+    "section": "defunctorum"
+  },
+  "1013": {
+    "section": "defunctorum"
+  },
+  "1014": {
+    "section": "defunctorum"
+  },
+  "1015": {
+    "section": "defunctorum"
+  },
+  "1016": {
+    "section": "defunctorum"
+  },
+  "1017": {
+    "section": "exsequiae-parvuli-baptizati"
+  },
+  "1018": {
+    "section": "exsequiae-parvuli-baptizati"
+  },
+  "1019": {
+    "section": "exsequiae-parvuli-baptizati"
+  },
+  "1020": {
+    "section": "exsequiae-parvuli-baptizati"
+  },
+  "1021": {
+    "section": "exsequiae-parvuli-baptizati"
+  },
+  "1022": {
+    "section": "exsequiae-parvuli-baptizati"
+  },
+  "1023": {
+    "section": "exsequiae-parvuli-non-baptizati"
+  },
+  "1024": {
+    "section": "exsequiae-parvuli-non-baptizati"
+  },
+  "1025": {
+    "section": "exsequiae-parvuli-non-baptizati"
+  },
+  "1026": {
+    "section": "exsequiae-parvuli-non-baptizati"
+  },
+  "529bis": {
+    "alleluiaFrom": {
+      "olm": "735",
+      "item": 2
+    }
+  },
+  "563bis": {
+    "alleluiaFrom": {
+      "olm": "711",
+      "item": 5
+    }
+  },
+  "617bis": {
+    "alleluiaFrom": {
+      "olm": "735",
+      "item": 3
+    }
+  },
+  "683ter": {
+    "alleluiaFrom": {
+      "olm": "717",
+      "item": 6
+    }
+  },
+  "1002nom": {
+    "section": "de-beata-maria"
+  },
+  "968bis": {
+    "see": [
+      "989",
+      "990",
+      "991",
+      "992",
+      "993",
+      "994",
+      "995",
+      "996",
+      "997",
+      "998",
+      "999",
+      "1000"
+    ],
+    "section": "de-misericordia-dei"
+  },
+  "1002bis": {
+    "section": "de-maria-regina-apostolorum"
+  },
+  "1003bis": {
+    "see": [
+      "586",
+      "587",
+      "634"
+    ],
+    "section": "de-ioanne-baptista"
+  }
 }
