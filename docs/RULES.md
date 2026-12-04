@@ -84,3 +84,26 @@ Night Prayer always has its own prayer. "Saint" means the saint's own prayer; if
 ## 7. First Vespers
 
 Only for Sundays and solemnities. `vespersOf` compares today's and tomorrow's rank.
+
+## 8. The Easter Triduum and the Easter octave
+
+romcal ranks the three holy days as plain weekdays in psalter week 1. The book says otherwise, so the library corrects it:
+
+- **Psalter week**: the Triduum ends Holy Week, so it uses week 2 (Thursday evening Vespers: Ps 71 and Ap 11).
+- **Daytime prayer** (Good Friday, Holy Saturday): one hour has its own psalms (None: Ps 39, 53, 87 on Friday; Ps 26, 29, 75 on Saturday). The other two take the complementary psalmody (Ps 119–124). One antiphon per hour, said before the psalms.
+- **Night Prayer**: Sunday Night Prayer after Second Vespers (Ps 90), with the Lent antiphons. Instead of the short responsory: "Christus factus est" in the Triduum, "Hæc dies" in the Easter octave.
+- **Lauds and Vespers**: the same antiphon replaces the short responsory. These elements carry `loco: true`.
+- **Notes** (`office.notes`, per hour):
+  - `cum-populo`: Office of Readings of Good Friday and Holy Saturday, to celebrate with the people before Lauds (GILH 210).
+  - `tantum-qui-missae-vespertinae-non-intersunt`: Holy Thursday Vespers, only for those not at the evening Mass (GILH 209).
+  - `tantum-qui-actioni-liturgicae-non-intersunt`: Good Friday Vespers, only for those not at the celebration of the Passion.
+  - `tantum-qui-vigiliae-paschali-non-intersunt`: Holy Saturday Night Prayer, only for those not at the Easter Vigil.
+- **Easter octave**: Lauds and Vespers take the psalms and antiphons of Easter Sunday. The dismissal "Deo grátias, allelúia, allelúia" is an element of type `dimissio`, at the end of the hour.
+
+## 9. Before and after the Ascension
+
+On Friday and Saturday of week 6 of Easter, the book gives two sets of intercessions and prayers. The "after the Ascension" set comes first (`default`), because the Ascension is usually kept on Thursday. The other set stays as an `option` for places that move the Ascension to Sunday.
+
+## 10. Commemorations in Lent and Advent
+
+A saint's day that falls in Lent may only have a Benedictus or Magnificat antiphon and a prayer, said after the prayer of the day. That antiphon is tagged `pro-commemoratione` and never replaces the day's own antiphon.

@@ -68,6 +68,8 @@ export interface OfficeElement {
   alt?: boolean;
   /** Hymne non imprimé ici : c'est celui du temps liturgique. */
   fromSeason?: boolean;
+  /** Antienne dite à la place du répons bref (Triduum, octave de Pâques). */
+  loco?: boolean;
   /** Oraison : à qui elle s'adresse. */
   ad?: 'pater' | 'filius' | 'spiritus';
   /** Oraison : famille de conclusion (voir `conclusionOf`). */
@@ -89,6 +91,8 @@ export interface OfficeOption { tag: string; options: OrdoOptions }
 export interface Commune { commune: string; pro?: string; et?: boolean }
 export interface OfficeEntry { volume: number; page: number; commune?: Commune[]; hours: Record<string, OfficeElement[]> }
 export interface Office {
+  /** Consignes du livre pour une heure (« cum-populo », « tantum-qui-vigiliae-paschali-non-intersunt »). */
+  notes?: Partial<Record<Hour, string>>;
   /** Clés de hours.json consultées, de la plus propre à la plus générale. */
   keys: string[];
   volume: 1 | 2 | 3 | 4;

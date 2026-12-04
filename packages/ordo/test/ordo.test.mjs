@@ -115,3 +115,51 @@ test('oraisons du temps ordinaire et Gloria Patri entre les parties d’un psaum
   const ps = O.officeOf(cal['2025-12-03'][0]).hours.vesperae2.filter((e) => e.type === 'psalmus');
   assert.deepEqual(ps.map((e) => !!e.doxologiaAdLibitum), [true, false]);
 });
+
+test('Triduum et octave de Pâques, comparés au livre', { skip: !R && 'romcal absent' }, async () => {
+  const cal = await new R({ localizedCalendar: B, scope: 'liturgical' }).generateCalendar(2026);
+  const off = (id) => O.officeOf(Object.values(cal).flat().find((d) => d.id === id));
+  const refs = (o, h) => o.hours[h].filter((e) => e.type === 'psalmus' || e.type === 'canticum').map((e) => e.ref);
+  const types = (o, h) => o.hours[h].map((e) => e.type);
+  const thu = off('thursday_of_the_lords_supper'), fri = off('friday_of_the_passion_of_the_lord'), sat = off('holy_saturday');
+  assert.deepEqual(refs(thu, 'vesperae2'), ['Ps 71, 1-11', 'Ps 71, 12-19', 'Ap 11, 17-18; 12, 10b-12a']);
+  for (const o of [thu, fri, sat]) {
+    assert.deepEqual(refs(o, 'completorium'), ['Ps 90']);
+    const c = o.hours.completorium;
+    assert.equal(c.filter((e) => e.type === 'responsorium-breve').length, 1);
+    assert.match(c.find((e) => e.type === 'responsorium-breve').from.key, /^triduum/);
+    assert.equal(c.filter((e) => e.type === 'oratio').length, 1);
+    assert.equal(c[types(o, 'completorium').indexOf('psalmus') - 1].type, 'antiphona');
+  }
+  for (const o of [fri, sat]) {
+    assert.deepEqual(refs(o, 'tertia'), ['Ps 119', 'Ps 120', 'Ps 121']);
+    assert.deepEqual(refs(o, 'sexta'), ['Ps 122', 'Ps 123', 'Ps 124']);
+    for (const h of ['tertia', 'sexta', 'nona']) { assert.equal(types(o, h).filter((x) => x === 'antiphona').length, 1); assert.equal(types(o, h)[0], 'hymnus'); assert.equal(types(o, h)[1], 'antiphona'); }
+    for (const h of ['laudes', 'vesperae2']) { const t = types(o, h); assert.equal(t[t.indexOf('lectio-brevis') + 1], 'responsorium-breve'); assert.equal(t[0], 'hymnus'); }
+  }
+  assert.deepEqual(refs(fri, 'nona'), ['Ps 39, 2-14. 17-18', 'Ps 53, 3-6. 8-9', 'Ps 87']);
+  assert.deepEqual(refs(sat, 'nona'), ['Ps 26', 'Ps 29', 'Ps 75']);
+  assert.equal(sat.notes.completorium, 'tantum-qui-vigiliae-paschali-non-intersunt');
+  for (const id of ['easter_monday', 'easter_friday']) {
+    const o = off(id);
+    for (const h of ['laudes', 'vesperae2']) assert.deepEqual(o.hours[h].filter((e) => e.type === 'antiphona').map((e) => e.n), [1, 2, 3], id + h);
+    assert.equal(types(o, 'tertia').filter((x) => x === 'antiphona').length, 1);
+    assert.ok(types(o, 'tertia').indexOf('antiphona') < types(o, 'tertia').indexOf('psalmus'));
+    assert.equal(o.hours.completorium.filter((e) => e.type === 'oratio').length, 1);
+  }
+});
+/** Contrôle d'ordre sur une année : chaque heure suit le plan du livre. */
+test('ordre des éléments, chaque jour de l’année', { skip: !R && 'romcal absent' }, async () => {
+  const cal = await new R({ localizedCalendar: B, scope: 'liturgical' }).generateCalendar(2027);
+  for (const [k, l] of Object.entries(cal)) {
+    const o = O.officeOf(l[0]);
+    for (const [h, es] of Object.entries(o.hours)) {
+      if (['invitatorium', 'lectionis'].includes(h) || !es.length) continue;
+      const t = es.map((e) => e.type), p = t.findIndex((x) => x === 'psalmus' || x === 'canticum'), b = t.indexOf('lectio-brevis');
+      const lastPs = Math.max(t.lastIndexOf('psalmus'), t.lastIndexOf('canticum'));
+      assert.ok(p >= 0 && b > lastPs, `${k} ${h} lecture brève après les psaumes`);
+      const def = es.filter((e) => e.choice?.status !== 'option');
+      const texts = def.filter((e) => e.type === 'oratio').length; assert.equal(texts, 1, `${k} ${h} une oraison`);
+    }
+  }
+});

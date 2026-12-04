@@ -353,7 +353,19 @@ for i, x in enumerate(O):
             if not any(e["k"] in ("lectioAltera",) for e in h["els"]): continue
             hn = "lectionis"
         hn = {"completorium": "completorium"}.get(hn, hn)
-        r, t = elems(h["els"], hn)
+        # Complies du vol. II : antiennes imprimées sur la ligne de « PSALMODIA », une par temps
+        els = []
+        for e in h["els"]:
+            els.append(e)
+            if e["k"] == "psalmodia":
+                tx = re.sub(r"Tempore ?(Quadrag|pasch)", r"Tempore \1", e.get("text", ""))
+                for c, nb, a in re.findall(r"(Tempore \w+): Ant\. (?:(\d) )?(.*?)(?= Tempore \w+: Ant|$)", tx):
+                    els.append(dict(k="ant", p=e["p"], label=f"Ant. {nb}".strip(), n=int(nb) if nb else None, text=a.strip(), cond=c, psalmody=True))
+            if e["k"] == "rubrica" and (e.get("text") or "").startswith("Antiphona I Tempore Quadragesimæ:"):
+                els.pop()
+                for c, a in re.findall(r"(Tempore \w+): (.*?)(?= Tempore \w+:|$)", e["text"]): els.append(dict(k="ant", p=e["p"], label="Ant. 1", n=1, text=a.strip(), cond=c, psalmody=True))
+            if e["k"] == "hymnus" and e.get("incipit") == "Officio": e["incipit"] = "Officio conveniens."; e["label"] = "HYMNUS Officio conveniens."
+        r, t = elems(els, hn)
         if hn in Ra["hours"]: Ra["hours"][hn] += r; Ta["hours"][hn] += t
         else: Ra["hours"][hn] = r; Ta["hours"][hn] = t
     Ra["hours"] = {a: b for a, b in Ra["hours"].items() if b}
@@ -447,6 +459,57 @@ for k in [x for x in texts if x.endswith("sanctae-mariae-in-sabbato")]:
                 w = {"when": "vel"} if j else {}
                 nl.append({**e, **w, "text": x}); nr.append({**RL[i], **w})
         texts[k]["hours"][hn] = nl; refs[k]["hours"][hn] = nr
+# Réparations communes aux deux fichiers : élément des références et élément des textes vont par paires
+for k in texts:
+    for hn in texts[k]["hours"]:
+        RL = iter(refs[k]["hours"].get(hn, [])); pairs = [(e, None if e["type"] == "rubrica" else next(RL)) for e in texts[k]["hours"][hn]]
+        new = []
+        for e, r in pairs:
+            pv = next((x for x in reversed(new) if x[1] is not None), (None, None))[0]
+            # « Loco responsorii dicitur: Ant. » : tient la place du répons bref
+            if r is not None and e["type"] == "antiphona" and pv and pv["type"] == "lectio-brevis":
+                for d in (e, r): d["type"] = "responsorium-breve"; d["loco"] = True
+            if k.startswith("tempus/pascha") and hn == "completorium" and e["type"] == "antiphona":
+                for d in (e, r): d["type"] = "responsorium-breve"; d["loco"] = True; d["when"] = "per-octavam-paschae"
+            if e["type"] == "versus" and re.match(r"℟\. ?Deo gr[aá]tias, allel", e.get("text") or ""):
+                for d in (e, r): d["type"] = "dimissio"
+            # Répons bref coupé en deux versets
+            if e["type"] == "versus" and " * " in (e.get("text") or "") and pv and (pv["type"] == "lectio-brevis" or pv.get("cut")) and hn in ("laudes", "vesperae", "vesperae1", "vesperae2") and not k.startswith(("ordinarium", "psalterium")):
+                if pv["type"] == "responsorium-breve" and pv.get("cut"): pv["text"] += " " + e["text"]; continue
+                for d in (e, r): d["type"] = "responsorium-breve"
+                e["cut"] = True
+            if k.startswith("completorium") and e["type"] == "versus":
+                if e["text"].startswith("℟"):
+                    for d in (e, r): d["type"] = "responsorium-breve"; d["when"] = "tempore-paschali"
+                elif pv and pv["type"] == "responsorium-breve": pv["text"] += " " + e["text"]; continue
+            # Avant ou après l'Ascension (vendredi et samedi de la 6e semaine)
+            if k.startswith("pascha/6/") and r is not None:
+                tx = e.get("text") or ""; seen_or = any(x["type"] == "oratio" for x, _ in new)
+                if e["type"] == "responsorium-breve" and not tx: continue
+                w = None
+                if e["type"] == "hymnus" and e.get("incipit") == "ante Ascensionem": continue   # renvoi : l'hymne vient du temps
+                if e["type"] == "preces" and tx.startswith("[Ante Ascensionem:]"): e["text"] = tx[19:].strip()
+                # Le livre donne d'abord le texte d'avant l'Ascension, puis celui d'après.
+                if e["type"] in ("preces", "oratio") and k in ("pascha/6/feria-6", "pascha/6/sabbatum") and hn in ("laudes", "vesperae"):
+                    w = "post-ascensionem" if any(x["type"] == e["type"] for x, _ in new) else "ante-ascensionem"
+                if w: e["when"] = r["when"] = w
+            # Saints en Carême ou en Avent : antienne du cantique évangélique, pour la seule mémoire ajoutée à l'office du jour
+            if k.startswith("sancti/") and hn in ("laudes", "vesperae") and e["type"] == "antiphona" and not e.get("n") and not any(x["type"] in ("psalmus", "canticum", "lectio-brevis") for x in texts[k]["hours"][hn]):
+                for d in (e, r): d["type"] = "antiphona-evangelica"; d["when"] = "pro-commemoratione"
+            # Antienne répétée après les psaumes
+            if hn in ("tertia", "sexta", "nona") and e["type"] == "antiphona" and any(x["type"] == "antiphona" and x.get("text") == e.get("text") for x, _ in new): continue
+            # Hymne de tierce, sexte ou none imprimée sous un titre commun « HYMNUS »
+            if e["type"] == "rubrica" and hn in ("tertia", "sexta", "nona") and not new and k.split("/")[0] in ("triduum", "tempus") and "Amen" in (e.get("text") or ""):
+                inc = " ".join(e["text"].split()[:4]).rstrip(",;"); r = dict(type="hymnus", incipit=inc)
+                e = dict(type="hymnus", incipit=inc, _stanzas=[dict(lines=[e["text"]])])
+            new.append((e, r))
+        for e, _ in new: e.pop("cut", None)
+        # Temps pascal : « Ant. Allelúia » aux petites heures du psautier (avalée par la rubrique)
+        if k.startswith("psalterium/2/") and hn == "media" and "complementaria" not in k and not any(e["type"] == "antiphona" for e, _ in new):
+            a = dict(type="antiphona", when="tempore-paschali")
+            at = next(i for i, (e, _) in enumerate(new) if e["type"] in ("psalmus", "canticum"))
+            new.insert(at, (dict(a, text="Allelúia, allelúia, allelúia."), dict(a)))
+        texts[k]["hours"][hn] = [e for e, _ in new]; refs[k]["hours"][hn] = [r for _, r in new if r is not None]
 # Oraisons : destinataire et famille de conclusion, d'après la fin imprimée
 ENDS = re.compile(r"(Per D[oó]minum|Per Christum|Qui vivis|Qui tecum|Qui vivit)[^.]*\.?")
 for k, o in texts.items():

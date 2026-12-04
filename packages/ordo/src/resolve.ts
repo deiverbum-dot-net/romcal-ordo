@@ -5,6 +5,8 @@ import { profileOf, suits, type Profile } from './profile.js';
 import type { Commune, DayOrdo, Hour, Mass, MassKind, Office, OfficeElement, OrdoOptions, Reading, ResolvedElement, RomcalCalendar, RomcalDay } from './types.js';
 
 const FERIAL = new Set(['MEMORIAL', 'OPTIONAL_MEMORIAL']);
+/** Du soir du Jeudi saint au Samedi saint. */
+const isTriduum = (d: RomcalDay) => ['thursday_of_the_lords_supper', 'friday_of_the_passion_of_the_lord', 'holy_saturday'].includes(d.id);
 const isMemorial = (d: RomcalDay) => FERIAL.has(d.rank);
 
 /** Lectures d'un formulaire de l'OLM, filtrées selon les cycles du jour. */
@@ -91,7 +93,7 @@ const CAT: Record<string, string> = {
   psalmus: 'psalmi', canticum: 'psalmi', antiphona: 'psalmi', hymnus: 'hymnus', versus: 'versus', 'lectio-prior': 'prior', 'lectio-altera': 'altera',
   'lectio-brevis': 'brevis', 'responsorium-breve': 'resp-breve', 'antiphona-evangelica': 'ant-ev', preces: 'preces', oratio: 'oratio', evangelium: 'evangelium',
 };
-const ORDER = ['hymnus', 'psalmi', 'versus', 'prior', 'resp-prior', 'altera', 'resp-altera', 'evangelium', 'te-deum', 'brevis', 'resp-breve', 'ant-ev', 'preces', 'oratio'];
+const ORDER = ['hymnus', 'psalmi', 'versus', 'prior', 'resp-prior', 'altera', 'resp-altera', 'evangelium', 'te-deum', 'brevis', 'resp-breve', 'ant-ev', 'preces', 'oratio', 'dimissio'];
 const ROMAN: Record<string, number> = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7 };
 /** La condition imprimée (« Tempore paschali », « Dom. II Adventus ») vaut-elle ce jour ? `undefined` : on ne sait pas. */
 function applies(when: string, d: RomcalDay): boolean | undefined {
@@ -99,6 +101,15 @@ function applies(when: string, d: RomcalDay): boolean | undefined {
   const holy = season === 'PASCHAL_TRIDUUM' || d.id.startsWith('holy_') || d.id.startsWith('palm_');
   const lastPart = /(tempore-(?:quadragesimae|paschali))$/.exec(when)?.[1];
   if (lastPart && lastPart !== when) return applies(lastPart, d);
+  // Complies : ces trois titres se partagent les jours.
+  const octave = /^easter_(sunday|monday|tuesday|wednesday|thursday|friday|saturday)$/.test(d.id) || d.id === 'divine_mercy_sunday' || d.id === 'easter_time_2_sunday';
+  if (when === 'per-octavam-paschae') return octave;
+  if (when === 'dominicis-et-per-octavam-paschae') return octave || dow === 0 || (dow === 6 && !isTriduum(d) && d.rank !== 'SOLEMNITY');
+  if (when === 'triduo-paschali-et-in-sollemnitatibus') return isTriduum(d) || (d.rank === 'SOLEMNITY' && dow !== 0 && !octave);
+  if (when === 'in-sollemnitatibus') return d.rank === 'SOLEMNITY' && dow !== 0 && !octave;
+  if (when === 'pro-commemoratione') return false;
+  // Fixée au jeudi, l'Ascension est passée ; là où elle est remise au dimanche, l'autre texte reste proposé.
+  if (when === 'post-ascensionem') return true;
   if (when === 'in-nativitate-domini') return md === '12-25';
   if (when === 'in-sollemnitate-sanctae-dei-genetricis-mariae') return md === '01-01';
   if (when === 'tempore-quadragesimae') return season === 'LENT' && !(holy && dow > 0);
@@ -120,7 +131,9 @@ function applies(when: string, d: RomcalDay): boolean | undefined {
 }
 /** Garde, parmi des variantes selon le temps, celles du jour ; les variantes au choix restent. */
 function seasonal(list: Cell[], d: RomcalDay): Cell[] {
-  const ok = list.filter((c) => !c.when || applies(c.when, d) !== false);
+  // Complies n'ont pas de propre en Semaine sainte : ce qui est « du Carême » y sert encore.
+  const lent = (c: Cell) => c.e.from.key.startsWith('completorium') && c.when === 'tempore-quadragesimae' && (d.seasons[0] === 'LENT' || isTriduum(d) || d.id === 'holy_thursday');
+  const ok = list.filter((c) => !c.when || lent(c) || applies(c.when, d) !== false);
   const special = new Set(ok.filter((c) => c.e.type === 'antiphona' && c.e.when && c.e.n !== undefined && applies(c.e.when, d)).map((c) => c.e.n));
   return ok.filter((c) => {
     if (c.e.type === 'antiphona' && !c.e.when && special.has(c.e.n)) return false;
@@ -132,7 +145,7 @@ function seasonal(list: Cell[], d: RomcalDay): Cell[] {
     return true;
   });
 }
-interface Layer { key: string; only?: ReadonlySet<string>; not?: ReadonlySet<string> }
+interface Layer { key: string; hour?: string; only?: ReadonlySet<string>; not?: ReadonlySet<string> }
 interface Cell { cat: string; e: ResolvedElement; unit: number; when?: string }
 
 function cells(key: string, hour: string): Cell[] {
@@ -156,18 +169,20 @@ function cells(key: string, hour: string): Cell[] {
 }
 function minor(key: string, hour: string): Cell[] {
   // Psalmodie de l'heure médiane, commune à tierce, sexte et none, puis ce qui est propre à l'heure.
-  const own = cells(key, hour), all = cells(key, 'media').filter((c) => c.cat === 'psalmi' && c.e.type !== 'antiphona');
+  // Les antiennes d'abord : elles se disent autour des psaumes.
+  const raw = cells(key, hour), own = [...raw.filter((c) => c.e.type === 'antiphona'), ...raw.filter((c) => c.e.type !== 'antiphona')], printed = cells(key, 'media').filter((c) => c.cat === 'psalmi'), all = key.endsWith('complementaria') || own.some((c) => c.e.type === 'antiphona') ? printed.filter((c) => c.e.type !== 'antiphona') : printed;
   const i = ['tertia', 'sexta', 'nona'].indexOf(hour);
   const media = key.endsWith('/complementaria') ? all.slice(3 * i, 3 * i + 3) : all;
   const isAnt = own.some((c) => c.e.type === 'psalmus' || c.e.type === 'canticum');
-  return isAnt ? own : [...media, ...own];
+  const ants = own.filter((c) => c.e.type === 'antiphona');
+  return isAnt ? own : [...ants, ...media, ...own.filter((c) => c.e.type !== 'antiphona')];
 }
 /** Parmi les variantes d'un même élément : écarte celles d'un autre état de vie, met en tête celle qui convient le mieux, étiquette les autres. */
 function choose(cat: string, list: Cell[], p: Profile, d: RomcalDay): Cell[] {
   const groups = new Map<string, Cell[]>();
   for (const c of list) {
     const g = cat === 'psalmi' ? (c.e.type === 'antiphona' && c.e.n !== undefined ? `${cat}-${c.e.n}` : '') : cat.replace('resp-prior', 'prior').replace('resp-altera', 'altera');
-    const fixed = g === '' || cat === 'versus' || cat === 'preces' || cat === 'te-deum';
+    const fixed = g === '' || cat === 'versus' || (cat === 'preces' && !c.when?.endsWith('-ascensionem')) || cat === 'te-deum';
     const key = fixed ? `#${c.e.from.key}${c.e.from.index}` : g;
     (groups.get(key) ?? groups.set(key, []).get(key)!).push(c);
   }
@@ -195,13 +210,13 @@ function assemble(hour: Hour, layers: Layer[], d: RomcalDay, p: Profile): Resolv
   const got = new Map<string, Cell[]>();
   let antiphons: Cell[] | undefined;
   for (const l of layers) {
-    const raw = hour === 'tertia' || hour === 'sexta' || hour === 'nona' ? minor(l.key, hour) : cells(l.key, hour);
+    const raw = hour === 'tertia' || hour === 'sexta' || hour === 'nona' ? minor(l.key, hour) : cells(l.key, l.hour ?? hour);
     const usable = seasonal(raw, d).filter((c) => !(c.e.fromSeason && !c.e.incipit));
     const by = new Map<string, Cell[]>();
-    const start = usable.find((c) => c.cat === 'psalmi')?.e.from.index ?? -1;
+    const at = usable.find((c) => c.cat === 'psalmi')?.e;
     for (const c of usable) {
       // « Deus, in adiutorium » : verset d'ouverture, avant les psaumes.
-      if (c.cat === 'versus' && l.key.startsWith('psalterium') && c.e.from.index < start) continue;
+      if (c.cat === 'versus' && l.key.startsWith('psalterium') && c.e.from.hour === at?.from.hour && c.e.from.index < at.from.index) continue;
       // Le verset d'ouverture imprimé au psautier ne concerne pas laudes et vêpres.
       if (c.cat === 'versus' && l.key.startsWith('psalterium') && (hour === 'laudes' || hour.startsWith('vesperae'))) continue;
       if (l.only && !l.only.has(c.cat)) continue;
@@ -260,7 +275,9 @@ export function officesOf(d: RomcalDay): { tag: string; office: Office }[] {
 export function officeOf(day0: RomcalDay, opt: OrdoOptions = {}): Office {
   const saturday = canHaveSaturdayMary(day0);
   const d = opt.saturdayMary && saturday ? { ...day0, id: SATURDAY_MARY, rank: 'OPTIONAL_MEMORIAL', weekday: day0.weekday ?? day0 } : day0;
-  const v = volume(d), w = +(d.cycles.psalterWeek ?? 'WEEK_1').slice(-1) as 1 | 2 | 3 | 4;
+  // Le Triduum achève la Semaine sainte (semaine II du psautier) ; romcal y annonce déjà la semaine I.
+  const triduum = isTriduum(d);
+  const v = volume(d), w = (triduum ? 2 : +(d.cycles.psalterWeek ?? 'WEEK_1').slice(-1)) as 1 | 2 | 3 | 4;
   const dow = d.calendar.dayOfWeek, day = LDAY[dow];
   const t = temporalKeys(d), ferial = isMemorial(d) ? d.weekday ?? undefined : undefined;
   const ft = ferial ? temporalKeys(ferial) : undefined;
@@ -290,12 +307,18 @@ export function officeOf(day0: RomcalDay, opt: OrdoOptions = {}): Office {
     if (t?.extra && (hour === 'vesperae2' || hour === 'laudes')) layers.unshift({ key: t.extra, only: new Set(['ant-ev']) });
     if (d.id === 'christmas_time_january_6' && hour === 'lectionis') layers.push({ key: 'epiphania/baptisma-domini', only: new Set(['altera', 'resp-altera']) });
     for (const key of t?.also ?? []) if (key !== 'pascha/1/dominica' || MINOR.has(hour)) layers.push({ key });
+    // Octave de Pâques : antiennes des psaumes du dimanche de la Résurrection.
+    if (/^pascha\/(1\/(feria|sabbatum)|2\/dominica)/.test(t?.office ?? '') && (hour === 'laudes' || hour === 'vesperae2' || hour === 'vesperae1')) layers.push({ key: 'pascha/1/dominica', hour: hour === 'vesperae1' ? 'vesperae2' : hour, only: PSALMI });
+    if (MINOR.has(hour) && tempus && !(ferial && !reduced)) layers.push({ key: tempus, only: PSALMI });
     const ferialLayer = (): void => {
       if (!ft) return;
       for (const key of [ft.office, ...(ft.also ?? [])]) layers.push({ key });
     };
     if (hour === 'completorium') {
-      const key = solemn || sunday ? 'post-2-vesperas' : dow === 6 ? 'post-1-vesperas' : day;
+      const key = solemn || sunday || triduum ? 'post-2-vesperas' : dow === 6 ? 'post-1-vesperas' : day;
+      // Triduum et octave de Pâques : une antienne à la place du répons (« Christus factus est », « Hæc dies »).
+      if (triduum) layers.push({ key: t!.office, hour: 'vesperae2', only: new Set(['resp-breve']) });
+      else if (t?.office.startsWith('pascha/1/') || t?.office === 'pascha/2/dominica') layers.push({ key: 'pascha/1/dominica', hour: 'vesperae2', only: new Set(['resp-breve']) });
       layers.push({ key: `completorium/${v}/${key}` });
     } else if (ferial && !reduced) {
       // Mémoires : psalmodie de la férie sauf psaumes propres ; première lecture et petites heures de la férie.
@@ -317,12 +340,16 @@ export function officeOf(day0: RomcalDay, opt: OrdoOptions = {}): Office {
       if (hour === 'vesperae1') { if (sunday) layers.push({ key: psalter }); }
       else if (MINOR.has(hour)) {
         if (common) layers.push({ key: common });
-        if (solemn) layers.push(sunday ? { key: psalter } : { key: `psalterium/${v}/complementaria` }, { key: sunday1 });
+        if (solemn || triduum) layers.push(sunday ? { key: psalter } : { key: `psalterium/${v}/complementaria` }, { key: triduum ? `psalterium/${v}/complementaria` : sunday1 });
         else layers.push({ key: psalter });
       } else if ((solemn || feast) && !sunday) layers.push({ key: sunday1, only: new Set(['psalmi', 'hymnus', 'versus']) }, { key: psalter });
       else layers.push({ key: psalter });
     }
-    if (tempus && hour !== 'vesperae1') layers.push({ key: tempus });
+    if (triduum) layers.push({ key: 'tempus/quadragesima-2', only: new Set(['hymnus']) });
+    if (tempus && hour !== 'vesperae1') layers.push({ key: tempus, ...(d.rank !== 'SOLEMNITY' && { not: new Set(['dimissio']) }) });
+    // Hymnes « de tous les jours » : petites heures et complies.
+    if (MINOR.has(hour)) layers.push({ key: 'tempus/adventus-1', only: new Set(['hymnus']) });
+    if (hour === 'completorium') layers.push({ key: `ordinarium/${v}/preces-seu-intercessiones`, only: new Set(['hymnus']) });
     if (tempus && hour === 'vesperae1') layers.push({ key: tempus, only: new Set(['hymnus']) });
     // « vesperae1 » n'existe que pour les dimanches, les solennités et les fêtes du Seigneur tombant un dimanche.
     if (hour === 'vesperae1' && !(sunday || solemn)) continue;
@@ -334,7 +361,7 @@ export function officeOf(day0: RomcalDay, opt: OrdoOptions = {}): Office {
     // Un hymne propre au temps l'emporte sur celui du psautier ; le psautier sert au temps ordinaire.
     const list = assemble(hour, layers, d, profile);
     // Soir occupé par les premières vêpres du lendemain (samedis, 24 et 31 décembre) : rien de propre à donner.
-    if (hour === 'vesperae2' && !list.some((e) => e.type === 'lectio-brevis')) continue;
+    if (hour === 'vesperae2' && !(list.some((e) => e.type === 'lectio-brevis') && list.some((e) => e.type === 'psalmus'))) continue;
     // L'oraison propre, imprimée à une seule heure, l'emporte sur celle du commun ou de la férie.
     if (!MINOR.has(hour) && hour !== 'invitatorium' && hour !== 'completorium' && main.length && !(/^per-annum\/\d+\/(feria|sabbatum)/.test(main[0]) && hour !== 'lectionis')) {
       const own = ['laudes', 'lectionis', 'vesperae2', 'vesperae'].map((h) => cells(main[0], h).filter((c) => c.cat === 'oratio')).find((x) => x.length);
@@ -357,6 +384,11 @@ export function officeOf(day0: RomcalDay, opt: OrdoOptions = {}): Office {
       l.push(...(list.length ? list : prayer));
     } else l.push(...prayer);
   }
+  const notes: Partial<Record<Hour, string>> = {};
+  if (d.id === 'thursday_of_the_lords_supper') notes.vesperae2 = 'tantum-qui-missae-vespertinae-non-intersunt';
+  if (d.id === 'friday_of_the_passion_of_the_lord') { notes.lectionis = 'cum-populo'; notes.vesperae2 = 'tantum-qui-actioni-liturgicae-non-intersunt'; }
+  if (d.id === 'holy_saturday') { notes.lectionis = 'cum-populo'; notes.completorium = 'tantum-qui-vigiliae-paschali-non-intersunt'; }
+  if (Object.keys(notes).length) office.notes = notes;
   for (const [h, l] of Object.entries(office.hours) as [Hour, ResolvedElement[]][]) {
     for (let i = 0; i < l.length; i++) if (l[i].type === 'psalmus' || l[i].type === 'canticum') {
       // Psaume divisé : l'usage est un Gloria Patri après chaque partie, mais on peut ne le dire qu'à la fin du psaume (PGLH 124).
