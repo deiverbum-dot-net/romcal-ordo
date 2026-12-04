@@ -145,4 +145,9 @@ export interface ProperRef {
   refs?: string[];
 }
 /** Les prières d'une messe du jour. */
-export interface MassPropers { mass: string; parts: ProperRef[] }
+export interface MassPropers {
+  mass: string;
+  parts: ProperRef[];
+  /** Saints : les communs que le Missel permet (clés de `data/propers.json`) ; le premier complète `parts`. */
+  communia?: string[];
+}

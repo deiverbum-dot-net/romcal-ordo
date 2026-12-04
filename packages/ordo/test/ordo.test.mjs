@@ -189,7 +189,13 @@ test('prières propres de la messe', { skip: !R && 'romcal absent' }, async () =
   assert.deepEqual(O.propersOf(day('easter_sunday')).map((m) => m.mass), ['in-vigilia', 'in-die']);
   assert.deepEqual(O.propersOf(day('holy_saturday')), []);
   assert.equal(O.propersOf(day('easter_sunday'))[1].parts[0].refs[0], 'Cf. Ps 138, 18.5-6');
-  // Mémoire au temps ordinaire : collecte propre, autres oraisons du dimanche.
-  assert.deepEqual(parts('pius_francesco_forgione_priest'), ['collecta:sancti/09-23', 'super-oblata:per-annum/25/dominica', 'post-communionem:per-annum/25/dominica']);
+  // Mémoire : collecte propre, le reste du commun que le Missel indique.
+  assert.deepEqual(parts('pius_francesco_forgione_priest'), ['introitus:commune/pastorum/3/b/1', 'collecta:sancti/09-23', 'super-oblata:commune/pastorum/3/b/1', 'communio:commune/pastorum/3/b/1', 'post-communionem:commune/pastorum/3/b/1']);
+  assert.equal(O.propersOf(day('pius_francesco_forgione_priest'))[0].communia.length, 4);
+  // Saint absent du Missel de 2008, au temps ordinaire : oraisons du dimanche.
+  assert.deepEqual(parts('john_paul_ii_pope'), ['collecta:per-annum/29/dominica', 'super-oblata:per-annum/29/dominica', 'post-communionem:per-annum/29/dominica']);
+  // Sainte Marie le samedi : commun de la Vierge Marie.
+  const sm = Object.values(cal).flat().find((d) => d.id === 'saturday_memorial_of_the_blessed_virgin_mary');
+  if (sm) assert.equal(O.propersOf(sm)[0].parts.find((p) => p.part === 'collecta').key, 'commune/beatae-mariae/1/1');
   for (const l of Object.values(cal)) for (const d of l) if (d.id !== 'holy_saturday') assert.ok(O.propersOf(d)[0]?.parts.some((p) => p.part === 'collecta'), d.id);
 });

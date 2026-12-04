@@ -11,7 +11,7 @@ All files are in `packages/ordo/data`.
 | `hymns.json` | id → `incipit`, `uses`, `stanzas`, `doxology`, `variableStanzas` |
 | `patristic.json` | id → `author`, `source`, `incipit`, `uses` |
 | `prefaces.json` | `prefaces`: id → title and page in the *Missale Romanum* (2008); `masses`: office key → prefaces printed for that Mass |
-| `propers.json` | `masses`: office key → Mass of the day (`""`, `in-nocte`…) → prayers present (`parts`) and Bible references of the antiphons (`introitus`, `communio`) |
+| `propers.json` | `masses`: office key → Mass of the day (`""`, `in-nocte`…) → prayers present (`parts`) and Bible references of the antiphons (`introitus`, `communio`); keys `commune/…` are the commons; `communia`: saint → commons named by the Missal |
 | `rubrics.json` | `notes`: notes shown with the office; `patterns`: each kind of rubric and its status |
 | `antiphons.vulgate.json` | address → antiphon found word for word in the Vulgate |
 

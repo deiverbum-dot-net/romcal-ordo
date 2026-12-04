@@ -713,6 +713,7 @@
         ],
         "parts": [
           "collecta",
+          "collecta-vel",
           "super-oblata",
           "post-communionem"
         ],
@@ -728,6 +729,8 @@
         ],
         "parts": [
           "collecta",
+          "collecta-vel",
+          "collecta-vel-2",
           "super-oblata",
           "post-communionem",
           "super-populum"
@@ -1311,6 +1314,7 @@
         ],
         "parts": [
           "collecta",
+          "collecta-vel",
           "super-oblata",
           "post-communionem",
           "super-populum"
@@ -1423,6 +1427,8 @@
         "parts": [
           "collecta",
           "super-oblata",
+          "super-oblata-vel",
+          "super-oblata-vel-2",
           "post-communionem"
         ],
         "communio": [
@@ -1434,6 +1440,7 @@
       "": {
         "parts": [
           "collecta",
+          "collecta-vel",
           "post-communionem",
           "super-populum"
         ]
@@ -1458,7 +1465,8 @@
         "parts": [
           "collecta",
           "super-oblata",
-          "post-communionem"
+          "post-communionem",
+          "post-communionem-vel"
         ],
         "communio": [
           "1 Cor 5, 7-8"
@@ -1651,6 +1659,7 @@
         ],
         "parts": [
           "collecta",
+          "collecta-vel",
           "super-oblata",
           "post-communionem"
         ],
@@ -2039,6 +2048,7 @@
         ],
         "parts": [
           "collecta",
+          "collecta-vel",
           "super-oblata",
           "post-communionem"
         ],
@@ -2204,6 +2214,7 @@
         ],
         "parts": [
           "collecta",
+          "collecta-vel",
           "super-oblata",
           "post-communionem"
         ],
@@ -2219,7 +2230,8 @@
         "parts": [
           "collecta",
           "super-oblata",
-          "post-communionem"
+          "post-communionem",
+          "post-communionem-vel"
         ],
         "communio": [
           "Act 2, 4.11"
@@ -2791,7 +2803,9 @@
         ],
         "parts": [
           "collecta",
+          "collecta-vel",
           "super-oblata",
+          "super-oblata-vel",
           "post-communionem"
         ],
         "communio": [
@@ -3227,7 +3241,8 @@
     "sancti/04-28": {
       "": {
         "parts": [
-          "collecta"
+          "collecta",
+          "collecta-vel"
         ]
       }
     },
@@ -4084,6 +4099,7 @@
         "parts": [
           "collecta",
           "super-oblata",
+          "super-oblata-vel",
           "post-communionem"
         ],
         "communio": [
@@ -4504,6 +4520,7 @@
         ],
         "parts": [
           "collecta",
+          "collecta-vel",
           "super-oblata",
           "post-communionem"
         ],
@@ -4833,6 +4850,1632 @@
           "collecta"
         ]
       }
+    },
+    "commune/dedicationis/1/1": {
+      "": {
+        "introitus": [
+          "Ps 67, 36"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. 1 Cor 3, 16-17"
+        ]
+      }
+    },
+    "commune/dedicationis/2/1": {
+      "": {
+        "introitus": [
+          "Cf. Ap 21, 2",
+          "Cf. Ap 21, 3"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. 1 Petr 2, 5",
+          "Cf. Mt 21, 13; Lc 11, 10"
+        ]
+      }
+    },
+    "commune/beatae-mariae/1/1": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "super-oblata-vel",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 11, 27"
+        ]
+      }
+    },
+    "commune/beatae-mariae/1/2": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 1, 49"
+        ]
+      }
+    },
+    "commune/beatae-mariae/1/3": {
+      "": {
+        "introitus": [
+          "Cf. Iudt 13, 18-19"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 1, 48"
+        ]
+      }
+    },
+    "commune/beatae-mariae/1/4": {
+      "": {
+        "introitus": [
+          "Cf. Ps 44, 13.15.16"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "commune/beatae-mariae/1/5": {
+      "": {
+        "introitus": [
+          "Cf. Lc 1, 28.42"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 86, 3; Lc 1, 49"
+        ]
+      }
+    },
+    "commune/beatae-mariae/1/6": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 44, 3"
+        ]
+      }
+    },
+    "commune/beatae-mariae/1/7": {
+      "": {
+        "introitus": [
+          "Cf. Lc 1, 47-48"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 2, 19"
+        ]
+      }
+    },
+    "commune/beatae-mariae/1/8": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 1, 48"
+        ]
+      }
+    },
+    "commune/beatae-mariae/2/1": {
+      "": {
+        "introitus": [
+          "Cf. Is 45, 8",
+          "Cf. Lc 1, 30-32"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Is 7, 14"
+        ]
+      }
+    },
+    "commune/beatae-mariae/3/1": {
+      "": {
+        "introitus": [
+          "",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 11, 27"
+        ]
+      }
+    },
+    "commune/beatae-mariae/4/1": {
+      "": {
+        "introitus": [
+          "Cf. Ps 29, 12"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "commune/martyrum/1/a/1": {
+      "": {
+        "introitus": [
+          "",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 22, 28-30",
+          ""
+        ]
+      }
+    },
+    "commune/martyrum/1/a/2": {
+      "": {
+        "introitus": [
+          "Cf. Ps 33, 20-21",
+          "Cf. Ap 7, 14; Dan 3, 95"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 15, 13",
+          "Lc 12, 4"
+        ]
+      }
+    },
+    "commune/martyrum/1/a/3": {
+      "": {
+        "introitus": [
+          "Cf. Ps 36, 39",
+          "Cf. Sap 3, 6-7.9"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mc 8, 35"
+        ]
+      }
+    },
+    "commune/martyrum/1/a/4": {
+      "": {
+        "introitus": [
+          "Cf. Ps 33, 18",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "2 Cor 4, 11",
+          "Mt 10, 28"
+        ]
+      }
+    },
+    "commune/martyrum/1/a/5": {
+      "": {
+        "introitus": [
+          "",
+          "Cf. Sap 3, 1-2.3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "super-oblata-vel",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Rom 8, 38-39",
+          "Mt 10, 30.31"
+        ]
+      }
+    },
+    "commune/martyrum/1/b/1": {
+      "": {
+        "introitus": [
+          "",
+          "Cf. Sap 10, 12"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "super-oblata-vel",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 16, 24",
+          "Mt 10, 39"
+        ]
+      }
+    },
+    "commune/martyrum/1/b/2": {
+      "": {
+        "introitus": [
+          "",
+          "Cf. Phil 3, 8.10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "super-oblata-vel",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 15, 1.5",
+          "Io 8, 12"
+        ]
+      }
+    },
+    "commune/martyrum/2/a/1": {
+      "": {
+        "introitus": [
+          "Cf. Mt 25, 34",
+          "Cf. Ap 7, 13-14"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ap 2, 7",
+          "Cf. Ps 32, 1"
+        ]
+      }
+    },
+    "commune/martyrum/2/a/2": {
+      "": {
+        "introitus": [
+          "Cf. Ap 12, 11",
+          "Cf. Mt 25, 34"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "super-oblata-vel",
+          "post-communionem"
+        ]
+      }
+    },
+    "commune/martyrum/2/b/1": {
+      "": {
+        "introitus": [
+          "Cf. 4 Esdr 2, 35",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 12, 24",
+          "Ps 115, 15"
+        ]
+      }
+    },
+    "commune/martyrum/3/a/1": {
+      "": {
+        "introitus": [
+          "Cf. Gal 6, 14; 1 Cor 1, 18"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 5, 10",
+          "Mt 10, 32"
+        ]
+      }
+    },
+    "commune/martyrum/3/b/1": {
+      "": {
+        "introitus": [
+          "Cf. Phil 2, 30"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "commune/martyrum/4/1": {
+      "": {
+        "introitus": [
+          "",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ap 7, 17"
+        ]
+      }
+    },
+    "commune/martyrum/5/1": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ap 12, 11-12"
+        ]
+      }
+    },
+    "commune/pastorum/1/1": {
+      "": {
+        "introitus": [
+          "",
+          "Cf. Sir 50, 1; 44, 16.22"
+        ],
+        "parts": [
+          "collecta-pro-papa",
+          "collecta-pro-episcopo",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 10, 11"
+        ]
+      }
+    },
+    "commune/pastorum/1/2": {
+      "": {
+        "introitus": [
+          "Cf. Sir 45, 30"
+        ],
+        "parts": [
+          "collecta-pro-papa",
+          "collecta-pro-papa-2",
+          "collecta-pro-episcopo",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 21, 17"
+        ]
+      }
+    },
+    "commune/pastorum/2/1": {
+      "": {
+        "introitus": [
+          "Cf. Ez 34, 11.23-24",
+          "Cf. Lc 12, 42"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 15, 16",
+          "Cf. Lc 12, 36-37"
+        ]
+      }
+    },
+    "commune/pastorum/2/2": {
+      "": {
+        "introitus": [
+          "Cf. 1 Sam 2, 35",
+          "Cf. Lc 12, 42"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 10, 10",
+          "Mc 16, 17-18"
+        ]
+      }
+    },
+    "commune/pastorum/3/a/1": {
+      "": {
+        "introitus": [
+          "Ier 3, 15",
+          "Cf. Dan 3, 84.87"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 20, 28"
+        ]
+      }
+    },
+    "commune/pastorum/3/b/1": {
+      "": {
+        "introitus": [
+          "Cf. Ps 131, 9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 24, 46-47",
+          "Cf. Lc 12, 42"
+        ]
+      }
+    },
+    "commune/pastorum/3/b/2": {
+      "": {
+        "introitus": [
+          "Cf. Lc 4, 18",
+          "Cf. Sir 45, 20"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "post-communionem-vel"
+        ],
+        "communio": [
+          "Mt 28, 20"
+        ]
+      }
+    },
+    "commune/pastorum/4/a/1": {
+      "": {
+        "introitus": [
+          "Cf. Is 59, 21; 56, 7"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mc 10, 45",
+          "1 Cor 3, 11"
+        ]
+      }
+    },
+    "commune/pastorum/4/b/1": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 15, 15",
+          "1 Petr 2, 9"
+        ]
+      }
+    },
+    "commune/pastorum/5/1": {
+      "": {
+        "introitus": [
+          "",
+          "Ps 17, 50; 21, 23"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ez 34, 15",
+          "Mt 10, 27"
+        ]
+      }
+    },
+    "commune/pastorum/5/2": {
+      "": {
+        "introitus": [
+          "Cf. Is 52, 7"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mc 16, 15; Mt 28, 20",
+          "Io 15, 4-5"
+        ]
+      }
+    },
+    "commune/pastorum/5/3": {
+      "": {
+        "introitus": [
+          "Ps 95, 3-4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 10, 1.9",
+          "Cf. Mt 13, 8.23"
+        ]
+      }
+    },
+    "commune/doctorum/0/1": {
+      "": {
+        "introitus": [
+          "Cf. Sir 15, 5",
+          "Ps 36, 30-31"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 12, 42",
+          "Cf. Ps 1, 2-3"
+        ]
+      }
+    },
+    "commune/doctorum/0/2": {
+      "": {
+        "introitus": [
+          "Cf. Dan 12, 3",
+          "Cf. Sir 44, 15.14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. 1 Cor 1, 23-24"
+        ]
+      }
+    },
+    "commune/virginum/1/1": {
+      "": {
+        "introitus": [
+          "Cf. Ps 148, 12-14",
+          "Cf. Ps 44, 16"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 25, 10",
+          "Io 14, 21.23"
+        ]
+      }
+    },
+    "commune/virginum/2/1": {
+      "": {
+        "introitus": [
+          "",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 25, 6",
+          "Cf. Ps 26, 4"
+        ]
+      }
+    },
+    "commune/virginum/2/2": {
+      "": {
+        "introitus": [
+          "",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 25, 4.6"
+        ]
+      }
+    },
+    "commune/virginum/2/3": {
+      "": {
+        "introitus": [
+          "",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 10, 42",
+          "Mt 25, 6"
+        ]
+      }
+    },
+    "commune/sanctorum/1/a/1": {
+      "": {
+        "introitus": [
+          "Cf. Ps 144, 10-11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 67, 4",
+          "Lc 12, 37"
+        ]
+      }
+    },
+    "commune/sanctorum/1/a/2": {
+      "": {
+        "introitus": [
+          "Cf. Ps 63, 11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 12, 26"
+        ]
+      }
+    },
+    "commune/sanctorum/1/a/3": {
+      "": {
+        "introitus": [
+          "Cf. Ps 91, 13-14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 11, 28"
+        ]
+      }
+    },
+    "commune/sanctorum/1/a/4": {
+      "": {
+        "introitus": [
+          "Ier 17, 7-8"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 15, 9"
+        ]
+      }
+    },
+    "commune/sanctorum/1/b/1": {
+      "": {
+        "introitus": [
+          "Cf. Ps 20, 2-3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 16, 24"
+        ]
+      }
+    },
+    "commune/sanctorum/1/b/2": {
+      "": {
+        "introitus": [
+          "Mal 2, 6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 5, 8-9"
+        ]
+      }
+    },
+    "commune/sanctorum/2/a/1": {
+      "": {
+        "introitus": [
+          "Cf. Ps 91, 13-14",
+          "Ps 36, 30-31"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 12, 42",
+          "Mt 23, 11"
+        ]
+      }
+    },
+    "commune/sanctorum/2/b/1": {
+      "": {
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 8, 15",
+          "Cf. Ps 83, 5"
+        ]
+      }
+    },
+    "commune/sanctorum/2/c/1": {
+      "": {
+        "introitus": [
+          "Cf. Ps 51, 10",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 44, 2",
+          "Lc 10, 42"
+        ]
+      }
+    },
+    "commune/sanctorum/2/d/1": {
+      "": {
+        "introitus": [
+          "Cf. Ps 15, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 19, 27-29"
+        ]
+      }
+    },
+    "commune/sanctorum/2/d/2": {
+      "": {
+        "introitus": [
+          "Cf. Ps 23, 5-6",
+          "Cf. Ps 104, 3-4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 33, 9",
+          "Mt 5, 3"
+        ]
+      }
+    },
+    "commune/sanctorum/3/1": {
+      "": {
+        "introitus": [
+          "Cf. Mt 25, 34.36.40",
+          "Ps 111, 9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "post-communionem-vel"
+        ],
+        "communio": [
+          "Cf. Io 15, 13",
+          "Cf. Io 13, 35"
+        ]
+      }
+    },
+    "commune/sanctorum/4/1": {
+      "": {
+        "introitus": [
+          "Cf. Mc 10, 14",
+          "Cf. Mt 5, 19"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 18, 3",
+          "Io 8, 12"
+        ]
+      }
+    },
+    "commune/sanctorum/5/1": {
+      "": {
+        "introitus": [
+          "Cf. Prov 31, 30.28",
+          "Cf. Prov 31, 20.27"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 13, 45-46"
+        ]
+      }
+    },
+    "commune/sanctorum/5/2": {
+      "": {
+        "introitus": [
+          "Cf. Prov 14, 1-2"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-vel",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 12, 50"
+        ]
+      }
     }
+  },
+  "communia": {
+    "sancti/01-07": [
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2"
+    ],
+    "sancti/01-13": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/01-20": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/01-21": [
+      "commune/martyrum/4/1",
+      "commune/virginum/2/1",
+      "commune/virginum/2/2",
+      "commune/virginum/2/3"
+    ],
+    "sancti/01-22": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2"
+    ],
+    "sancti/01-24": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/01-27": [
+      "commune/virginum/2/1",
+      "commune/virginum/2/2",
+      "commune/virginum/2/3",
+      "commune/sanctorum/4/1"
+    ],
+    "sancti/01-28": [
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2",
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2"
+    ],
+    "sancti/01-31": [
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2",
+      "commune/sanctorum/4/1"
+    ],
+    "sancti/02-03": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/02-05": [
+      "commune/martyrum/4/1",
+      "commune/virginum/2/1",
+      "commune/virginum/2/2",
+      "commune/virginum/2/3"
+    ],
+    "sancti/02-06": [
+      "commune/martyrum/1/a/1",
+      "commune/martyrum/1/a/2",
+      "commune/martyrum/1/a/3",
+      "commune/martyrum/1/a/4",
+      "commune/martyrum/1/a/5"
+    ],
+    "sancti/02-08": [
+      "commune/sanctorum/4/1"
+    ],
+    "sancti/02-10": [
+      "commune/virginum/2/1",
+      "commune/virginum/2/2",
+      "commune/virginum/2/3",
+      "commune/sanctorum/2/c/1"
+    ],
+    "sancti/02-11": [
+      "commune/beatae-mariae/1/1",
+      "commune/beatae-mariae/1/2",
+      "commune/beatae-mariae/1/3",
+      "commune/beatae-mariae/1/4",
+      "commune/beatae-mariae/1/5",
+      "commune/beatae-mariae/1/6",
+      "commune/beatae-mariae/1/7",
+      "commune/beatae-mariae/1/8"
+    ],
+    "sancti/02-17": [
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/02-21": [
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2",
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/02-23": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/03-04": [
+      "commune/sanctorum/1/b/1",
+      "commune/sanctorum/1/b/2"
+    ],
+    "sancti/03-08": [
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2",
+      "commune/sanctorum/3/1"
+    ],
+    "sancti/03-09": [
+      "commune/sanctorum/5/1",
+      "commune/sanctorum/5/2",
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/03-17": [
+      "commune/pastorum/5/1",
+      "commune/pastorum/5/2",
+      "commune/pastorum/5/3",
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/03-18": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/03-23": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/04-02": [
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/04-04": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/04-05": [
+      "commune/pastorum/5/1",
+      "commune/pastorum/5/2",
+      "commune/pastorum/5/3"
+    ],
+    "sancti/04-07": [
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2",
+      "commune/sanctorum/4/1"
+    ],
+    "sancti/04-11": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/martyrum/2/b/1",
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/04-13": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/martyrum/2/b/1",
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/04-21": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/04-23": [
+      "commune/martyrum/2/b/1"
+    ],
+    "sancti/04-24": [
+      "commune/martyrum/2/b/1",
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2"
+    ],
+    "sancti/04-28": [
+      "commune/martyrum/2/b/1",
+      "commune/pastorum/5/1",
+      "commune/pastorum/5/2",
+      "commune/pastorum/5/3"
+    ],
+    "sancti/04-30": [
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/05-12": [
+      "commune/martyrum/1/a/1",
+      "commune/martyrum/1/a/2",
+      "commune/martyrum/1/a/3",
+      "commune/martyrum/1/a/4",
+      "commune/martyrum/1/a/5",
+      "commune/martyrum/2/a/1",
+      "commune/martyrum/2/a/2"
+    ],
+    "sancti/05-13": [
+      "commune/beatae-mariae/1/1",
+      "commune/beatae-mariae/1/2",
+      "commune/beatae-mariae/1/3",
+      "commune/beatae-mariae/1/4",
+      "commune/beatae-mariae/1/5",
+      "commune/beatae-mariae/1/6",
+      "commune/beatae-mariae/1/7",
+      "commune/beatae-mariae/1/8"
+    ],
+    "sancti/05-18": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/martyrum/2/b/1",
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/05-20": [
+      "commune/pastorum/5/1",
+      "commune/pastorum/5/2",
+      "commune/pastorum/5/3",
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/05-21": [
+      "commune/martyrum/1/a/1",
+      "commune/martyrum/1/a/2",
+      "commune/martyrum/1/a/3",
+      "commune/martyrum/1/a/4",
+      "commune/martyrum/1/a/5",
+      "commune/martyrum/2/a/1",
+      "commune/martyrum/2/a/2"
+    ],
+    "sancti/05-22": [
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/05-25": [
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2",
+      "commune/sanctorum/2/b/1"
+    ],
+    "sancti/05-27": [
+      "commune/pastorum/5/1",
+      "commune/pastorum/5/2",
+      "commune/pastorum/5/3",
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/06-02": [
+      "commune/martyrum/1/a/1",
+      "commune/martyrum/1/a/2",
+      "commune/martyrum/1/a/3",
+      "commune/martyrum/1/a/4",
+      "commune/martyrum/1/a/5",
+      "commune/martyrum/2/a/1",
+      "commune/martyrum/2/a/2"
+    ],
+    "sancti/06-05": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/martyrum/2/b/1",
+      "commune/pastorum/5/1",
+      "commune/pastorum/5/2",
+      "commune/pastorum/5/3"
+    ],
+    "sancti/06-06": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/06-09": [
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/06-13": [
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2",
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/06-19": [
+      "commune/sanctorum/2/a/1"
+    ],
+    "sancti/06-22": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/06-27": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/06-30": [
+      "commune/martyrum/1/a/1",
+      "commune/martyrum/1/a/2",
+      "commune/martyrum/1/a/3",
+      "commune/martyrum/1/a/4",
+      "commune/martyrum/1/a/5"
+    ],
+    "sancti/07-04": [
+      "commune/sanctorum/3/1"
+    ],
+    "sancti/07-05": [
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2",
+      "commune/sanctorum/4/1",
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/07-06": [
+      "commune/martyrum/4/1",
+      "commune/virginum/2/1",
+      "commune/virginum/2/2",
+      "commune/virginum/2/3"
+    ],
+    "sancti/07-09": [
+      "commune/martyrum/1/a/1",
+      "commune/martyrum/1/a/2",
+      "commune/martyrum/1/a/3",
+      "commune/martyrum/1/a/4",
+      "commune/martyrum/1/a/5"
+    ],
+    "sancti/07-13": [
+      "commune/sanctorum/1/b/1",
+      "commune/sanctorum/1/b/2"
+    ],
+    "sancti/07-14": [
+      "commune/sanctorum/3/1"
+    ],
+    "sancti/07-15": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/07-16": [
+      "commune/beatae-mariae/1/1",
+      "commune/beatae-mariae/1/2",
+      "commune/beatae-mariae/1/3",
+      "commune/beatae-mariae/1/4",
+      "commune/beatae-mariae/1/5",
+      "commune/beatae-mariae/1/6",
+      "commune/beatae-mariae/1/7",
+      "commune/beatae-mariae/1/8"
+    ],
+    "sancti/07-20": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/07-21": [
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2",
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/07-23": [
+      "commune/sanctorum/5/1",
+      "commune/sanctorum/5/2",
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/07-24": [
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2",
+      "commune/sanctorum/2/b/1"
+    ],
+    "sancti/07-30": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/08-01": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/08-02": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/08-04": [
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2"
+    ],
+    "sancti/08-05": [
+      "commune/beatae-mariae/1/1",
+      "commune/beatae-mariae/1/2",
+      "commune/beatae-mariae/1/3",
+      "commune/beatae-mariae/1/4",
+      "commune/beatae-mariae/1/5",
+      "commune/beatae-mariae/1/6",
+      "commune/beatae-mariae/1/7",
+      "commune/beatae-mariae/1/8"
+    ],
+    "sancti/08-07": [
+      "commune/martyrum/1/a/1",
+      "commune/martyrum/1/a/2",
+      "commune/martyrum/1/a/3",
+      "commune/martyrum/1/a/4",
+      "commune/martyrum/1/a/5"
+    ],
+    "sancti/08-09": [
+      "commune/martyrum/4/1",
+      "commune/virginum/2/1",
+      "commune/virginum/2/2",
+      "commune/virginum/2/3"
+    ],
+    "sancti/08-11": [
+      "commune/virginum/1/1",
+      "commune/sanctorum/2/c/1"
+    ],
+    "sancti/08-12": [
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/08-13": [
+      "commune/martyrum/1/a/1",
+      "commune/martyrum/1/a/2",
+      "commune/martyrum/1/a/3",
+      "commune/martyrum/1/a/4",
+      "commune/martyrum/1/a/5",
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/08-16": [
+      "commune/sanctorum/1/b/1",
+      "commune/sanctorum/1/b/2"
+    ],
+    "sancti/08-19": [
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2",
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/08-21": [
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/08-23": [
+      "commune/virginum/2/1",
+      "commune/virginum/2/2",
+      "commune/virginum/2/3"
+    ],
+    "sancti/08-25": [
+      "commune/sanctorum/1/b/1",
+      "commune/sanctorum/1/b/2"
+    ],
+    "sancti/08-27": [
+      "commune/sanctorum/5/1",
+      "commune/sanctorum/5/2"
+    ],
+    "sancti/09-09": [
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2",
+      "commune/sanctorum/3/1"
+    ],
+    "sancti/09-16": [
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/09-17": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/09-19": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/09-26": [
+      "commune/martyrum/1/a/1",
+      "commune/martyrum/1/a/2",
+      "commune/martyrum/1/a/3",
+      "commune/martyrum/1/a/4",
+      "commune/martyrum/1/a/5"
+    ],
+    "sancti/09-28": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2"
+    ],
+    "sancti/10-06": [
+      "commune/sanctorum/2/b/1",
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2"
+    ],
+    "sancti/10-09": [
+      "commune/martyrum/1/a/1",
+      "commune/martyrum/1/a/2",
+      "commune/martyrum/1/a/3",
+      "commune/martyrum/1/a/4",
+      "commune/martyrum/1/a/5"
+    ],
+    "sancti/10-14": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/10-16": [
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2",
+      "commune/sanctorum/5/1",
+      "commune/sanctorum/5/2"
+    ],
+    "sancti/10-19": [
+      "commune/martyrum/3/a/1"
+    ],
+    "sancti/10-23": [
+      "commune/pastorum/5/1",
+      "commune/pastorum/5/2",
+      "commune/pastorum/5/3",
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/10-24": [
+      "commune/pastorum/5/1",
+      "commune/pastorum/5/2",
+      "commune/pastorum/5/3",
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/11-03": [
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/11-04": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/11-15": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/11-16": [
+      "commune/sanctorum/3/1"
+    ],
+    "sancti/11-17": [
+      "commune/sanctorum/3/1"
+    ],
+    "sancti/11-21": [
+      "commune/beatae-mariae/1/1",
+      "commune/beatae-mariae/1/2",
+      "commune/beatae-mariae/1/3",
+      "commune/beatae-mariae/1/4",
+      "commune/beatae-mariae/1/5",
+      "commune/beatae-mariae/1/6",
+      "commune/beatae-mariae/1/7",
+      "commune/beatae-mariae/1/8"
+    ],
+    "sancti/11-22": [
+      "commune/martyrum/4/1",
+      "commune/virginum/2/1",
+      "commune/virginum/2/2",
+      "commune/virginum/2/3"
+    ],
+    "sancti/11-23": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/11-25": [
+      "commune/martyrum/4/1",
+      "commune/virginum/2/1",
+      "commune/virginum/2/2",
+      "commune/virginum/2/3"
+    ],
+    "sancti/12-04": [
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/12-06": [
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/12-11": [
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/12-13": [
+      "commune/martyrum/4/1",
+      "commune/virginum/2/1",
+      "commune/virginum/2/2",
+      "commune/virginum/2/3"
+    ],
+    "sancti/12-21": [
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2",
+      "commune/doctorum/0/1",
+      "commune/doctorum/0/2"
+    ],
+    "sancti/12-23": [
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2",
+      "commune/sanctorum/3/1"
+    ],
+    "sancti/12-29": [
+      "commune/martyrum/1/b/1",
+      "commune/martyrum/1/b/2",
+      "commune/pastorum/2/1",
+      "commune/pastorum/2/2"
+    ],
+    "sancti/12-31": [
+      "commune/pastorum/1/1",
+      "commune/pastorum/1/2"
+    ],
+    "sancti/09-23": [
+      "commune/pastorum/3/b/1",
+      "commune/pastorum/3/b/2",
+      "commune/sanctorum/2/d/1",
+      "commune/sanctorum/2/d/2"
+    ],
+    "sancti/12-09": [
+      "commune/sanctorum/1/b/1",
+      "commune/sanctorum/1/b/2"
+    ],
+    "sancti/12-12": [
+      "commune/beatae-mariae/1/1",
+      "commune/beatae-mariae/1/2",
+      "commune/beatae-mariae/1/3",
+      "commune/beatae-mariae/1/4",
+      "commune/beatae-mariae/1/5",
+      "commune/beatae-mariae/1/6",
+      "commune/beatae-mariae/1/7",
+      "commune/beatae-mariae/1/8"
+    ]
   }
 }

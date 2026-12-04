@@ -134,7 +134,9 @@ Night Prayer ends with an antiphon to the Blessed Virgin Mary (`antiphona-finali
 1. Days with several Masses (Christmas, Easter, Pentecost, Holy Thursday) give each Mass: `in-vigilia`, `in-nocte`, `in-aurora`, `in-die`, `chrismatis`, `vespertinam`.
 2. Weekdays in Ordinary Time: the collect of the Sunday before.
 3. Christmas Time after 1 January: the weekday Masses, with a different collect before and after the Epiphany.
-4. Memorials: the saint's own prayers; what is missing comes from the weekday (Advent, Christmas, Lent, Easter Time), or, in Ordinary Time, the prayer over the offerings and the prayer after communion of the Sunday (GIRM 363). The commons, also allowed, are not extracted yet.
-5. Saints added after 2008 (not in the book): the Mass of the weekday.
+4. Saints: their own prayers; what is missing comes from the common named by the Missal ("De Communi martyrum… p. 915"). `communia` lists every common allowed; the first one fills `parts`.
+5. Saints with no common named, and saints added after 2008 (not in the book): what is missing comes from the weekday (Advent, Christmas, Lent, Easter Time), or, in Ordinary Time, from the prayer over the offerings and the prayer after communion of the Sunday (GIRM 363).
+6. Saturday of the Blessed Virgin Mary: the common of the Blessed Virgin Mary for the season.
+7. A part may have several prayers, to choose from: `collecta-vel` ("Vel:" in the book), `collecta-pro-papa`, `collecta-pro-episcopo`. The first is the default.
 
 The Latin text is in the private package (`properText(ref)`).

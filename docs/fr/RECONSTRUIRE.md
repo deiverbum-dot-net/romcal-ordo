@@ -13,7 +13,7 @@ python3 -I tools/lh/build_lh.py $P/data-src/offices.local.json packages/ordo/dat
 # Préfaces (Missale Romanum 2008 : https://archive.org/details/missale-romanum-2008)
 pdftotext <missale-romanum.pdf> $W/mr.txt
 python3 -I tools/missal/prefaces.py $W/mr.txt packages/ordo/data/prefaces.json $P/packages/ordo-texts/data/prefaces.la.json
-python3 -I tools/missal/propers.py $W/mr.txt packages/ordo/data/propers.json $P/packages/ordo-texts/data/propers.la.json
+python3 -I tools/missal/propers.py $W/mr.txt <missale-romanum.pdf> packages/ordo/data/propers.json $P/packages/ordo-texts/data/propers.la.json
 # Inventaire des consignes
 python3 -I tools/lh/rubrics_report.py $P/packages/ordo-texts/data/hours.texts.json packages/ordo/data/rubrics.json docs/RUBRICS.md
 # Code et tests

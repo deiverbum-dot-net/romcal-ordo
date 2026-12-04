@@ -127,15 +127,19 @@ export function prefacesOf(d: RomcalDay): string[] {
 }
 
 // ---- Prières propres de la messe ---------------------------------------------
-const PARTS = ['introitus', 'collecta', 'collecta-post-epiphaniam', 'super-oblata', 'communio', 'post-communionem', 'super-populum'];
-const slotOf = (name: string) => name.startsWith('collecta') ? 'collecta' : name;
-function partsOf(key: string, mass: string, keep: (name: string) => boolean = () => true): ProperRef[] {
-  const m = properData.masses[key]?.[mass], out: ProperRef[] = [];
-  if (!m) return out;
-  for (const name of PARTS) {
-    if (!keep(name)) continue;
+const PARTS = ['introitus', 'collecta', 'super-oblata', 'communio', 'post-communionem', 'super-populum'];
+/** Partie liturgique d'un nom de données : « collecta-vel », « collecta-pro-papa », « collecta-post-epiphaniam » → collecta. */
+const slotOf = (name: string) => [...PARTS].sort((a, b) => b.length - a.length).find((p) => name.startsWith(p)) ?? name;
+/** Les prières d'une messe du Missel (`key`, `mass`), dans l'ordre de la messe ; plusieurs pour une partie : au choix, la première par défaut. */
+export function missalParts(key: string, mass = '', keep: (name: string) => boolean = () => true): ProperRef[] {
+  const m = properData.masses[key]?.[mass];
+  if (!m) return [];
+  const names = ['introitus', ...(m.parts ?? []), 'communio'].filter(keep);
+  names.sort((a, b) => PARTS.indexOf(slotOf(a)) - PARTS.indexOf(slotOf(b)));
+  const out: ProperRef[] = [];
+  for (const name of names) {
     const refs = name === 'introitus' || name === 'communio' ? m[name] : undefined;
-    if (!refs && !m.parts?.includes(name)) continue;
+    if ((name === 'introitus' || name === 'communio') && !refs) continue;
     const r: ProperRef = { part: slotOf(name), key, mass };
     if (r.part !== name) r.name = name;
     if (refs) r.refs = refs;
@@ -143,34 +147,41 @@ function partsOf(key: string, mass: string, keep: (name: string) => boolean = ()
   }
   return out;
 }
+/** Communs de la Vierge Marie selon le temps (sainte Marie le samedi). */
+function maryCommons(d: RomcalDay): string[] {
+  const sec = ({ ADVENT: '2', CHRISTMAS_TIME: '3', EASTER_TIME: '4' } as Record<string, string>)[d.seasons[0]] ?? '1';
+  return Object.keys(properData.masses).filter((k) => k.startsWith(`commune/beatae-mariae/${sec}/`));
+}
 /**
- * Prières propres de la messe du jour, d'après le Missel romain (2008) : pour chacune, où elle est imprimée.
+ * Prières de la messe du jour, d'après le Missel romain (2008) : pour chacune, où elle est imprimée.
  * Fériés du temps ordinaire : la collecte du dimanche. Temps de Noël après le 1er janvier : messes de férie (collecte
- * différente avant et après l'Épiphanie). Mémoires : ce qui manque vient de la férie (en Avent, Carême, temps pascal) ;
- * sinon du commun, qui n'est pas encore extrait.
+ * différente avant et après l'Épiphanie). Saints : leurs prières propres ; ce qui manque vient du commun que le Missel
+ * indique (le premier ; les autres sont dans `communia`), sinon de la férie, ou au temps ordinaire des oraisons
+ * d'un dimanche (PGMR 363).
  */
 export function propersOf(d: RomcalDay): MassPropers[] {
   if (d.id === 'holy_saturday') return [];
   const t = temporalKeys(d), dow = d.calendar.dayOfWeek;
   let key: string, keep: ((n: string) => boolean) | undefined;
   let m: RegExpExecArray | null;
-  if (t && (m = /^per-annum\/(\d+)\/(feria-\d|sabbatum)$/.exec(t.office))) { key = `per-annum/${m[1]}/dominica`; keep = (n) => n === 'collecta'; }
+  if (t && (m = /^per-annum\/(\d+)\/(feria-\d|sabbatum)$/.exec(t.office))) { key = `per-annum/${m[1]}/dominica`; keep = (n) => slotOf(n) === 'collecta'; }
   else if (t && /^nativitas\/01-\d\d$/.test(t.office)) { key = `nativitas/${LDAY[dow]}`; keep = (n) => n !== 'collecta-post-epiphaniam'; }
-  else if (t && /^epiphania\/(feria-\d|sabbatum)$/.test(t.office)) { key = `nativitas/${LDAY[dow]}`; keep = (n) => n !== 'collecta'; }
+  else if (t && /^epiphania\/(feria-\d|sabbatum)$/.test(t.office)) { key = `nativitas/${LDAY[dow]}`; keep = (n) => slotOf(n) !== 'collecta' || n === 'collecta-post-epiphaniam'; }
   else if (t) key = [t.office, ...(t.also ?? [])].map((k) => k.replace(/^sancti\/\d\//, 'sancti/')).find((k) => properData.masses[k]) ?? t.office;
-  else key = `sancti/${d.date.slice(5)}`;
-  const out = Object.keys(properData.masses[key] ?? {}).map((mass) => ({ mass, parts: partsOf(key, mass, keep) }));
-  // Mémoire (et saint absent du Missel de 2008) : ce qui manque vient de la férie ; au temps ordinaire,
-  // les oraisons d'un dimanche du temps ordinaire (PGMR 363). Le commun, autre choix permis, n'est pas encore extrait.
-  if (!t && d.weekday && (isMemorial(d) || !out.length)) {
-    const w = temporalKeys(d.weekday), ot = w && /^per-annum\/(\d+)\//.exec(w.office);
-    const fer = ot ? partsOf(`per-annum/${ot[1]}/dominica`, '', (n) => !['introitus', 'communio'].includes(n)) : propersOf(d.weekday)[0]?.parts ?? [];
-    if (!out.length) out.push({ mass: '', parts: [] });
-    for (const p of out) {
-      const has = new Set(p.parts.map((x) => x.part)), own = p.parts.length > 0;
-      p.parts.push(...fer.filter((x) => !has.has(x.part) && (!own || x.part !== 'collecta')));
-      p.parts.sort((a, b) => PARTS.indexOf(a.name ?? a.part) - PARTS.indexOf(b.name ?? b.part));
-    }
+  else key = d.id === SATURDAY_MARY ? '' : `sancti/${d.date.slice(5)}`;
+  const out: MassPropers[] = Object.keys(properData.masses[key] ?? {}).map((mass) => ({ mass, parts: missalParts(key, mass, keep) }));
+  if (t || !d.weekday) return out;
+  // Saint : ce qui manque vient du commun indiqué, sinon de la férie (au temps ordinaire, des oraisons d'un dimanche).
+  const communia = d.id === SATURDAY_MARY ? maryCommons(d) : properData.communia[key] ?? [];
+  const w = temporalKeys(d.weekday), ot = w && /^per-annum\/(\d+)\//.exec(w.office);
+  const fill = communia.length ? missalParts(communia[0]) :
+    ot ? missalParts(`per-annum/${ot[1]}/dominica`, '', (n) => !['introitus', 'communio'].includes(n)) : propersOf(d.weekday)[0]?.parts ?? [];
+  if (!out.length) out.push({ mass: '', parts: [] });
+  for (const p of out) {
+    if (communia.length) p.communia = communia;
+    const has = new Set(p.parts.map((x) => x.part));
+    p.parts.push(...fill.filter((x) => !has.has(x.part)));
+    p.parts.sort((a, b) => PARTS.indexOf(a.part) - PARTS.indexOf(b.part));
   }
   return out;
 }

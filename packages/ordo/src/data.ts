@@ -38,4 +38,4 @@ export interface RubricPattern { match: string; status: 'applied' | 'note' | 'te
 export const rubrics = rub as unknown as { notes: RubricNote[]; patterns: RubricPattern[] };
 /** Prières propres de la messe (Missale Romanum, 2008) : clé de l'office → messe (« », « in-nocte »…) → parties présentes et références des antiennes. */
 export interface MissalMass { introitus?: string[]; communio?: string[]; parts?: string[] }
-export const properData = pro as unknown as { source: string; masses: Record<string, Record<string, MissalMass>> };
+export const properData = pro as unknown as { source: string; masses: Record<string, Record<string, MissalMass>>; communia: Record<string, string[]> };
