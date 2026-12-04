@@ -31,11 +31,11 @@ export const lectionaryMeta = met as unknown as Record<string, { section?: strin
 export const hours = hrs as unknown as Record<string, OfficeEntry>;
 export const sanctoral = san as unknown as Record<string, SanctoralEntry>;
 /** Préfaces du Missel romain (2008) : titre et page de chacune, et celles que prévoit chaque messe (clé de l'office). */
-export const prefaceData = pre as unknown as { source: string; prefaces: Record<string, { title: string; page: number }>; masses: Record<string, string[]> };
+export const prefaceData = pre as unknown as { source: string; prefaces: Record<string, { title: string; page: number; pageFr?: number }>; masses: Record<string, string[]> };
 /** Consignes du livre (rubriques) : notes montrées avec l'office, et ce que la bibliothèque fait de chaque sorte de consigne. */
 export interface RubricNote { code: string; days?: string[]; keys?: string[]; hour: Hour; source: string; la: string }
 export interface RubricPattern { match: string; status: 'applied' | 'note' | 'text' | 'todo'; rule: string }
 export const rubrics = rub as unknown as { notes: RubricNote[]; patterns: RubricPattern[] };
 /** Prières propres de la messe (Missale Romanum, 2008) : clé de l'office → messe (« », « in-nocte »…) → parties présentes et références des antiennes. */
 export interface MissalMass { introitus?: string[]; communio?: string[]; parts?: string[] }
-export const properData = pro as unknown as { source: string; masses: Record<string, Record<string, MissalMass>>; communia: Record<string, string[]> };
+export const properData = pro as unknown as { source: string; masses: Record<string, Record<string, MissalMass>>; communia: Record<string, string[]>; pagesFr: Record<string, number> };

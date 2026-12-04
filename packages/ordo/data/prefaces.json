@@ -7,187 +7,233 @@
     },
     "adventus-2": {
       "title": "De duplici exspectatione Christi",
-      "page": 519
+      "page": 519,
+      "pageFr": 28
     },
     "nativitas-1": {
       "title": "De Christo luce",
-      "page": 520
+      "page": 520,
+      "pageFr": 415
     },
     "nativitas-2": {
       "title": "De restauratione universa in Incarnatione",
-      "page": 521
+      "page": 521,
+      "pageFr": 416
     },
     "nativitas-3": {
       "title": "De commercio in Incarnatione Verbi",
-      "page": 522
+      "page": 522,
+      "pageFr": 417
     },
     "epiphania": {
       "title": "De Christo lumine gentium",
-      "page": 523
+      "page": 523,
+      "pageFr": 418
     },
     "quadragesima-1": {
       "title": "De spiritali significatione Quadragesimæ",
-      "page": 524
+      "page": 524,
+      "pageFr": 419
     },
     "quadragesima-2": {
       "title": "De spiritali pænitentia",
-      "page": 525
+      "page": 525,
+      "pageFr": 420
     },
     "quadragesima-3": {
       "title": "De fructibus abstinentiæ",
-      "page": 526
+      "page": 526,
+      "pageFr": 421
     },
     "quadragesima-4": {
       "title": "De fructibus ieiunii",
-      "page": 527
+      "page": 527,
+      "pageFr": 422
     },
     "quadragesima-dominica-1": {
       "title": "De tentatione Domini",
-      "page": 206
+      "page": 206,
+      "pageFr": 89
     },
     "quadragesima-dominica-2": {
       "title": "De transfiguratione Domini",
-      "page": 218
+      "page": 218,
+      "pageFr": 101
     },
     "quadragesima-dominica-3": {
       "title": "De Samaritana",
-      "page": 228
+      "page": 228,
+      "pageFr": 112
     },
     "quadragesima-dominica-4": {
       "title": "De cæco nato",
-      "page": 241
+      "page": 241,
+      "pageFr": 124
     },
     "quadragesima-dominica-5": {
       "title": "De Lazaro",
-      "page": 255
+      "page": 255,
+      "pageFr": 136
     },
     "passio-1": {
       "title": "De virtute Crucis",
-      "page": 528
+      "page": 528,
+      "pageFr": 423
     },
     "passio-2": {
       "title": "De victoria Passionis",
-      "page": 529
+      "page": 529,
+      "pageFr": 424
     },
     "passio-palmis": {
       "title": "De Dominica Passione",
-      "page": 282
+      "page": 282,
+      "pageFr": 160
     },
     "paschalis-1": {
       "title": "De mysterio paschali",
-      "page": 530
+      "page": 530,
+      "pageFr": 425
     },
     "paschalis-2": {
       "title": "De vita nova in Christo",
-      "page": 531
+      "page": 531,
+      "pageFr": 426
     },
     "paschalis-3": {
       "title": "De Christo vivente et semper interpellante pro nobis",
-      "page": 532
+      "page": 532,
+      "pageFr": 427
     },
     "paschalis-4": {
       "title": "De restauratione universi per mysterium paschale",
-      "page": 533
+      "page": 533,
+      "pageFr": 428
     },
     "paschalis-5": {
       "title": "De Christo sacerdote et victima",
-      "page": 534
+      "page": 534,
+      "pageFr": 429
     },
     "ascensio-1": {
       "title": "De mysterio Ascensionis",
-      "page": 535
+      "page": 535,
+      "pageFr": 297
     },
     "ascensio-2": {
       "title": "De mysterio Ascensionis",
-      "page": 536
+      "page": 536,
+      "pageFr": 306
     },
     "pentecostes": {
       "title": "De Dominica Pentecostes",
-      "page": 445
+      "page": 445,
+      "pageFr": 322
     },
     "dominicae-per-annum-1": {
       "title": "De mysterio paschali et de populo Dei",
-      "page": 537
+      "page": 537,
+      "pageFr": 430
     },
     "dominicae-per-annum-2": {
       "title": "De mysterio salutis",
-      "page": 538
+      "page": 538,
+      "pageFr": 431
     },
     "dominicae-per-annum-3": {
       "title": "De salvatione hominis per hominem",
-      "page": 539
+      "page": 539,
+      "pageFr": 432
     },
     "dominicae-per-annum-4": {
       "title": "De historia salutis",
-      "page": 540
+      "page": 540,
+      "pageFr": 433
     },
     "dominicae-per-annum-5": {
       "title": "De creatione",
-      "page": 541
+      "page": 541,
+      "pageFr": 434
     },
     "dominicae-per-annum-6": {
       "title": "De pignore æterni Paschatis",
-      "page": 542
+      "page": 542,
+      "pageFr": 435
     },
     "dominicae-per-annum-7": {
       "title": "De salute per obœdientiam Christi",
-      "page": 543
+      "page": 543,
+      "pageFr": 436
     },
     "dominicae-per-annum-8": {
       "title": "De Ecclesia adunata ex unitate Trinitatis",
-      "page": 544
+      "page": 544,
+      "pageFr": 437
     },
     "communis-1": {
       "title": "De universali restauratione in Christo",
-      "page": 557
+      "page": 557,
+      "pageFr": 450
     },
     "communis-2": {
       "title": "De salute per Christum",
-      "page": 558
+      "page": 558,
+      "pageFr": 451
     },
     "communis-3": {
       "title": "Laudes Deo pro creatione et reformatione hominis",
-      "page": 559
+      "page": 559,
+      "pageFr": 452
     },
     "communis-4": {
       "title": "De laude, dono Dei",
-      "page": 560
+      "page": 560,
+      "pageFr": 453
     },
     "communis-5": {
       "title": "Proclamatio mysterii Christi",
-      "page": 561
+      "page": 561,
+      "pageFr": 454
     },
     "communis-6": {
       "title": "De mysterio salutis in Christo",
-      "page": 562
+      "page": 562,
+      "pageFr": 455
     },
     "trinitas": {
       "title": "De Ss.ma Trinitate",
-      "page": 486
+      "page": 486,
+      "pageFr": 370
     },
     "incarnatio": {
       "title": "De mysterio Incarnationis",
-      "page": 739
+      "page": 739,
+      "pageFr": 653
     },
     "baptisma": {
       "title": "De Baptismate Domini",
-      "page": 191
+      "page": 191,
+      "pageFr": 76
     },
     "cor-iesu": {
       "title": "De sacratissimo Corde Iesu",
-      "page": 493
+      "page": 493,
+      "pageFr": 379
     },
     "crux": {
       "title": "De victoria Crucis gloriosæ",
-      "page": 827
+      "page": 827,
+      "pageFr": 776
     },
     "eucharistia-1": {
       "title": "De sacrificio et de sacramento Christi",
-      "page": 545
+      "page": 545,
+      "pageFr": 438
     },
     "eucharistia-2": {
       "title": "De fructibus Sanctissimæ Eucharistiæ",
-      "page": 546
+      "page": 546,
+      "pageFr": 439
     },
     "praesentatio": {
       "title": "De mysterio Præsentationis Domini",
@@ -195,11 +241,13 @@
     },
     "christus-rex": {
       "title": "De D. N. Iesu Christo universorum Rege",
-      "page": 497
+      "page": 497,
+      "pageFr": 383
     },
     "transfiguratio": {
       "title": "De mysterio Transfigurationis",
-      "page": 800
+      "page": 800,
+      "pageFr": 740
     },
     "dedicatio-1": {
       "title": "De mysterio templi Dei, quod est Ecclesia",
@@ -219,11 +267,13 @@
     },
     "maria-1": {
       "title": "De maternitate B. Mariæ V.",
-      "page": 547
+      "page": 547,
+      "pageFr": 440
     },
     "maria-2": {
       "title": "Ecclesia, verbis Mariæ, laudes Deo persolvit",
-      "page": 548
+      "page": 548,
+      "pageFr": 441
     },
     "maria-immaculata": {
       "title": "De mysterio Mariæ et Ecclesiæ",
@@ -239,55 +289,68 @@
     },
     "angeli": {
       "title": "De gloria Dei per Angelos",
-      "page": 838
+      "page": 838,
+      "pageFr": 792
     },
     "praecursor": {
       "title": "De missione Præcursoris",
-      "page": 773
+      "page": 773,
+      "pageFr": 704
     },
     "ioseph": {
       "title": "De missione S. Ioseph",
-      "page": 734
+      "page": 734,
+      "pageFr": 648
     },
     "petrus-paulus": {
       "title": "De duplici missione Petri et Pauli in Ecclesia",
-      "page": 780
+      "page": 780,
+      "pageFr": 712
     },
     "apostoli-1": {
       "title": "De Apostolis pastoribus populi Dei",
-      "page": 549
+      "page": 549,
+      "pageFr": 442
     },
     "apostoli-2": {
       "title": "De apostolico fundamento et testimonio",
-      "page": 550
+      "page": 550,
+      "pageFr": 443
     },
     "sancti-1": {
       "title": "De gloria Sanctorum",
-      "page": 551
+      "page": 551,
+      "pageFr": 444
     },
     "sancti-2": {
       "title": "De actione Sanctorum",
-      "page": 552
+      "page": 552,
+      "pageFr": 445
     },
     "omnes-sancti": {
       "title": "De gloria matris nostræ Ierusalem",
-      "page": 856
+      "page": 856,
+      "pageFr": 817
     },
     "martyres-1": {
       "title": "De signo et exemplo martyrii",
-      "page": 553
+      "page": 553,
+      "pageFr": 446
     },
     "martyres-2": {
       "title": "De mirabilibus Dei in martyrum victoria",
-      "page": 554
+      "page": 554,
+      "pageFr": 447
     },
     "pastores": {
       "title": "De præsentia sanctorum pastorum in Ecclesia",
-      "page": 555
+      "page": 555,
+      "pageFr": 448
     },
     "virgines": {
       "title": "De signo vitæ consecratæ",
-      "page": 556
+      "page": 556,
+      "pageFr": 449
     },
     "chrisma": {
       "title": "De sacerdotio Christi et de ministerio sacerdotum",
@@ -295,23 +358,28 @@
     },
     "defuncti-1": {
       "title": "De spe resurrectionis in Christo",
-      "page": 563
+      "page": 563,
+      "pageFr": 456
     },
     "defuncti-2": {
       "title": "Christus mortuus est pro vita nostra",
-      "page": 564
+      "page": 564,
+      "pageFr": 457
     },
     "defuncti-3": {
       "title": "Christus, salus et vita",
-      "page": 565
+      "page": 565,
+      "pageFr": 458
     },
     "defuncti-4": {
       "title": "De vita terrena ad gloriam cælestem",
-      "page": 566
+      "page": 566,
+      "pageFr": 459
     },
     "defuncti-5": {
       "title": "De resurrectione nostra per victoriam Christi",
-      "page": 567
+      "page": 567,
+      "pageFr": 460
     }
   },
   "masses": {

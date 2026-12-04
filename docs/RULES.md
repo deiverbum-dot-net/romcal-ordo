@@ -139,4 +139,4 @@ Night Prayer ends with an antiphon to the Blessed Virgin Mary (`antiphona-finali
 6. Saturday of the Blessed Virgin Mary: the common of the Blessed Virgin Mary for the season.
 7. A part may have several prayers, to choose from: `collecta-vel` ("Vel:" in the book), `collecta-pro-papa`, `collecta-pro-episcopo`. The first is the default.
 
-The Latin text is in the private package (`properText(ref)`).
+The Latin text is in the private package (`properText(ref)`), and the French text of the French Missal (AELF, 2021) too (`properTextFr(ref)`, `prefaceTextFr(id)`). The French text was read from a scanned book: prayers whose first letters were repaired are listed in `propers.fr.relire.json`.
