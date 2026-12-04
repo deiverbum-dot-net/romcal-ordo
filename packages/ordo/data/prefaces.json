@@ -439,6 +439,42 @@
     "epiphania/sollemnitas": [
       "epiphania"
     ],
+    "nativitas/feria-2": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3",
+      "epiphania"
+    ],
+    "nativitas/feria-3": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3",
+      "epiphania"
+    ],
+    "nativitas/feria-4": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3",
+      "epiphania"
+    ],
+    "nativitas/feria-5": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3",
+      "epiphania"
+    ],
+    "nativitas/feria-6": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3",
+      "epiphania"
+    ],
+    "nativitas/sabbatum": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3",
+      "epiphania"
+    ],
     "epiphania/baptisma-domini": [
       "baptisma"
     ],
@@ -902,12 +938,32 @@
     ],
     "pascha/ascensio": [
       "ascensio-1",
-      "ascensio-2",
+      "ascensio-2"
+    ],
+    "pascha/6/feria-5": [
       "paschalis-1",
       "paschalis-2",
       "paschalis-3",
       "paschalis-4",
       "paschalis-5"
+    ],
+    "pascha/6/feria-6": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5",
+      "ascensio-1",
+      "ascensio-2"
+    ],
+    "pascha/6/sabbatum": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5",
+      "ascensio-1",
+      "ascensio-2"
     ],
     "pascha/7/dominica": [
       "paschalis-1",

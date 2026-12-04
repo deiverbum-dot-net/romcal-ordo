@@ -1,8 +1,8 @@
 import { GOSPEL_CANTICLE } from './fixed.js';
-import { prefaceData, rubrics, vulgateAntiphons, hours, lectionary, lectionaryMeta, sanctoral } from './data.js';
+import { prefaceData, properData, rubrics, vulgateAntiphons, hours, lectionary, lectionaryMeta, sanctoral } from './data.js';
 import { LDAY, OLM_COMMONS, ROMCAL_COMMONS, sundayLetter, temporalKeys, tempusKey, volume, weekdayNumber } from './keys.js';
 import { profileOf, suits, type Profile } from './profile.js';
-import type { Commune, DayOrdo, Hour, Mass, MassKind, Office, OfficeElement, OrdoOptions, Reading, ResolvedElement, RomcalCalendar, RomcalDay } from './types.js';
+import type { Commune, DayOrdo, Hour, Mass, MassKind, MassPropers, Office, OfficeElement, OrdoOptions, ProperRef, Reading, ResolvedElement, RomcalCalendar, RomcalDay } from './types.js';
 
 const FERIAL = new Set(['MEMORIAL', 'OPTIONAL_MEMORIAL']);
 /** Du soir du Jeudi saint au Samedi saint. */
@@ -123,6 +123,55 @@ export function prefacesOf(d: RomcalDay): string[] {
   }
   // Fériés et mémoires : la préface du temps (aux mémoires, au choix après celle du saint).
   if (!out.length || isMemorial(d)) add(seasonPrefaces(d.weekday ?? d));
+  return out;
+}
+
+// ---- Prières propres de la messe ---------------------------------------------
+const PARTS = ['introitus', 'collecta', 'collecta-post-epiphaniam', 'super-oblata', 'communio', 'post-communionem', 'super-populum'];
+const slotOf = (name: string) => name.startsWith('collecta') ? 'collecta' : name;
+function partsOf(key: string, mass: string, keep: (name: string) => boolean = () => true): ProperRef[] {
+  const m = properData.masses[key]?.[mass], out: ProperRef[] = [];
+  if (!m) return out;
+  for (const name of PARTS) {
+    if (!keep(name)) continue;
+    const refs = name === 'introitus' || name === 'communio' ? m[name] : undefined;
+    if (!refs && !m.parts?.includes(name)) continue;
+    const r: ProperRef = { part: slotOf(name), key, mass };
+    if (r.part !== name) r.name = name;
+    if (refs) r.refs = refs;
+    out.push(r);
+  }
+  return out;
+}
+/**
+ * Prières propres de la messe du jour, d'après le Missel romain (2008) : pour chacune, où elle est imprimée.
+ * Fériés du temps ordinaire : la collecte du dimanche. Temps de Noël après le 1er janvier : messes de férie (collecte
+ * différente avant et après l'Épiphanie). Mémoires : ce qui manque vient de la férie (en Avent, Carême, temps pascal) ;
+ * sinon du commun, qui n'est pas encore extrait.
+ */
+export function propersOf(d: RomcalDay): MassPropers[] {
+  if (d.id === 'holy_saturday') return [];
+  const t = temporalKeys(d), dow = d.calendar.dayOfWeek;
+  let key: string, keep: ((n: string) => boolean) | undefined;
+  let m: RegExpExecArray | null;
+  if (t && (m = /^per-annum\/(\d+)\/(feria-\d|sabbatum)$/.exec(t.office))) { key = `per-annum/${m[1]}/dominica`; keep = (n) => n === 'collecta'; }
+  else if (t && /^nativitas\/01-\d\d$/.test(t.office)) { key = `nativitas/${LDAY[dow]}`; keep = (n) => n !== 'collecta-post-epiphaniam'; }
+  else if (t && /^epiphania\/(feria-\d|sabbatum)$/.test(t.office)) { key = `nativitas/${LDAY[dow]}`; keep = (n) => n !== 'collecta'; }
+  else if (t) key = [t.office, ...(t.also ?? [])].map((k) => k.replace(/^sancti\/\d\//, 'sancti/')).find((k) => properData.masses[k]) ?? t.office;
+  else key = `sancti/${d.date.slice(5)}`;
+  const out = Object.keys(properData.masses[key] ?? {}).map((mass) => ({ mass, parts: partsOf(key, mass, keep) }));
+  // Mémoire (et saint absent du Missel de 2008) : ce qui manque vient de la férie ; au temps ordinaire,
+  // les oraisons d'un dimanche du temps ordinaire (PGMR 363). Le commun, autre choix permis, n'est pas encore extrait.
+  if (!t && d.weekday && (isMemorial(d) || !out.length)) {
+    const w = temporalKeys(d.weekday), ot = w && /^per-annum\/(\d+)\//.exec(w.office);
+    const fer = ot ? partsOf(`per-annum/${ot[1]}/dominica`, '', (n) => !['introitus', 'communio'].includes(n)) : propersOf(d.weekday)[0]?.parts ?? [];
+    if (!out.length) out.push({ mass: '', parts: [] });
+    for (const p of out) {
+      const has = new Set(p.parts.map((x) => x.part)), own = p.parts.length > 0;
+      p.parts.push(...fer.filter((x) => !has.has(x.part) && (!own || x.part !== 'collecta')));
+      p.parts.sort((a, b) => PARTS.indexOf(a.name ?? a.part) - PARTS.indexOf(b.name ?? b.part));
+    }
+  }
   return out;
 }
 
@@ -450,7 +499,7 @@ export function officeOf(day0: RomcalDay, opt: OrdoOptions = {}): Office {
 }
 /** Tout ce que l'ordo donne pour une célébration de romcal. */
 export function ordoOf(d: RomcalDay, opt?: OrdoOptions): DayOrdo {
-  return { date: d.date, id: d.id, rank: d.rank, sundayCycle: sundayLetter(d), weekdayCycle: weekdayNumber(d), masses: massesOf(d), prefaces: prefacesOf(d), office: officeOf(d, opt) };
+  return { date: d.date, id: d.id, rank: d.rank, sundayCycle: sundayLetter(d), weekdayCycle: weekdayNumber(d), masses: massesOf(d), prefaces: prefacesOf(d), propers: propersOf(d), office: officeOf(d, opt) };
 }
 /** Applique `ordoOf` à un calendrier entier ; plusieurs entrées par date si romcal propose plusieurs célébrations. */
 export function ordoCalendar(cal: RomcalCalendar, opt?: OrdoOptions): Record<string, DayOrdo[]> {

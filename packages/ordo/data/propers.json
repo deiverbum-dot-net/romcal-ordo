@@ -1,0 +1,4838 @@
+{
+  "source": "Missale Romanum, editio typica tertia emendata, 2008",
+  "masses": {
+    "adventus/1/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 24, 1-3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 84, 13"
+        ]
+      }
+    },
+    "adventus/1/feria-2": {
+      "": {
+        "introitus": [
+          "Cf. Ier 31, 10; Is 35, 4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 105, 4-5; Is 38, 3"
+        ]
+      }
+    },
+    "adventus/1/feria-3": {
+      "": {
+        "introitus": [
+          "Cf. Zac 14, 5.7"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/1/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Hab 2, 3; 1 Cor 4, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/1/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ps 118, 151-152"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Tit 2, 12-13"
+        ]
+      }
+    },
+    "adventus/1/feria-6": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Phil 3, 20-21"
+        ]
+      }
+    },
+    "adventus/1/sabbatum": {
+      "": {
+        "introitus": [
+          "Cf. Ps 79, 4.2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ap 22, 12"
+        ]
+      }
+    },
+    "adventus/2/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Is 30, 19.30"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Bar 5, 5; 4, 36"
+        ]
+      }
+    },
+    "adventus/2/feria-2": {
+      "": {
+        "introitus": [
+          "Cf. Ier 31, 10; Is 35, 4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 105, 4-5; Is 38, 3"
+        ]
+      }
+    },
+    "adventus/2/feria-3": {
+      "": {
+        "introitus": [
+          "Cf. Zac 14, 5.7"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/2/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Hab 2, 3; 1 Cor 4, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/2/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ps 118, 151-152"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Tit 2, 12-13"
+        ]
+      }
+    },
+    "adventus/2/feria-6": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Phil 3, 20-21"
+        ]
+      }
+    },
+    "adventus/2/sabbatum": {
+      "": {
+        "introitus": [
+          "Cf. Ps 79, 4.2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ap 22, 12"
+        ]
+      }
+    },
+    "adventus/3/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Phil 4, 4-5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Is 35, 4"
+        ]
+      }
+    },
+    "adventus/3/feria-2": {
+      "": {
+        "introitus": [
+          "Cf. Ier 31, 10; Is 35, 4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 105, 4-5; Is 38, 3"
+        ]
+      }
+    },
+    "adventus/3/feria-3": {
+      "": {
+        "introitus": [
+          "Cf. Zac 14, 5.7"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/3/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Hab 2, 3; 1 Cor 4, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/3/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ps 118, 151-152"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Tit 2, 12-13"
+        ]
+      }
+    },
+    "adventus/3/feria-6": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Phil 3, 20-21"
+        ]
+      }
+    },
+    "adventus/4/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Is 45, 8"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/12-17": {
+      "": {
+        "introitus": [
+          "Cf. Is 49, 13"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Agg 2, 7"
+        ]
+      }
+    },
+    "adventus/12-18": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/12-19": {
+      "": {
+        "introitus": [
+          "Cf. Hebr 10, 37"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/12-20": {
+      "": {
+        "introitus": [
+          "Cf. Is 11, 1; 40, 5; Lc 3, 6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/12-21": {
+      "": {
+        "introitus": [
+          "Cf. Is 7, 14; 8, 10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 1, 45"
+        ]
+      }
+    },
+    "adventus/12-22": {
+      "": {
+        "introitus": [
+          "Ps 23, 7"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "adventus/12-23": {
+      "": {
+        "introitus": [
+          "Cf. Is 9, 5; Ps 71, 17"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ap 3, 20"
+        ]
+      }
+    },
+    "adventus/12-24": {
+      "matutinam": {
+        "introitus": [
+          "Cf. Gal 4, 4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "nativitas/12-25": {
+      "in-vigilia": {
+        "introitus": [
+          "Cf. Ex 16, 6-7"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Is 40, 5"
+        ]
+      },
+      "in-nocte": {
+        "introitus": [
+          "Ps 2, 7",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      },
+      "in-aurora": {
+        "introitus": [
+          "Cf. Is 9, 1.5; Lc 1, 33"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Zac 9, 9"
+        ]
+      },
+      "in-die": {
+        "introitus": [
+          "Cf. Is 9, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 97, 3"
+        ]
+      }
+    },
+    "nativitas/sancta-familia": {
+      "": {
+        "introitus": [
+          "Lc 2, 16"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Bar 3, 38"
+        ]
+      }
+    },
+    "nativitas/12-29": {
+      "": {
+        "introitus": [
+          "Io 3, 16"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "nativitas/12-30": {
+      "": {
+        "introitus": [
+          "Sap 18, 14-15"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 1, 16"
+        ]
+      }
+    },
+    "nativitas/12-31": {
+      "": {
+        "introitus": [
+          "Cf. Is 9, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "1 Io 4, 9"
+        ]
+      }
+    },
+    "nativitas/01-01/2": {
+      "": {
+        "introitus": [
+          "",
+          "Cf. Is 9, 1.5; Lc 1, 33"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Hebr 13, 8"
+        ]
+      }
+    },
+    "nativitas/dominica-2": {
+      "": {
+        "introitus": [
+          "Sap 18, 14-15"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 1, 12"
+        ]
+      }
+    },
+    "epiphania/sollemnitas": {
+      "in-vigilia": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ap 21, 23"
+        ]
+      },
+      "in-die": {
+        "introitus": [
+          "Cf. Mal 3, 1; 1 Chr 29, 12"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 2, 2"
+        ]
+      }
+    },
+    "nativitas/feria-2": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "collecta-post-epiphaniam",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 1, 14"
+        ]
+      }
+    },
+    "nativitas/feria-3": {
+      "": {
+        "introitus": [
+          "Ps 117, 26-27"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-post-epiphaniam",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Eph 2, 4; Rom 8, 3"
+        ]
+      }
+    },
+    "nativitas/feria-4": {
+      "": {
+        "introitus": [
+          "Is 9, 1"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-post-epiphaniam",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "1 Io 1, 2"
+        ]
+      }
+    },
+    "nativitas/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Io 1, 1"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-post-epiphaniam",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "nativitas/feria-6": {
+      "": {
+        "introitus": [
+          "Ps 111, 4"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-post-epiphaniam",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "1 Io 4, 9"
+        ]
+      }
+    },
+    "nativitas/sabbatum": {
+      "": {
+        "introitus": [
+          "Gal 4, 4-5"
+        ],
+        "parts": [
+          "collecta",
+          "collecta-post-epiphaniam",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 1, 16"
+        ]
+      }
+    },
+    "epiphania/baptisma-domini": {
+      "": {
+        "introitus": [
+          "Cf. Mt 3, 16-17"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 1, 32.34"
+        ]
+      }
+    },
+    "quadragesima/cineres/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Sap 11, 24.25.27"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. Ps 1, 2-3"
+        ]
+      }
+    },
+    "quadragesima/cineres/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ps 54, 17-20.23"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. Ps 50, 12"
+        ]
+      }
+    },
+    "quadragesima/cineres/feria-6": {
+      "": {
+        "introitus": [
+          "Ps 29, 11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/cineres/sabbatum": {
+      "": {
+        "introitus": [
+          "Cf. Ps 68, 17"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Mt 9, 13"
+        ]
+      }
+    },
+    "quadragesima/1/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 90, 15-16"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Mt 4, 4",
+          "Cf. Ps 90, 4"
+        ]
+      }
+    },
+    "quadragesima/1/feria-2": {
+      "": {
+        "introitus": [
+          "Cf. Ps 122, 2-3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Mt 25, 40.34"
+        ]
+      }
+    },
+    "quadragesima/1/feria-3": {
+      "": {
+        "introitus": [
+          "Cf. Ps 89, 1-2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. Ps 4, 2"
+        ]
+      }
+    },
+    "quadragesima/1/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Ps 24, 6.2.22"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. Ps 5, 12"
+        ]
+      }
+    },
+    "quadragesima/1/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ps 5, 2-3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/1/feria-6": {
+      "": {
+        "introitus": [
+          "Cf. Ps 24, 17-18"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Ez 33, 11"
+        ]
+      }
+    },
+    "quadragesima/1/sabbatum": {
+      "": {
+        "introitus": [
+          "Cf. Ps 18, 8"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Mt 5, 48"
+        ]
+      }
+    },
+    "quadragesima/2/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 26, 8-9",
+          "Cf. Ps 24, 6.2.22"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Mt 17, 5"
+        ]
+      }
+    },
+    "quadragesima/2/feria-2": {
+      "": {
+        "introitus": [
+          "Cf. Ps 25, 11-12"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Lc 6, 36"
+        ]
+      }
+    },
+    "quadragesima/2/feria-3": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Ps 9, 2-3"
+        ]
+      }
+    },
+    "quadragesima/2/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Ps 37, 22-23"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Mt 20, 28"
+        ]
+      }
+    },
+    "quadragesima/2/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ps 138, 23-24"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Ps 118, 1"
+        ]
+      }
+    },
+    "quadragesima/2/feria-6": {
+      "": {
+        "introitus": [
+          "Cf. Ps 30, 2.5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/2/sabbatum": {
+      "": {
+        "introitus": [
+          "Ps 144, 8-9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/3/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 24, 15-16",
+          "Cf. Ez 36, 23-26"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ]
+      }
+    },
+    "quadragesima/3/feria-2": {
+      "": {
+        "introitus": [
+          "Ps 83, 3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Ps 116, 1.2"
+        ]
+      }
+    },
+    "quadragesima/3/feria-3": {
+      "": {
+        "introitus": [
+          "Cf. Ps 16, 6.8"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. Ps 14, 1-2"
+        ]
+      }
+    },
+    "quadragesima/3/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Ps 118, 133"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. Ps 15, 11"
+        ]
+      }
+    },
+    "quadragesima/3/feria-5": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Ps 118, 4-5"
+        ]
+      }
+    },
+    "quadragesima/3/feria-6": {
+      "": {
+        "introitus": [
+          "Ps 85, 8.10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. Mc 12, 33"
+        ]
+      }
+    },
+    "quadragesima/3/sabbatum": {
+      "": {
+        "introitus": [
+          "Ps 102, 2-3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/4/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Is 66, 10-11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ]
+      }
+    },
+    "quadragesima/4/feria-2": {
+      "": {
+        "introitus": [
+          "Cf. Ps 30, 7-8"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/4/feria-3": {
+      "": {
+        "introitus": [
+          "Cf. Is 55, 1"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. Ps 22, 1-2"
+        ]
+      }
+    },
+    "quadragesima/4/feria-4": {
+      "": {
+        "introitus": [
+          "Ps 68, 14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/4/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ps 104, 3-4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Ier 31, 33"
+        ]
+      }
+    },
+    "quadragesima/4/feria-6": {
+      "": {
+        "introitus": [
+          "Cf. Ps 53, 3-4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Eph 1, 7"
+        ]
+      }
+    },
+    "quadragesima/4/sabbatum": {
+      "": {
+        "introitus": [
+          "Cf. Ps 17, 5-7"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. 1 Petr 1, 18-19"
+        ]
+      }
+    },
+    "quadragesima/5/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 42, 1-2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ]
+      }
+    },
+    "quadragesima/5/feria-2": {
+      "": {
+        "introitus": [
+          "Cf. Ps 55, 2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ]
+      }
+    },
+    "quadragesima/5/feria-3": {
+      "": {
+        "introitus": [
+          "Ps 26, 14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/5/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Ps 17, 48-49"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Col 1, 13-14"
+        ]
+      }
+    },
+    "quadragesima/5/feria-5": {
+      "": {
+        "introitus": [
+          "Hebr 9, 15"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Rom 8, 32"
+        ]
+      }
+    },
+    "quadragesima/5/feria-6": {
+      "": {
+        "introitus": [
+          "Ps 30, 10.16.18"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "1 Petr 2, 24"
+        ]
+      }
+    },
+    "quadragesima/5/sabbatum": {
+      "": {
+        "introitus": [
+          "Cf. Ps 21, 20.7"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. Io 11, 52"
+        ]
+      }
+    },
+    "quadragesima/hebdomada-sancta/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Io 12, 1.12-13; Ps 23, 9-10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/hebdomada-sancta/feria-2": {
+      "": {
+        "introitus": [
+          "Cf. Ps 34, 1-2; 139, 8"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          "Cf. Ps 101, 3"
+        ]
+      }
+    },
+    "quadragesima/hebdomada-sancta/feria-3": {
+      "": {
+        "introitus": [
+          "Cf. Ps 26, 12"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/hebdomada-sancta/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Phil 2, 10.8.11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem",
+          "super-populum"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "quadragesima/hebdomada-sancta/feria-5": {
+      "chrismatis": {
+        "introitus": [
+          "Ap 1, 6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 88, 2"
+        ]
+      }
+    },
+    "triduum/feria-5": {
+      "vespertinam": {
+        "introitus": [
+          "Cf. Gal 6, 14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "1 Cor 11, 24-25"
+        ]
+      }
+    },
+    "triduum/feria-6": {
+      "": {
+        "parts": [
+          "collecta",
+          "post-communionem",
+          "super-populum"
+        ]
+      }
+    },
+    "pascha/1/dominica": {
+      "in-vigilia": {
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "1 Cor 5, 7-8"
+        ]
+      },
+      "in-die": {
+        "introitus": [
+          "Cf. Ps 138, 18.5-6",
+          "Lc 24, 34; cf. Ap 1, 6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "1 Cor 5, 7-8"
+        ]
+      }
+    },
+    "pascha/1/feria-2": {
+      "": {
+        "introitus": [
+          "Ex 13, 5.9",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "pascha/1/feria-3": {
+      "": {
+        "introitus": [
+          "Cf. Sir 15, 3-4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "pascha/1/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Mt 25, 34"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 24, 35"
+        ]
+      }
+    },
+    "pascha/1/feria-5": {
+      "": {
+        "introitus": [
+          "Sap 10, 20-21"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. 1 Petr 2, 9"
+        ]
+      }
+    },
+    "pascha/1/feria-6": {
+      "": {
+        "introitus": [
+          "Cf. Ps 77, 53"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 21, 12-13"
+        ]
+      }
+    },
+    "pascha/1/sabbatum": {
+      "": {
+        "introitus": [
+          "Ps 104, 43"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Gal 3, 27"
+        ]
+      }
+    },
+    "pascha/2/dominica": {
+      "": {
+        "introitus": [
+          "1 Petr 2, 2",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 20, 27"
+        ]
+      }
+    },
+    "pascha/2/feria-2": {
+      "": {
+        "introitus": [
+          "Rom 6, 9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 20, 19"
+        ]
+      }
+    },
+    "pascha/2/feria-3": {
+      "": {
+        "introitus": [
+          "Ap 19, 7.6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 24, 46.26"
+        ]
+      }
+    },
+    "pascha/2/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Ps 17, 50; 21, 23"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 15, 16.19"
+        ]
+      }
+    },
+    "pascha/2/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ps 67, 8-9.20"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 28, 20"
+        ]
+      }
+    },
+    "pascha/2/feria-6": {
+      "": {
+        "introitus": [
+          "Ap 5, 9-10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Rom 4, 25"
+        ]
+      }
+    },
+    "pascha/2/sabbatum": {
+      "": {
+        "introitus": [
+          "Cf. 1 Petr 2, 9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 17, 24"
+        ]
+      }
+    },
+    "pascha/3/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 65, 1-2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 24, 35"
+        ]
+      }
+    },
+    "pascha/3/feria-2": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 14, 27"
+        ]
+      }
+    },
+    "pascha/3/feria-3": {
+      "": {
+        "introitus": [
+          "Ap 19, 5; 12, 10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "pascha/3/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Ps 70, 8.23"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "pascha/3/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ex 15, 1-2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "pascha/3/feria-6": {
+      "": {
+        "introitus": [
+          "Ap 5, 12"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "pascha/3/sabbatum": {
+      "": {
+        "introitus": [
+          "Col 2, 12"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "pascha/4/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 32, 5-6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "pascha/4/feria-2": {
+      "": {
+        "introitus": [
+          "Rom 6, 9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 20, 19"
+        ]
+      }
+    },
+    "pascha/4/feria-3": {
+      "": {
+        "introitus": [
+          "Ap 19, 7.6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 24, 46.26"
+        ]
+      }
+    },
+    "pascha/4/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Ps 17, 50; 21, 23"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 15, 16.19"
+        ]
+      }
+    },
+    "pascha/4/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ps 67, 8-9.20"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 28, 20"
+        ]
+      }
+    },
+    "pascha/4/feria-6": {
+      "": {
+        "introitus": [
+          "Ap 5, 9-10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Rom 4, 25"
+        ]
+      }
+    },
+    "pascha/4/sabbatum": {
+      "": {
+        "introitus": [
+          "Cf. 1 Petr 2, 9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "pascha/5/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 97, 1-2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 15, 1.5"
+        ]
+      }
+    },
+    "pascha/5/feria-2": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 14, 27"
+        ]
+      }
+    },
+    "pascha/5/feria-3": {
+      "": {
+        "introitus": [
+          "Ap 19, 5; 12, 10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "pascha/5/feria-4": {
+      "": {
+        "introitus": [
+          "Cf. Ps 70, 8.23"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "pascha/5/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ex 15, 1-2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "pascha/5/feria-6": {
+      "": {
+        "introitus": [
+          "Ap 5, 12"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "pascha/5/sabbatum": {
+      "": {
+        "introitus": [
+          "Col 2, 12"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "pascha/6/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Is 48, 20"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "pascha/6/feria-2": {
+      "": {
+        "introitus": [
+          "Rom 6, 9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 20, 19"
+        ]
+      }
+    },
+    "pascha/6/feria-3": {
+      "": {
+        "introitus": [
+          "Ap 19, 7.6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 24, 46.26"
+        ]
+      }
+    },
+    "pascha/6/feria-4": {
+      "matutinam": {
+        "introitus": [
+          "Cf. Ps 17, 50; 21, 23"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 15, 16.19"
+        ]
+      }
+    },
+    "pascha/ascensio": {
+      "in-vigilia": {
+        "introitus": [
+          "Ps 67, 33.35"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Hebr 10, 12"
+        ]
+      },
+      "in-die": {
+        "introitus": [
+          "Act 1, 11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "pascha/6/feria-5": {
+      "": {
+        "introitus": [
+          "Cf. Ps 67, 8-9.20"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 28, 20"
+        ]
+      }
+    },
+    "pascha/6/feria-6": {
+      "": {
+        "introitus": [
+          "Ap 5, 9-10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Rom 4, 25"
+        ]
+      }
+    },
+    "pascha/6/sabbatum": {
+      "": {
+        "introitus": [
+          "Cf. 1 Petr 2, 9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 17, 24"
+        ]
+      }
+    },
+    "pascha/7/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 26, 7-9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 17, 22"
+        ]
+      }
+    },
+    "pascha/7/feria-2": {
+      "": {
+        "introitus": [
+          "Act 1, 8"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 14, 18; 16, 22"
+        ]
+      }
+    },
+    "pascha/7/feria-3": {
+      "": {
+        "introitus": [
+          "Ap 1, 17-18"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 14, 26"
+        ]
+      }
+    },
+    "pascha/7/feria-4": {
+      "": {
+        "introitus": [
+          "Ps 46, 2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 15, 26-27"
+        ]
+      }
+    },
+    "pascha/7/feria-5": {
+      "": {
+        "introitus": [
+          "Hebr 4, 16"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 16, 7"
+        ]
+      }
+    },
+    "pascha/7/feria-6": {
+      "": {
+        "introitus": [
+          "Ap 1, 5-6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 16, 13"
+        ]
+      }
+    },
+    "pascha/7/sabbatum": {
+      "matutinam": {
+        "introitus": [
+          "Act 1, 14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 16, 14"
+        ]
+      }
+    },
+    "pascha/pentecostes": {
+      "in-vigilia": {
+        "introitus": [
+          "Rom 5, 5; cf. 8, 11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 7, 37"
+        ]
+      },
+      "in-die": {
+        "introitus": [
+          "Sap 1, 7",
+          "Rom 5, 5; cf. 8, 11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Act 2, 4.11"
+        ]
+      }
+    },
+    "per-annum/1/dominica": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 35, 10",
+          "Io 10, 10"
+        ]
+      }
+    },
+    "per-annum/2/dominica": {
+      "": {
+        "introitus": [
+          "Ps 65, 4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 22, 5",
+          ""
+        ]
+      }
+    },
+    "per-annum/3/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 95, 1.6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 33, 6",
+          ""
+        ]
+      }
+    },
+    "per-annum/4/dominica": {
+      "": {
+        "introitus": [
+          "Ps 105, 47"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 30, 17-18",
+          "Mt 5, 3-4"
+        ]
+      }
+    },
+    "per-annum/5/dominica": {
+      "": {
+        "introitus": [
+          "Ps 94, 6-7"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 106, 8-9",
+          "Mt 5, 5-6"
+        ]
+      }
+    },
+    "per-annum/6/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 30, 3-4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 77, 29-30",
+          ""
+        ]
+      }
+    },
+    "per-annum/7/dominica": {
+      "": {
+        "introitus": [
+          "Ps 12, 6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 9, 2-3",
+          "Io 11, 27"
+        ]
+      }
+    },
+    "per-annum/8/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 17, 19-20"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 12, 6",
+          "Mt 28, 20"
+        ]
+      }
+    },
+    "per-annum/9/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 24, 16.18"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 16, 6",
+          "Mc 11, 23.24"
+        ]
+      }
+    },
+    "per-annum/10/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 26, 1-2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 17, 3",
+          ""
+        ]
+      }
+    },
+    "per-annum/11/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 26, 7.9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 26, 4",
+          "Io 17, 11"
+        ]
+      }
+    },
+    "per-annum/12/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 27, 8-9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 144, 15",
+          "Io 10, 11.15"
+        ]
+      }
+    },
+    "per-annum/13/dominica": {
+      "": {
+        "introitus": [
+          "Ps 46, 2"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 102, 1",
+          "Io 17, 20-21"
+        ]
+      }
+    },
+    "per-annum/14/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 47, 10-11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 33, 9",
+          ""
+        ]
+      }
+    },
+    "per-annum/15/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 16, 15"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 83, 4-5",
+          "Io 6, 57"
+        ]
+      }
+    },
+    "per-annum/16/dominica": {
+      "": {
+        "introitus": [
+          "Ps 53, 6.8"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 110, 4-5",
+          "Ap 3, 20"
+        ]
+      }
+    },
+    "per-annum/17/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 67, 6-7.36"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 102, 2",
+          ""
+        ]
+      }
+    },
+    "per-annum/18/dominica": {
+      "": {
+        "introitus": [
+          "Ps 69, 2.6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Sap 16, 20",
+          "Io 6, 35"
+        ]
+      }
+    },
+    "per-annum/19/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 73, 20.19.22.23"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 147, 12.14",
+          ""
+        ]
+      }
+    },
+    "per-annum/20/dominica": {
+      "": {
+        "introitus": [
+          "Ps 83, 10-11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 129, 7",
+          "Io 6, 51-52"
+        ]
+      }
+    },
+    "per-annum/21/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 85, 1-3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 103, 13-15",
+          "Io 6, 54"
+        ]
+      }
+    },
+    "per-annum/22/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 85, 3.5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 30, 20",
+          "Mt 5, 9-10"
+        ]
+      }
+    },
+    "per-annum/23/dominica": {
+      "": {
+        "introitus": [
+          "Ps 118, 137.124"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 41, 2-3",
+          ""
+        ]
+      }
+    },
+    "per-annum/24/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Sir 36, 18"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 35, 8",
+          ""
+        ]
+      }
+    },
+    "per-annum/25/dominica": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 118, 4-5",
+          ""
+        ]
+      }
+    },
+    "per-annum/26/dominica": {
+      "": {
+        "introitus": [
+          "Dan 3, 31.29.30.43.42"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 118, 49-50",
+          "1 Io 3, 16"
+        ]
+      }
+    },
+    "per-annum/27/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Est 4, 17"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lam 3, 25",
+          "Cf. 1 Cor 10, 17"
+        ]
+      }
+    },
+    "per-annum/28/dominica": {
+      "": {
+        "introitus": [
+          "Ps 129, 3-4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 33, 11",
+          ""
+        ]
+      }
+    },
+    "per-annum/29/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 16, 6.8"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 32, 18-19",
+          ""
+        ]
+      }
+    },
+    "per-annum/30/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 104, 3-4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 19, 6",
+          "Eph 5, 2"
+        ]
+      }
+    },
+    "per-annum/31/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 37, 22-23"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 15, 11",
+          "Io 6, 58"
+        ]
+      }
+    },
+    "per-annum/32/dominica": {
+      "": {
+        "introitus": [
+          "Cf. Ps 87, 3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 22, 1-2",
+          "Lc 24, 35"
+        ]
+      }
+    },
+    "per-annum/33/dominica": {
+      "": {
+        "introitus": [
+          "Ier 29, 11.12.14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 72, 28",
+          "Mc 11, 23-24"
+        ]
+      }
+    },
+    "per-annum/trinitas": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "per-annum/corpus-christi": {
+      "": {
+        "introitus": [
+          "Cf. Ps 80, 17"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 6, 57"
+        ]
+      }
+    },
+    "per-annum/cor-iesu": {
+      "": {
+        "introitus": [
+          "Ps 32, 11.19"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 7, 37-38"
+        ]
+      }
+    },
+    "per-annum/34/dominica": {
+      "": {
+        "introitus": [
+          "Ap 5, 12; 1, 6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 28, 10-11"
+        ]
+      }
+    },
+    "sancti/01-02": {
+      "": {
+        "introitus": [
+          "Cf. Sir 44, 15.14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. 1 Cor 1, 23-24"
+        ]
+      }
+    },
+    "sancti/01-03": {
+      "": {
+        "introitus": [
+          "Phil 2, 10-11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 8, 2"
+        ]
+      }
+    },
+    "sancti/01-07": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/01-13": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/01-17": {
+      "": {
+        "introitus": [
+          "Cf. Ps 91, 13-14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "sancti/01-20": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/01-21": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/01-22": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/01-24": {
+      "": {
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "sancti/01-25": {
+      "": {
+        "introitus": [
+          "2 Tim 1, 12; 4, 8"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Gal 2, 20"
+        ]
+      }
+    },
+    "sancti/01-26": {
+      "": {
+        "introitus": [
+          "Ps 95, 3-4"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mc 16, 15; Mt 28, 20"
+        ]
+      }
+    },
+    "sancti/01-27": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/01-28": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/01-31": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/02-02": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 2, 30-31"
+        ]
+      }
+    },
+    "sancti/02-03": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/02-05": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/02-06": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/02-08": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/02-10": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/02-11": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/02-14": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/02-17": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/02-21": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/02-22": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 16, 16.18"
+        ]
+      }
+    },
+    "sancti/02-23": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/03-04": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/03-07": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "2 Cor 4, 11"
+        ]
+      }
+    },
+    "sancti/03-08": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/03-09": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/03-17": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/03-18": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/03-19": {
+      "": {
+        "introitus": [
+          "Cf. Lc 12, 42"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 25, 21"
+        ]
+      }
+    },
+    "sancti/03-23": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/03-25": {
+      "": {
+        "introitus": [
+          "Hebr 10, 5.7"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Is 7, 14"
+        ]
+      }
+    },
+    "sancti/04-02": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/04-04": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/04-05": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/04-07": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/04-11": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/04-13": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/04-21": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/04-23": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/04-24": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/04-25": {
+      "": {
+        "introitus": [
+          "Mc 16, 15"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 28, 20"
+        ]
+      }
+    },
+    "sancti/04-28": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/04-29": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "sancti/04-30": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/05-01": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Col 3, 17"
+        ]
+      }
+    },
+    "sancti/05-02": {
+      "": {
+        "introitus": [
+          "Cf. Sir 15, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "1 Cor 3, 11"
+        ]
+      }
+    },
+    "sancti/05-03": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 14, 8-9"
+        ]
+      }
+    },
+    "sancti/05-12": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/05-13": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/05-14": {
+      "": {
+        "introitus": [
+          "Io 15, 16"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 15, 12"
+        ]
+      }
+    },
+    "sancti/05-18": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/05-20": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/05-21": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/05-22": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/05-25": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/05-26": {
+      "": {
+        "introitus": [
+          "Rom 5, 5; cf. 8, 11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 15, 9"
+        ]
+      }
+    },
+    "sancti/05-27": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/05-31": {
+      "": {
+        "introitus": [
+          "Cf. Ps 65, 16",
+          "Ps 12, 6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 1, 48-49",
+          ""
+        ]
+      }
+    },
+    "sancti/06-01": {
+      "": {
+        "introitus": [
+          "Cf. Ps 118, 85.46"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. 1 Cor 2, 2"
+        ]
+      }
+    },
+    "sancti/06-02": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/06-03": {
+      "": {
+        "introitus": [
+          "Cf. Sap 3, 6-7.9"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 115, 15"
+        ]
+      }
+    },
+    "sancti/06-05": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/06-06": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/06-09": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/06-11": {
+      "": {
+        "introitus": [
+          "Cf. Act 11, 24"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/06-13": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/06-19": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/06-21": {
+      "": {
+        "introitus": [
+          "Cf. Ps 23, 4.3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 77, 24-25"
+        ]
+      }
+    },
+    "sancti/06-22": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/06-24": {
+      "in-vigilia": {
+        "introitus": [
+          "Lc 1, 15.14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 1, 68"
+        ]
+      },
+      "in-die": {
+        "introitus": [
+          "Io 1, 6-7; Lc 1, 17"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 1, 78"
+        ]
+      }
+    },
+    "sancti/06-27": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/06-28": {
+      "": {
+        "introitus": [
+          "Mal 2, 6"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 15, 4-5"
+        ]
+      }
+    },
+    "sancti/06-29": {
+      "in-vigilia": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 21, 15.17"
+        ]
+      },
+      "in-die": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 16, 16.18"
+        ]
+      }
+    },
+    "sancti/06-30": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-03": {
+      "": {
+        "introitus": [
+          "Cf. Ps 117, 28.21"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 20, 27"
+        ]
+      }
+    },
+    "sancti/07-04": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-05": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-06": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-09": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-11": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 12, 42"
+        ]
+      }
+    },
+    "sancti/07-13": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-14": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-15": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-16": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-20": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-21": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-22": {
+      "": {
+        "introitus": [
+          "Io 20, 17"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "2 Cor 5, 14.15"
+        ]
+      }
+    },
+    "sancti/07-23": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-24": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-25": {
+      "": {
+        "introitus": [
+          "Cf. Mt 4, 18.21"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/07-26": {
+      "": {
+        "introitus": [
+          "Cf. Sir 44, 1.25"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 23, 5"
+        ]
+      }
+    },
+    "sancti/07-29": {
+      "": {
+        "introitus": [
+          "Cf. Lc 10, 38"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 11, 27"
+        ]
+      }
+    },
+    "sancti/07-30": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/07-31": {
+      "": {
+        "introitus": [
+          "Cf. Phil 2, 10-11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 12, 49"
+        ]
+      }
+    },
+    "sancti/08-01": {
+      "": {
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "sancti/08-02": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-04": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-05": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-06": {
+      "": {
+        "introitus": [
+          "Cf. Mt 17, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. 1 Io 3, 2"
+        ]
+      }
+    },
+    "sancti/08-07": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-08": {
+      "": {
+        "introitus": [
+          "Cf. Sir 15, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 12, 42"
+        ]
+      }
+    },
+    "sancti/08-09": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-10": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 12, 26"
+        ]
+      }
+    },
+    "sancti/08-11": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-12": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-13": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-14": {
+      "": {
+        "introitus": [
+          "Mt 25, 34.40"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 15, 13"
+        ]
+      }
+    },
+    "sancti/08-15": {
+      "in-vigilia": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 11, 27"
+        ]
+      },
+      "in-die": {
+        "introitus": [
+          "Cf. Apoc 12, 1",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 1, 48-49"
+        ]
+      }
+    },
+    "sancti/08-16": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-19": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-20": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 15, 9"
+        ]
+      }
+    },
+    "sancti/08-21": {
+      "": {
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "sancti/08-22": {
+      "": {
+        "introitus": [
+          "Cf. Ps 44, 10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 1, 45"
+        ]
+      }
+    },
+    "sancti/08-23": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-24": {
+      "": {
+        "introitus": [
+          "Cf. Ps 95, 2-3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 22, 29-30"
+        ]
+      }
+    },
+    "sancti/08-25": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-27": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/08-28": {
+      "": {
+        "introitus": [
+          "Cf. Sir 15, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 23, 10.8"
+        ]
+      }
+    },
+    "sancti/08-29": {
+      "": {
+        "introitus": [
+          "Cf. Ps 118, 46-47"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/09-03": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/09-08": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Is 7, 14; Mt 1, 21"
+        ]
+      }
+    },
+    "sancti/09-09": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/09-12": {
+      "": {
+        "introitus": [
+          "Cf. Iudt 13, 18-19"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 1, 48"
+        ]
+      }
+    },
+    "sancti/09-13": {
+      "": {
+        "introitus": [
+          "Cf. Dan 12, 3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. 1 Cor 1, 23-24"
+        ]
+      }
+    },
+    "sancti/09-14": {
+      "": {
+        "introitus": [
+          "Cf. Gal 6, 14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/09-15": {
+      "": {
+        "introitus": [
+          "Cf. Lc 2, 34-35"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. 1 Petr 4, 13"
+        ]
+      }
+    },
+    "sancti/09-16": {
+      "": {
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "sancti/09-17": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/09-19": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/09-20": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/09-21": {
+      "": {
+        "introitus": [
+          "Cf. Mt 28, 19-20"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 9, 13"
+        ]
+      }
+    },
+    "sancti/09-26": {
+      "": {
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "sancti/09-27": {
+      "": {
+        "introitus": [
+          "Cf. Lc 4, 18"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 106, 8-9"
+        ]
+      }
+    },
+    "sancti/09-28": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/09-29": {
+      "": {
+        "introitus": [
+          "Cf. Ps 102, 20"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 137, 1"
+        ]
+      }
+    },
+    "sancti/09-30": {
+      "": {
+        "introitus": [
+          "Cf. Ps 1, 2-3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ier 15, 16"
+        ]
+      }
+    },
+    "sancti/10-01": {
+      "": {
+        "introitus": [
+          "Cf. Deut 32, 10-12"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 18, 3"
+        ]
+      }
+    },
+    "sancti/10-02": {
+      "": {
+        "introitus": [
+          "Cf. Dan 3, 58"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ps 137, 1"
+        ]
+      }
+    },
+    "sancti/10-04": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 5, 3"
+        ]
+      }
+    },
+    "sancti/10-06": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/10-07": {
+      "": {
+        "introitus": [
+          "Cf. Lc 1, 28.42"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Lc 1, 31"
+        ]
+      }
+    },
+    "sancti/10-09": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/10-14": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/10-15": {
+      "": {
+        "introitus": [
+          "Cf. Ps 41, 2-3"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Ps 88, 2"
+        ]
+      }
+    },
+    "sancti/10-16": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/10-17": {
+      "": {
+        "introitus": [
+          "Cf. Gal 2, 19-20"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/10-18": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Lc 10, 1.9"
+        ]
+      }
+    },
+    "sancti/10-19": {
+      "": {
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "introitus": [
+          "Cf. 1 Cor 2, 2"
+        ],
+        "communio": [
+          "1 Cor 1, 23.24"
+        ]
+      }
+    },
+    "sancti/10-23": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/10-24": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/10-28": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "sancti/11-01": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 5, 8-10"
+        ]
+      }
+    },
+    "sancti/11-02": {
+      "": {
+        "introitus": [
+          "Cf. 1 Th 4, 14; 1 Cor 15, 22",
+          "Cf. 4 Esdr 2, 34-35",
+          "Cf. Rom 8, 11"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 11, 25-26",
+          "Cf. 4 Esdr 2, 35.34",
+          "Cf. Phil 3, 20-21"
+        ]
+      }
+    },
+    "sancti/11-03": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/11-04": {
+      "": {
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ]
+      }
+    },
+    "sancti/11-09": {
+      "": {
+        "introitus": [
+          "Cf. Ap 21, 2",
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. 1 Petr 2, 5"
+        ]
+      }
+    },
+    "sancti/11-10": {
+      "": {
+        "introitus": [
+          "Cf. Sir 45, 30"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 16, 16.18"
+        ]
+      }
+    },
+    "sancti/11-11": {
+      "": {
+        "introitus": [
+          "Cf. 1 Sam 2, 35"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 25, 40"
+        ]
+      }
+    },
+    "sancti/11-12": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 10, 39"
+        ]
+      }
+    },
+    "sancti/11-15": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/11-16": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/11-17": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/11-18": {
+      "": {
+        "introitus": [
+          "Cf. Ps 44, 17-18"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 6, 69.70"
+        ]
+      }
+    },
+    "sancti/11-21": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/11-22": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/11-23": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/11-24": {
+      "": {
+        "introitus": [
+          "Cf. Gal 6, 14; cf. 1 Cor 1, 18"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 5, 10"
+        ]
+      }
+    },
+    "sancti/11-25": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/11-30": {
+      "": {
+        "introitus": [
+          "Cf. Mt 4, 18-19"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Io 1, 41-42"
+        ]
+      }
+    },
+    "sancti/12-03": {
+      "": {
+        "introitus": [
+          "Ps 17, 50; 21, 23"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Mt 10, 27"
+        ]
+      }
+    },
+    "sancti/12-04": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/12-06": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/12-07": {
+      "": {
+        "introitus": [
+          "Cf. Sir 15, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/12-08": {
+      "": {
+        "introitus": [
+          "Is 61, 10"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/12-11": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/12-13": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/12-14": {
+      "": {
+        "introitus": [
+          "Gal 6, 14"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Mt 16, 24"
+        ]
+      }
+    },
+    "sancti/12-21": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/12-23": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/12-26": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          ""
+        ]
+      }
+    },
+    "sancti/12-27": {
+      "": {
+        "introitus": [
+          "",
+          "Cf. Sir 15, 5"
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Io 1, 14.16"
+        ]
+      }
+    },
+    "sancti/12-28": {
+      "": {
+        "introitus": [
+          ""
+        ],
+        "parts": [
+          "collecta",
+          "super-oblata",
+          "post-communionem"
+        ],
+        "communio": [
+          "Cf. Ap 14, 4"
+        ]
+      }
+    },
+    "sancti/12-29": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/12-31": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/09-23": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/12-09": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    },
+    "sancti/12-12": {
+      "": {
+        "parts": [
+          "collecta"
+        ]
+      }
+    }
+  }
+}

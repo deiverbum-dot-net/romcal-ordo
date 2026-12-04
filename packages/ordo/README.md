@@ -3,7 +3,7 @@
 [romcal](https://github.com/romcal/romcal) tells you **which day** it is in the Catholic calendar.
 This library tells you **what is read and prayed** on that day:
 
-- **Mass**: reading references from the *Ordo Lectionum Missae* (1981), with later additions, and the prefaces allowed each day (*Missale Romanum*, 2008);
+- **Mass**: reading references from the *Ordo Lectionum Missae* (1981), with later additions, the prefaces allowed each day and where each prayer of the Mass is printed (*Missale Romanum*, 2008);
 - **Liturgy of the Hours**: psalms, canticles, readings, hymns, prayers and where each comes from (*Liturgia Horarum*).
 
 It gives **references, not full texts**. It contains no Bible text, hymn text, patristic reading or prayer. The only texts are fixed formulas and antiphons that match the Vulgate word for word.
@@ -30,6 +30,7 @@ const day = cal['2026-12-03'][0];          // Saint Francis Xavier
 const ordo = ordoOf(day);
 ordo.masses;                               // possible Masses, with readings
 ordo.prefaces;                             // ['pastores', 'sancti-1', 'sancti-2', 'adventus-1']
+ordo.propers[0].parts;                     // collect, prayer over the offerings…: where each is printed
 ordo.office.hours.laudes;                  // Morning Prayer, element by element
 officesOf(day).map((x) => x.tag);          // ['default', 'feria']
 vespersOf(day, cal['2026-12-04'][0]);      // this evening's Vespers
@@ -48,6 +49,7 @@ conclusionOf(prayer.conclusio, 'sexta');   // 'Per Christum Dóminum nostrum.'
 | `ordoCalendar(calendar)` | everything for a whole year |
 | `massesOf(day)` | Masses and readings |
 | `prefacesOf(day)`, `prefaceData` | prefaces allowed at Mass, first one by default; title and page of each |
+| `propersOf(day)`, `properData` | prayers of the Mass (entrance antiphon, collect, prayer over the offerings, communion antiphon, prayer after communion, prayer over the people): where each is printed |
 | `rubrics` | notes from the book (`office.notes`) and what the library does with each kind of rubric |
 | `officeOf(day, options?)` | all the hours |
 | `officesOf(day)` | every permitted way to say the office, tagged |

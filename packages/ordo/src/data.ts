@@ -14,6 +14,8 @@ import pat from '../data/patristic.json' with { type: 'json' };
 // @ts-ignore
 import pre from '../data/prefaces.json' with { type: 'json' };
 // @ts-ignore
+import pro from '../data/propers.json' with { type: 'json' };
+// @ts-ignore
 import rub from '../data/rubrics.json' with { type: 'json' };
 // @ts-ignore
 import ant from '../data/antiphons.vulgate.json' with { type: 'json' };
@@ -34,3 +36,6 @@ export const prefaceData = pre as unknown as { source: string; prefaces: Record<
 export interface RubricNote { code: string; days?: string[]; keys?: string[]; hour: Hour; source: string; la: string }
 export interface RubricPattern { match: string; status: 'applied' | 'note' | 'text' | 'todo'; rule: string }
 export const rubrics = rub as unknown as { notes: RubricNote[]; patterns: RubricPattern[] };
+/** Prières propres de la messe (Missale Romanum, 2008) : clé de l'office → messe (« », « in-nocte »…) → parties présentes et références des antiennes. */
+export interface MissalMass { introitus?: string[]; communio?: string[]; parts?: string[] }
+export const properData = pro as unknown as { source: string; masses: Record<string, Record<string, MissalMass>> };

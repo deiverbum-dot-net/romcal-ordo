@@ -126,3 +126,15 @@ Night Prayer ends with an antiphon to the Blessed Virgin Mary (`antiphona-finali
 ## 13. Notes from the book
 
 `office.notes` gives, for an hour, a note from the book: `cum-populo`, `tantum-qui-…-non-intersunt`, `invitatorium-ante-laudes`, `dies-irae-ad-libitum`. The notes are listed in `data/rubrics.json`, with the day, the hour, the source and the Latin text. The code no longer writes them by hand.
+
+## 14. Prayers of the Mass
+
+`propersOf(day)` gives, for each Mass of the day, where each prayer is printed in the *Missale Romanum* (2008): entrance antiphon, collect, prayer over the offerings, communion antiphon, prayer after communion, prayer over the people (Lent).
+
+1. Days with several Masses (Christmas, Easter, Pentecost, Holy Thursday) give each Mass: `in-vigilia`, `in-nocte`, `in-aurora`, `in-die`, `chrismatis`, `vespertinam`.
+2. Weekdays in Ordinary Time: the collect of the Sunday before.
+3. Christmas Time after 1 January: the weekday Masses, with a different collect before and after the Epiphany.
+4. Memorials: the saint's own prayers; what is missing comes from the weekday (Advent, Christmas, Lent, Easter Time), or, in Ordinary Time, the prayer over the offerings and the prayer after communion of the Sunday (GIRM 363). The commons, also allowed, are not extracted yet.
+5. Saints added after 2008 (not in the book): the Mass of the weekday.
+
+The Latin text is in the private package (`properText(ref)`).

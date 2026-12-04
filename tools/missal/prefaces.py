@@ -6,7 +6,9 @@ Lit le texte du Missel (pdftotext, sans -layout) et écrit :
 
 Usage : python3 -I prefaces.py missale.txt public.json private.json
 """
-import json, re, sys, unicodedata
+import json, os, re, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from walk import load, walk
 
 # Index des préfaces du Missel (p. 1297-1300) : identifiant, titre, page.
 INDEX = [
@@ -59,16 +61,7 @@ INDEX = [
 BY_PAGE = {p: i for i, _, p in INDEX}
 
 src, pub, priv = sys.argv[1:4]
-raw = unicodedata.normalize("NFC", open(src, encoding="utf8").read().replace("ı́", "í").replace("ı", "i"))
-L = [l.strip() for l in raw.split("\n")]
-L = [re.sub(r"^\d+\. (?=Præfatio)", "", l) for l in L]   # « 24. Præfatio: … » : numéro de rubrique
-
-# Numéro de page de chaque ligne : les numéros imprimés en haut de page, qui se suivent.
-page, pages, cur = [], set(), 0
-for i, l in enumerate(L):
-    if re.fullmatch(r"\d{1,4}", l) and 0 < int(l) - cur <= 3: cur = int(l); pages.add(i)
-    page.append(cur)
-def running(i): return i - 1 in pages or i + 1 in pages   # titre courant, collé au numéro de page
+L = load(src)
 
 # 1. Textes : on cherche le titre de la préface, puis le texte entre le dialogue (« C. Dignum et iustum est. ») et le Sanctus.
 ALT = {  # autres titres imprimés au-dessus du texte
@@ -100,10 +93,7 @@ for pid, title, _ in INDEX:
         if pid in texts: break
 
 # 2. Préfaces de chaque messe.
-MONTH = {m: k + 1 for k, m in enumerate("ianuarii februarii martii aprilis maii iunii iulii augusti septembris octobris novembris decembris".split())}
-ROM = {r: k + 1 for k, r in enumerate("I II III IV V VI VII".split())}
-DAYS = {"Feria secunda": "feria-2", "Feria tertia": "feria-3", "Feria quarta": "feria-4", "Feria quinta": "feria-5", "Feria sexta": "feria-6", "Sabbato": "sabbatum"}
-def ids_of(rub, i):
+def ids_of(rub):
     got = []
     for a, b in re.findall(r"pp?\. (\d+)(?:-(\d+))?", rub):
         got += [x for x, _, p in INDEX if int(a) <= p <= int(b or a)]
@@ -111,52 +101,12 @@ def ids_of(rub, i):
         n = norm(re.sub(r"^Præfatio[^:]*: ", "", rub))[:28]
         got = [pid for pid, t, _ in INDEX if any(norm(re.sub(r"^Præfatio[^:]*: ", "", x))[:28] == n for x in ALT.get(pid, []) + [t])][:1]
     return list(dict.fromkeys(got))
-masses, key, season, week, sanctoral, seen = {}, None, None, 0, False, set()
-def go(k):
-    """Nouvelle messe ; un titre déjà vu est un titre courant de page (sauf les jours de semaine, qui se répètent chaque semaine)."""
-    global key
-    if k in seen and k != key: return
-    key = k; seen.add(k)
-start = next(i for i, l in enumerate(L) if l == "PROPRIUM DE TEMPORE" and i > 1000)
-for i in range(start, len(L)):
-    l = L[i]
-    if l in ("ORDO MISSÆ",) and not sanctoral: key = None; continue
-    if l == "PROPRIUM DE SANCTIS" and i > start + 1000 and not sanctoral: sanctoral = True; key = None; continue
-    if sanctoral and l.startswith("COMMUNE DEDICATIONIS"): break
-    if l.startswith("TEMPUS "): season = l; continue
-    m = re.fullmatch(r"DOMINICA (I|II|III|IV|V|VI|VII) (ADVENTUS|IN QUADRAGESIMA|PASCHÆ)", l)
-    if m: week = ROM[m[1]]; go({"ADVENTUS": "adventus", "IN QUADRAGESIMA": "quadragesima", "PASCHÆ": "pascha"}[m[2]] + f"/{week}/dominica"); continue
-    if l in DAYS and season and key and not sanctoral and re.match(r"(adventus|quadragesima|pascha)/\d", key):
-        go(re.sub(r"[^/]+$", DAYS[l], key)); continue
-    m = re.fullmatch(r"Die (\d+) (\w+)", l)
-    if m and m[2] in MONTH:
-        md = f"{MONTH[m[2]]:02d}-{int(m[1]):02d}"
-        key = f"sancti/{md}" if sanctoral else {"12": "adventus", "01": "nativitas"}.get(md[:2], "nativitas") + f"/{md}"
-        if md == "12-25" or (md >= "12-26" and not sanctoral): key = f"nativitas/{md}"
-        if md == "01-06" and not sanctoral: key = "epiphania/sollemnitas"
-        if md == "01-01" and not sanctoral: key = "nativitas/01-01/2"
-        continue
-    special = {"S. FAMILIÆ IESU, MARIÆ ET IOSEPH": "nativitas/sancta-familia", "DOMINICA II POST NATIVITATEM": "nativitas/dominica-2",
-               "IN BAPTISMATE DOMINI": "epiphania/baptisma-domini", "FERIA QUARTA CINERUM": "quadragesima/cineres/feria-4",
-               "Feria quinta post Cineres": "quadragesima/cineres/feria-5", "Feria sexta post Cineres": "quadragesima/cineres/feria-6",
-               "Sabbato post Cineres": "quadragesima/cineres/sabbatum", "DOMINICA IN PALMIS": "quadragesima/hebdomada-sancta/dominica",
-               "FERIA II HEBDOMADÆ SANCTÆ": "quadragesima/hebdomada-sancta/feria-2", "FERIA III HEBDOMADÆ SANCTÆ": "quadragesima/hebdomada-sancta/feria-3",
-               "FERIA IV HEBDOMADÆ SANCTÆ": "quadragesima/hebdomada-sancta/feria-4", "FERIA V HEBDOMADÆ SANCTÆ": "quadragesima/hebdomada-sancta/feria-5",
-               "FERIA V IN CENA DOMINI": "triduum/feria-5", "FERIA VI IN PASSIONE DOMINI": "triduum/feria-6", "SABBATO SANCTO": "triduum/sabbatum",
-               "DOMINICA PASCHÆ": "pascha/1/dominica", "IN ASCENSIONE DOMINI": "pascha/ascensio", "DOMINICA PENTECOSTES": "pascha/pentecostes",
-               "SANCTISSIMÆ TRINITATIS": "per-annum/trinitas", "SANCTISSIMI CORPORIS": "per-annum/corpus-christi",
-               "SACRATISSIMI CORDIS IESU": "per-annum/cor-iesu", "UNIVERSORUM REGIS": "per-annum/34/dominica",
-               "IN FERIIS TEMPORIS NATIVITATIS": None, "TEMPUS « PER ANNUM »": None}
-    if l in special and not sanctoral:
-        if special[l] is None: key = None
-        else: go(special[l])
-        continue
-    m = re.fullmatch(r"(FERIA (II|III|IV|V|VI)|SABBATO) INFRA OCTAVAM PASCHÆ", l)
-    if m: go("pascha/1/" + ("sabbatum" if m[1] == "SABBATO" else f"feria-{ROM[m[2]]}")); continue
+masses = {}
+for i, l, key, _ in walk(L):
     if key and re.match(r"(Textus sine cantu: )?Præfatio", l):
         rub = re.sub(r"^Textus sine cantu: ", "", l)
         if not rub.endswith(".") and i + 1 < len(L) and L[i + 1][:1].islower(): rub += " " + L[i + 1]
-        got = ids_of(rub, i)
+        got = ids_of(rub)
         if got: masses.setdefault(key, []); masses[key] += [g for g in got if g not in masses[key]]
 # Ferias du temps de Noël : préface de Noël avant l'Épiphanie, de l'Épiphanie (ou de Noël) après.
 json.dump(dict(source="Missale Romanum, editio typica tertia emendata, 2008", prefaces={i: dict(title=t, page=p) for i, t, p in INDEX}, masses=masses),

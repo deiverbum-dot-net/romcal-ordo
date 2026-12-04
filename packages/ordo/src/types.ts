@@ -117,6 +117,8 @@ export interface DayOrdo {
   masses: Mass[];
   /** Préfaces possibles à la messe du jour (identifiants de `data/prefaces.json`), la première par défaut. Vide : pas de messe. */
   prefaces: string[];
+  /** Prières propres de la messe : où trouver chacune dans le Missel. Vide : pas de messe. */
+  propers: MassPropers[];
   office: Office;
 }
 export interface OrdoOptions {
@@ -129,3 +131,18 @@ export interface OrdoOptions {
   /** Commun à utiliser, parmi ceux que le livre permet (« doctorum »). Défaut : le premier nommé. */
   commune?: string;
 }
+/** Une prière de la messe et l'endroit où elle est imprimée dans le Missel. */
+export interface ProperRef {
+  /** introitus, collecta, super-oblata, communio, post-communionem, super-populum. */
+  part: string;
+  /** Clé de la messe dans `data/propers.json` (celle de l'office : « adventus/1/dominica », « sancti/12-03 »). */
+  key: string;
+  /** Messe de ce jour, quand il y en a plusieurs (« in-nocte ») ; sinon « ». */
+  mass: string;
+  /** Nom de la partie dans les données, s'il diffère (« collecta-post-epiphaniam »). */
+  name?: string;
+  /** Antiennes : références bibliques, une par antienne au choix (« » : pas de référence imprimée). */
+  refs?: string[];
+}
+/** Les prières d'une messe du jour. */
+export interface MassPropers { mass: string; parts: ProperRef[] }

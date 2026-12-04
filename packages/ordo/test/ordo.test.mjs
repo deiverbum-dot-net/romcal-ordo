@@ -179,3 +179,17 @@ test('préfaces, antienne à la Vierge et consignes', { skip: !R && 'romcal abse
   assert.equal(O.officeOf(day('holy_saturday')).notes.completorium, 'tantum-qui-vigiliae-paschali-non-intersunt');
   assert.equal(O.officeOf(day('friday_of_the_passion_of_the_lord')).notes.lectionis, 'cum-populo');
 });
+test('prières propres de la messe', { skip: !R && 'romcal absent' }, async () => {
+  const cal = await new R({ localizedCalendar: B, scope: 'liturgical' }).generateCalendar(2027);
+  const day = (id) => Object.values(cal).flat().find((d) => d.id === id);
+  const parts = (id, i = 0) => O.propersOf(day(id))[i].parts.map((p) => `${p.part}:${p.key}`);
+  assert.deepEqual(parts('advent_1_sunday'), ['introitus', 'collecta', 'super-oblata', 'communio', 'post-communionem'].map((p) => `${p}:adventus/1/dominica`));
+  assert.deepEqual(parts('ordinary_time_2_tuesday'), ['collecta:per-annum/2/dominica']);
+  assert.deepEqual(O.propersOf(day('nativity_of_the_lord')).map((m) => m.mass), ['in-vigilia', 'in-nocte', 'in-aurora', 'in-die']);
+  assert.deepEqual(O.propersOf(day('easter_sunday')).map((m) => m.mass), ['in-vigilia', 'in-die']);
+  assert.deepEqual(O.propersOf(day('holy_saturday')), []);
+  assert.equal(O.propersOf(day('easter_sunday'))[1].parts[0].refs[0], 'Cf. Ps 138, 18.5-6');
+  // Mémoire au temps ordinaire : collecte propre, autres oraisons du dimanche.
+  assert.deepEqual(parts('pius_francesco_forgione_priest'), ['collecta:sancti/09-23', 'super-oblata:per-annum/25/dominica', 'post-communionem:per-annum/25/dominica']);
+  for (const l of Object.values(cal)) for (const d of l) if (d.id !== 'holy_saturday') assert.ok(O.propersOf(d)[0]?.parts.some((p) => p.part === 'collecta'), d.id);
+});
