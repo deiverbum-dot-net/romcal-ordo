@@ -107,3 +107,22 @@ On Friday and Saturday of week 6 of Easter, the book gives two sets of intercess
 ## 10. Commemorations in Lent and Advent
 
 A saint's day that falls in Lent may only have a Benedictus or Magnificat antiphon and a prayer, said after the prayer of the day. That antiphon is tagged `pro-commemoratione` and never replaces the day's own antiphon.
+
+## 11. Prefaces
+
+`prefacesOf(day)` gives the prefaces allowed at the Mass of the day. The first one is the default.
+
+1. The prefaces printed in the Missal for that Mass (proper of seasons, proper of saints).
+2. Otherwise, the prefaces of the saint's common (martyrs, pastors, virgins, saints, Blessed Virgin Mary…).
+3. On weekdays, and as an option at memorials, the prefaces of the season: Advent I (until 16 December) or II; Christmas I–III (and Epiphany after 6 January); Lent I–IV, Passion I in week 5, Passion II in Holy Week; Easter I–V (and Ascension I–II after the Ascension); Sundays in Ordinary Time I–VIII; weekdays in Ordinary Time: common prefaces I–VI.
+
+No preface on Good Friday and Holy Saturday: there is no Mass. The Easter Vigil belongs to Easter Sunday.
+The Latin text of each preface is in the private package (`prefaceText(id)`).
+
+## 12. Final antiphon to the Blessed Virgin Mary
+
+Night Prayer ends with an antiphon to the Blessed Virgin Mary (`antiphona-finalis`). In Easter Time: *Regina cæli*. Otherwise, one of *Alma Redemptoris Mater*, *Ave, Regina cælorum*, *Salve, Regina*, *Sub tuum præsidium*, as options, in the order of the book. The book also allows other antiphons approved by the bishops' conference.
+
+## 13. Notes from the book
+
+`office.notes` gives, for an hour, a note from the book: `cum-populo`, `tantum-qui-…-non-intersunt`, `invitatorium-ante-laudes`, `dies-irae-ad-libitum`. The notes are listed in `data/rubrics.json`, with the day, the hour, the source and the Latin text. The code no longer writes them by hand.

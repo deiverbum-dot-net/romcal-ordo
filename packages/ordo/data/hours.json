@@ -86549,5 +86549,38 @@
     "hours": {
       "textus": []
     }
+  },
+  "antiphonae-finales": {
+    "volume": 2,
+    "page": 878,
+    "hours": {
+      "completorium": [
+        {
+          "type": "antiphona-finalis",
+          "incipit": "Alma Redemptóris Mater",
+          "when": "extra-tempus-paschale"
+        },
+        {
+          "type": "antiphona-finalis",
+          "incipit": "Ave, Regína cælórum",
+          "when": "extra-tempus-paschale"
+        },
+        {
+          "type": "antiphona-finalis",
+          "incipit": "Salve, Regína, mater",
+          "when": "extra-tempus-paschale"
+        },
+        {
+          "type": "antiphona-finalis",
+          "incipit": "Sub tuum præsídium",
+          "when": "extra-tempus-paschale"
+        },
+        {
+          "type": "antiphona-finalis",
+          "incipit": "Regína cæli, lætáre",
+          "when": "tempore-paschali"
+        }
+      ]
+    }
   }
 }

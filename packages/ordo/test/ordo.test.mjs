@@ -163,3 +163,19 @@ test('ordre des éléments, chaque jour de l’année', { skip: !R && 'romcal ab
     }
   }
 });
+test('préfaces, antienne à la Vierge et consignes', { skip: !R && 'romcal absent' }, async () => {
+  const cal = await new R({ localizedCalendar: B, scope: 'liturgical' }).generateCalendar(2027);
+  const day = (id) => Object.values(cal).flat().find((d) => d.id === id);
+  assert.deepEqual(O.prefacesOf(day('advent_1_sunday')), ['adventus-1']);
+  assert.deepEqual(O.prefacesOf(day('lent_1_sunday')), ['quadragesima-dominica-1']);
+  assert.deepEqual(O.prefacesOf(day('most_holy_trinity')), ['trinitas']);
+  assert.deepEqual(O.prefacesOf(day('friday_of_the_passion_of_the_lord')), []);
+  assert.equal(O.prefacesOf(day('ordinary_time_2_sunday'))[0], 'dominicae-per-annum-1');
+  for (const id of Object.keys(O.prefaceData.prefaces)) assert.ok(O.prefaceData.prefaces[id].page > 0, id);
+  for (const [k, l] of Object.entries(cal)) for (const p of O.prefacesOf(l[0])) assert.ok(O.prefaceData.prefaces[p], `${k} ${p}`);
+  const fin = (id) => O.officeOf(day(id)).hours.completorium.filter((e) => e.type === 'antiphona-finalis' && e.choice?.status !== 'option').map((e) => e.incipit);
+  assert.deepEqual(fin('easter_time_4_tuesday'), ['Regína cæli, lætáre']);
+  assert.deepEqual(fin('ordinary_time_2_tuesday'), ['Alma Redemptóris Mater']);
+  assert.equal(O.officeOf(day('holy_saturday')).notes.completorium, 'tantum-qui-vigiliae-paschali-non-intersunt');
+  assert.equal(O.officeOf(day('friday_of_the_passion_of_the_lord')).notes.lectionis, 'cum-populo');
+});

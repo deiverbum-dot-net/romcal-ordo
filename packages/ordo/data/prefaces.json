@@ -1,0 +1,1135 @@
+{
+  "source": "Missale Romanum, editio typica tertia emendata, 2008",
+  "prefaces": {
+    "adventus-1": {
+      "title": "De duobus adventibus Christi",
+      "page": 518
+    },
+    "adventus-2": {
+      "title": "De duplici exspectatione Christi",
+      "page": 519
+    },
+    "nativitas-1": {
+      "title": "De Christo luce",
+      "page": 520
+    },
+    "nativitas-2": {
+      "title": "De restauratione universa in Incarnatione",
+      "page": 521
+    },
+    "nativitas-3": {
+      "title": "De commercio in Incarnatione Verbi",
+      "page": 522
+    },
+    "epiphania": {
+      "title": "De Christo lumine gentium",
+      "page": 523
+    },
+    "quadragesima-1": {
+      "title": "De spiritali significatione Quadragesimæ",
+      "page": 524
+    },
+    "quadragesima-2": {
+      "title": "De spiritali pænitentia",
+      "page": 525
+    },
+    "quadragesima-3": {
+      "title": "De fructibus abstinentiæ",
+      "page": 526
+    },
+    "quadragesima-4": {
+      "title": "De fructibus ieiunii",
+      "page": 527
+    },
+    "quadragesima-dominica-1": {
+      "title": "De tentatione Domini",
+      "page": 206
+    },
+    "quadragesima-dominica-2": {
+      "title": "De transfiguratione Domini",
+      "page": 218
+    },
+    "quadragesima-dominica-3": {
+      "title": "De Samaritana",
+      "page": 228
+    },
+    "quadragesima-dominica-4": {
+      "title": "De cæco nato",
+      "page": 241
+    },
+    "quadragesima-dominica-5": {
+      "title": "De Lazaro",
+      "page": 255
+    },
+    "passio-1": {
+      "title": "De virtute Crucis",
+      "page": 528
+    },
+    "passio-2": {
+      "title": "De victoria Passionis",
+      "page": 529
+    },
+    "passio-palmis": {
+      "title": "De Dominica Passione",
+      "page": 282
+    },
+    "paschalis-1": {
+      "title": "De mysterio paschali",
+      "page": 530
+    },
+    "paschalis-2": {
+      "title": "De vita nova in Christo",
+      "page": 531
+    },
+    "paschalis-3": {
+      "title": "De Christo vivente et semper interpellante pro nobis",
+      "page": 532
+    },
+    "paschalis-4": {
+      "title": "De restauratione universi per mysterium paschale",
+      "page": 533
+    },
+    "paschalis-5": {
+      "title": "De Christo sacerdote et victima",
+      "page": 534
+    },
+    "ascensio-1": {
+      "title": "De mysterio Ascensionis",
+      "page": 535
+    },
+    "ascensio-2": {
+      "title": "De mysterio Ascensionis",
+      "page": 536
+    },
+    "pentecostes": {
+      "title": "De Dominica Pentecostes",
+      "page": 445
+    },
+    "dominicae-per-annum-1": {
+      "title": "De mysterio paschali et de populo Dei",
+      "page": 537
+    },
+    "dominicae-per-annum-2": {
+      "title": "De mysterio salutis",
+      "page": 538
+    },
+    "dominicae-per-annum-3": {
+      "title": "De salvatione hominis per hominem",
+      "page": 539
+    },
+    "dominicae-per-annum-4": {
+      "title": "De historia salutis",
+      "page": 540
+    },
+    "dominicae-per-annum-5": {
+      "title": "De creatione",
+      "page": 541
+    },
+    "dominicae-per-annum-6": {
+      "title": "De pignore æterni Paschatis",
+      "page": 542
+    },
+    "dominicae-per-annum-7": {
+      "title": "De salute per obœdientiam Christi",
+      "page": 543
+    },
+    "dominicae-per-annum-8": {
+      "title": "De Ecclesia adunata ex unitate Trinitatis",
+      "page": 544
+    },
+    "communis-1": {
+      "title": "De universali restauratione in Christo",
+      "page": 557
+    },
+    "communis-2": {
+      "title": "De salute per Christum",
+      "page": 558
+    },
+    "communis-3": {
+      "title": "Laudes Deo pro creatione et reformatione hominis",
+      "page": 559
+    },
+    "communis-4": {
+      "title": "De laude, dono Dei",
+      "page": 560
+    },
+    "communis-5": {
+      "title": "Proclamatio mysterii Christi",
+      "page": 561
+    },
+    "communis-6": {
+      "title": "De mysterio salutis in Christo",
+      "page": 562
+    },
+    "trinitas": {
+      "title": "De Ss.ma Trinitate",
+      "page": 486
+    },
+    "incarnatio": {
+      "title": "De mysterio Incarnationis",
+      "page": 739
+    },
+    "baptisma": {
+      "title": "De Baptismate Domini",
+      "page": 191
+    },
+    "cor-iesu": {
+      "title": "De sacratissimo Corde Iesu",
+      "page": 493
+    },
+    "crux": {
+      "title": "De victoria Crucis gloriosæ",
+      "page": 827
+    },
+    "eucharistia-1": {
+      "title": "De sacrificio et de sacramento Christi",
+      "page": 545
+    },
+    "eucharistia-2": {
+      "title": "De fructibus Sanctissimæ Eucharistiæ",
+      "page": 546
+    },
+    "praesentatio": {
+      "title": "De mysterio Præsentationis Domini",
+      "page": 722
+    },
+    "christus-rex": {
+      "title": "De D. N. Iesu Christo universorum Rege",
+      "page": 497
+    },
+    "transfiguratio": {
+      "title": "De mysterio Transfigurationis",
+      "page": 800
+    },
+    "dedicatio-1": {
+      "title": "De mysterio templi Dei, quod est Ecclesia",
+      "page": 892
+    },
+    "dedicatio-2": {
+      "title": "De mysterio Ecclesiæ, quæ est sponsa Christi templumque Spiritus",
+      "page": 896
+    },
+    "spiritus-sanctus-1": {
+      "title": "De missione Spiritus a Domino in Ecclesiam",
+      "page": 1168
+    },
+    "spiritus-sanctus-2": {
+      "title": "De actione Spiritus in Ecclesia",
+      "page": 1170
+    },
+    "maria-1": {
+      "title": "De maternitate B. Mariæ V.",
+      "page": 547
+    },
+    "maria-2": {
+      "title": "Ecclesia, verbis Mariæ, laudes Deo persolvit",
+      "page": 548
+    },
+    "maria-immaculata": {
+      "title": "De mysterio Mariæ et Ecclesiæ",
+      "page": 879
+    },
+    "maria-assumpta": {
+      "title": "De gloria Mariæ assumptæ",
+      "page": 810
+    },
+    "maria-mater-ecclesiae": {
+      "title": "De Maria, forma et matre Ecclesiæ",
+      "page": 1173
+    },
+    "angeli": {
+      "title": "De gloria Dei per Angelos",
+      "page": 838
+    },
+    "praecursor": {
+      "title": "De missione Præcursoris",
+      "page": 773
+    },
+    "ioseph": {
+      "title": "De missione S. Ioseph",
+      "page": 734
+    },
+    "petrus-paulus": {
+      "title": "De duplici missione Petri et Pauli in Ecclesia",
+      "page": 780
+    },
+    "apostoli-1": {
+      "title": "De Apostolis pastoribus populi Dei",
+      "page": 549
+    },
+    "apostoli-2": {
+      "title": "De apostolico fundamento et testimonio",
+      "page": 550
+    },
+    "sancti-1": {
+      "title": "De gloria Sanctorum",
+      "page": 551
+    },
+    "sancti-2": {
+      "title": "De actione Sanctorum",
+      "page": 552
+    },
+    "omnes-sancti": {
+      "title": "De gloria matris nostræ Ierusalem",
+      "page": 856
+    },
+    "martyres-1": {
+      "title": "De signo et exemplo martyrii",
+      "page": 553
+    },
+    "martyres-2": {
+      "title": "De mirabilibus Dei in martyrum victoria",
+      "page": 554
+    },
+    "pastores": {
+      "title": "De præsentia sanctorum pastorum in Ecclesia",
+      "page": 555
+    },
+    "virgines": {
+      "title": "De signo vitæ consecratæ",
+      "page": 556
+    },
+    "chrisma": {
+      "title": "De sacerdotio Christi et de ministerio sacerdotum",
+      "page": 293
+    },
+    "defuncti-1": {
+      "title": "De spe resurrectionis in Christo",
+      "page": 563
+    },
+    "defuncti-2": {
+      "title": "Christus mortuus est pro vita nostra",
+      "page": 564
+    },
+    "defuncti-3": {
+      "title": "Christus, salus et vita",
+      "page": 565
+    },
+    "defuncti-4": {
+      "title": "De vita terrena ad gloriam cælestem",
+      "page": 566
+    },
+    "defuncti-5": {
+      "title": "De resurrectione nostra per victoriam Christi",
+      "page": 567
+    }
+  },
+  "masses": {
+    "adventus/1/dominica": [
+      "adventus-1"
+    ],
+    "adventus/1/feria-2": [
+      "adventus-1"
+    ],
+    "adventus/1/feria-3": [
+      "adventus-1"
+    ],
+    "adventus/1/feria-4": [
+      "adventus-1"
+    ],
+    "adventus/1/feria-5": [
+      "adventus-1"
+    ],
+    "adventus/1/feria-6": [
+      "adventus-1"
+    ],
+    "adventus/1/sabbatum": [
+      "adventus-1"
+    ],
+    "adventus/2/dominica": [
+      "adventus-1"
+    ],
+    "adventus/2/feria-2": [
+      "adventus-1"
+    ],
+    "adventus/2/feria-3": [
+      "adventus-1"
+    ],
+    "adventus/2/feria-4": [
+      "adventus-1"
+    ],
+    "adventus/2/feria-5": [
+      "adventus-1"
+    ],
+    "adventus/2/feria-6": [
+      "adventus-1"
+    ],
+    "adventus/2/sabbatum": [
+      "adventus-1"
+    ],
+    "adventus/3/dominica": [
+      "adventus-1",
+      "adventus-2"
+    ],
+    "adventus/3/feria-2": [
+      "adventus-1"
+    ],
+    "adventus/3/feria-3": [
+      "adventus-1"
+    ],
+    "adventus/3/feria-4": [
+      "adventus-1"
+    ],
+    "adventus/3/feria-5": [
+      "adventus-1"
+    ],
+    "adventus/3/feria-6": [
+      "adventus-1"
+    ],
+    "adventus/4/dominica": [
+      "adventus-2"
+    ],
+    "adventus/12-17": [
+      "adventus-2"
+    ],
+    "adventus/12-18": [
+      "adventus-2"
+    ],
+    "adventus/12-19": [
+      "adventus-2"
+    ],
+    "adventus/12-20": [
+      "adventus-2"
+    ],
+    "adventus/12-21": [
+      "adventus-2"
+    ],
+    "adventus/12-22": [
+      "adventus-2"
+    ],
+    "adventus/12-23": [
+      "adventus-2"
+    ],
+    "adventus/12-24": [
+      "adventus-2"
+    ],
+    "nativitas/12-25": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3"
+    ],
+    "nativitas/sancta-familia": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3"
+    ],
+    "nativitas/12-29": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3"
+    ],
+    "nativitas/12-30": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3"
+    ],
+    "nativitas/12-31": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3"
+    ],
+    "nativitas/01-01/2": [
+      "maria-1"
+    ],
+    "nativitas/dominica-2": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3"
+    ],
+    "epiphania/sollemnitas": [
+      "epiphania"
+    ],
+    "epiphania/baptisma-domini": [
+      "baptisma"
+    ],
+    "quadragesima/cineres/feria-4": [
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/cineres/feria-5": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/cineres/feria-6": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/cineres/sabbatum": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/1/dominica": [
+      "quadragesima-dominica-1"
+    ],
+    "quadragesima/1/feria-2": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/1/feria-3": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/1/feria-4": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/1/feria-5": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/1/feria-6": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/1/sabbatum": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/2/dominica": [
+      "quadragesima-dominica-2"
+    ],
+    "quadragesima/2/feria-2": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/2/feria-3": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/2/feria-4": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/2/feria-5": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/2/feria-6": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/2/sabbatum": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/3/dominica": [
+      "quadragesima-dominica-3"
+    ],
+    "quadragesima/3/feria-2": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/3/feria-3": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/3/feria-4": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/3/feria-5": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/3/feria-6": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/3/sabbatum": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/4/dominica": [
+      "quadragesima-dominica-4"
+    ],
+    "quadragesima/4/feria-2": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/4/feria-3": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/4/feria-4": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/4/feria-5": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/4/feria-6": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/4/sabbatum": [
+      "quadragesima-1",
+      "quadragesima-2",
+      "quadragesima-3",
+      "quadragesima-4"
+    ],
+    "quadragesima/5/dominica": [
+      "quadragesima-dominica-5"
+    ],
+    "quadragesima/5/feria-2": [
+      "passio-1"
+    ],
+    "quadragesima/5/feria-3": [
+      "passio-1"
+    ],
+    "quadragesima/5/feria-4": [
+      "passio-1"
+    ],
+    "quadragesima/5/feria-5": [
+      "passio-1"
+    ],
+    "quadragesima/5/feria-6": [
+      "passio-1"
+    ],
+    "quadragesima/5/sabbatum": [
+      "passio-1"
+    ],
+    "quadragesima/hebdomada-sancta/dominica": [
+      "passio-palmis"
+    ],
+    "quadragesima/hebdomada-sancta/feria-2": [
+      "passio-2"
+    ],
+    "quadragesima/hebdomada-sancta/feria-3": [
+      "passio-2"
+    ],
+    "quadragesima/hebdomada-sancta/feria-4": [
+      "passio-2"
+    ],
+    "quadragesima/hebdomada-sancta/feria-5": [
+      "chrisma"
+    ],
+    "triduum/feria-5": [
+      "eucharistia-1"
+    ],
+    "pascha/1/dominica": [
+      "paschalis-1"
+    ],
+    "pascha/1/feria-2": [
+      "paschalis-1"
+    ],
+    "pascha/1/feria-3": [
+      "paschalis-1"
+    ],
+    "pascha/1/feria-4": [
+      "paschalis-1"
+    ],
+    "pascha/1/feria-5": [
+      "paschalis-1"
+    ],
+    "pascha/1/feria-6": [
+      "paschalis-1"
+    ],
+    "pascha/1/sabbatum": [
+      "paschalis-1"
+    ],
+    "pascha/2/dominica": [
+      "paschalis-1"
+    ],
+    "pascha/2/feria-2": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/2/feria-3": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/2/feria-4": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/2/feria-5": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/2/feria-6": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/2/sabbatum": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/3/dominica": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/3/feria-2": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/3/feria-3": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/3/feria-4": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/3/feria-5": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/3/feria-6": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/3/sabbatum": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/4/dominica": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/4/feria-2": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/4/feria-3": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/4/feria-4": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/4/feria-5": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/4/feria-6": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/4/sabbatum": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/5/dominica": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/5/feria-2": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/5/feria-3": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/5/feria-4": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/5/feria-5": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/5/feria-6": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/5/sabbatum": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/6/dominica": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/6/feria-2": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/6/feria-3": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/6/feria-4": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/ascensio": [
+      "ascensio-1",
+      "ascensio-2",
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5"
+    ],
+    "pascha/7/dominica": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5",
+      "ascensio-1",
+      "ascensio-2"
+    ],
+    "pascha/7/feria-2": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5",
+      "ascensio-1",
+      "ascensio-2"
+    ],
+    "pascha/7/feria-3": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5",
+      "ascensio-1",
+      "ascensio-2"
+    ],
+    "pascha/7/feria-4": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5",
+      "ascensio-1",
+      "ascensio-2"
+    ],
+    "pascha/7/feria-5": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5",
+      "ascensio-1",
+      "ascensio-2"
+    ],
+    "pascha/7/feria-6": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5",
+      "ascensio-1",
+      "ascensio-2"
+    ],
+    "pascha/7/sabbatum": [
+      "paschalis-1",
+      "paschalis-2",
+      "paschalis-3",
+      "paschalis-4",
+      "paschalis-5",
+      "ascensio-1",
+      "ascensio-2"
+    ],
+    "pascha/pentecostes": [
+      "pentecostes"
+    ],
+    "per-annum/trinitas": [
+      "trinitas"
+    ],
+    "per-annum/corpus-christi": [
+      "eucharistia-1",
+      "eucharistia-2"
+    ],
+    "per-annum/cor-iesu": [
+      "cor-iesu"
+    ],
+    "per-annum/34/dominica": [
+      "christus-rex"
+    ],
+    "sancti/01-25": [
+      "apostoli-1"
+    ],
+    "sancti/02-02": [
+      "praesentatio"
+    ],
+    "sancti/02-22": [
+      "apostoli-1"
+    ],
+    "sancti/03-19": [
+      "ioseph"
+    ],
+    "sancti/03-25": [
+      "incarnatio"
+    ],
+    "sancti/04-25": [
+      "apostoli-2"
+    ],
+    "sancti/05-01": [
+      "ioseph"
+    ],
+    "sancti/05-03": [
+      "apostoli-1",
+      "apostoli-2"
+    ],
+    "sancti/05-14": [
+      "apostoli-1",
+      "apostoli-2"
+    ],
+    "sancti/05-31": [
+      "maria-2",
+      "maria-1"
+    ],
+    "sancti/06-11": [
+      "apostoli-1",
+      "apostoli-2"
+    ],
+    "sancti/06-24": [
+      "praecursor"
+    ],
+    "sancti/06-29": [
+      "petrus-paulus"
+    ],
+    "sancti/07-03": [
+      "apostoli-1",
+      "apostoli-2"
+    ],
+    "sancti/07-25": [
+      "apostoli-1",
+      "apostoli-2"
+    ],
+    "sancti/08-06": [
+      "transfiguratio"
+    ],
+    "sancti/08-10": [
+      "martyres-1",
+      "martyres-2"
+    ],
+    "sancti/08-15": [
+      "maria-assumpta"
+    ],
+    "sancti/08-22": [
+      "maria-1",
+      "maria-2"
+    ],
+    "sancti/08-24": [
+      "apostoli-1",
+      "apostoli-2"
+    ],
+    "sancti/08-29": [
+      "praecursor"
+    ],
+    "sancti/09-08": [
+      "maria-1",
+      "maria-2"
+    ],
+    "sancti/09-14": [
+      "crux"
+    ],
+    "sancti/09-15": [
+      "maria-1",
+      "maria-2"
+    ],
+    "sancti/09-21": [
+      "apostoli-1",
+      "apostoli-2"
+    ],
+    "sancti/09-29": [
+      "angeli"
+    ],
+    "sancti/10-02": [
+      "angeli"
+    ],
+    "sancti/10-07": [
+      "maria-1",
+      "maria-2"
+    ],
+    "sancti/10-18": [
+      "apostoli-2"
+    ],
+    "sancti/10-28": [
+      "apostoli-1",
+      "apostoli-2"
+    ],
+    "sancti/11-01": [
+      "omnes-sancti"
+    ],
+    "sancti/11-02": [
+      "defuncti-1",
+      "defuncti-2",
+      "defuncti-3",
+      "defuncti-4",
+      "defuncti-5"
+    ],
+    "sancti/11-09": [
+      "dedicatio-2"
+    ],
+    "sancti/11-18": [
+      "apostoli-1",
+      "apostoli-2"
+    ],
+    "sancti/11-30": [
+      "apostoli-1",
+      "apostoli-2"
+    ],
+    "sancti/12-08": [
+      "maria-immaculata"
+    ],
+    "sancti/12-26": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3"
+    ],
+    "sancti/12-27": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3"
+    ],
+    "sancti/12-28": [
+      "nativitas-1",
+      "nativitas-2",
+      "nativitas-3"
+    ]
+  }
+}

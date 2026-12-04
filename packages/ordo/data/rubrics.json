@@ -1,0 +1,236 @@
+{
+  "about": "Consignes (rubriques) de la Liturgia Horarum. « notes » : consignes montrées avec l'office (office.notes). « patterns » : chaque sorte de consigne imprimée dans le livre, et ce que la bibliothèque en fait. status = applied (le code l'applique), note (montrée comme note), text (texte du livre, pas une règle), todo (pas encore pris en compte).",
+  "notes": [
+    {
+      "code": "cum-populo",
+      "days": [
+        "friday_of_the_passion_of_the_lord",
+        "holy_saturday"
+      ],
+      "hour": "lectionis",
+      "source": "IGLH 210",
+      "la": "Feria VI in Passione Domini et Sabbato sancto habeatur ante Laudes matutinas, quantum fieri potest, publica et popularis celebratio Officii lectionis."
+    },
+    {
+      "code": "tantum-qui-missae-vespertinae-non-intersunt",
+      "days": [
+        "thursday_of_the_lords_supper"
+      ],
+      "hour": "vesperae2",
+      "source": "LH II, Feria V in Cena Domini",
+      "la": "Vesperæ dicuntur tantum ab iis qui Missæ vespertinæ in Cena Domini non intersunt."
+    },
+    {
+      "code": "tantum-qui-actioni-liturgicae-non-intersunt",
+      "days": [
+        "friday_of_the_passion_of_the_lord"
+      ],
+      "hour": "vesperae2",
+      "source": "LH II, Feria VI in Passione Domini",
+      "la": "Vesperæ dicuntur tantum ab iis qui Actioni liturgicæ postmeridianæ non intersunt."
+    },
+    {
+      "code": "tantum-qui-vigiliae-paschali-non-intersunt",
+      "days": [
+        "holy_saturday"
+      ],
+      "hour": "completorium",
+      "source": "LH II, Sabbato sancto",
+      "la": "Completorium de dominica post II Vesperas, 1280, quod dicitur tantum ab iis qui Vigiliæ paschali non intersunt."
+    },
+    {
+      "code": "tantum-qui-missae-in-nocte-non-intersunt",
+      "days": [
+        "advent_december_24"
+      ],
+      "hour": "completorium",
+      "source": "LH I, In Nativitate Domini, ad I Vesperas",
+      "la": "Completorium dicitur tantum ab iis qui Officio lectionis et Missæ in nocte non intersunt."
+    },
+    {
+      "code": "invitatorium-ante-laudes",
+      "days": [
+        "easter_sunday"
+      ],
+      "hour": "invitatorium",
+      "source": "LH II, Dominica Paschæ",
+      "la": "Hac die Invitatorium dicitur semper ante Laudes matutinas."
+    },
+    {
+      "code": "dies-irae-ad-libitum",
+      "keys": [
+        "per-annum/34/feria-2",
+        "per-annum/34/feria-3",
+        "per-annum/34/feria-4",
+        "per-annum/34/feria-5",
+        "per-annum/34/feria-6",
+        "per-annum/34/sabbatum"
+      ],
+      "hour": "lectionis",
+      "source": "LH IV, hebdomada XXXIV",
+      "la": "Ad libitum dici potest hymnus Dies iræ."
+    }
+  ],
+  "patterns": [
+    {
+      "match": "^Qu(æ|ae|a|i) tamen omittuntur quando Invitatorium",
+      "status": "note",
+      "rule": "Le verset d'ouverture n'est pas dit si l'invitatoire précède (IGLH 35). Règle générale : à l'application de l'afficher."
+    },
+    {
+      "match": "^Oratio, ut (ad Laudes|ad Tertiam|in Proprio)",
+      "status": "applied",
+      "rule": "Oraison reprise d'une autre heure ou du propre."
+    },
+    {
+      "match": "^(Tempore Qua[dn]rag\\w+: )?Antiphona,? ut in Proprio",
+      "status": "applied",
+      "rule": "Antienne des petites heures prise au propre du temps."
+    },
+    {
+      "match": "^Hymnus, (antiphonæ|psalmi)",
+      "status": "applied",
+      "rule": "Éléments repris d'une autre partie du livre (couches)."
+    },
+    {
+      "match": "^Omnia (ut in Ordinario|de dominica|de octava)",
+      "status": "applied",
+      "rule": "Office repris de l'ordinaire, du dimanche ou de l'octave."
+    },
+    {
+      "match": "^(Antiphonæ et )?[Pp]salmi (de feria currente|de die currente|de dominica)",
+      "status": "applied",
+      "rule": "Psaumes de la férie ou du dimanche indiqué."
+    },
+    {
+      "match": "^Psalmodia complementaris",
+      "status": "applied",
+      "rule": "Psalmodie complémentaire aux petites heures (solennités, Triduum)."
+    },
+    {
+      "match": "^Ad unam ex his Horis dicuntur sequentes psalmi",
+      "status": "applied",
+      "rule": "Triduum : une heure a ses psaumes, les autres la psalmodie complémentaire."
+    },
+    {
+      "match": "^Psalmi graduales",
+      "status": "applied",
+      "rule": "Psalmodie complémentaire (psaumes graduels)."
+    },
+    {
+      "match": "^Pro psalmis gradualibus, loco psalmi",
+      "status": "todo",
+      "rule": "Remplacer un psaume graduel par un autre (communs)."
+    },
+    {
+      "match": "^Lectiones et oratio",
+      "status": "applied",
+      "rule": "Lectures et oraison du propre."
+    },
+    {
+      "match": "^Lectio brevis, responsorium, antiphona",
+      "status": "applied",
+      "rule": "Parties prises au propre du temps."
+    },
+    {
+      "match": "^Te Deum",
+      "status": "applied",
+      "rule": "Te Deum aux dimanches, solennités, fêtes, octaves (IGLH 68)."
+    },
+    {
+      "match": "^Psalmus invitatorius",
+      "status": "applied",
+      "rule": "Psaume invitatoire de l'ordinaire avec l'antienne du jour."
+    },
+    {
+      "match": "^(Ante|Post) Ascensionem|^In regionibus,? ubi sollemnitas Ascensionis",
+      "status": "applied",
+      "rule": "Textes d'avant et d'après l'Ascension (au choix)."
+    },
+    {
+      "match": "^Tempore Qua[dn]ragesimæ, pro commemoratione",
+      "status": "applied",
+      "rule": "Antienne et oraison du saint, ajoutées en mémoire (office.commemoratio)."
+    },
+    {
+      "match": "^(Triduo paschali et )?[Pp]er octavam Paschæ, loco responsorii",
+      "status": "applied",
+      "rule": "Antienne à la place du répons bref."
+    },
+    {
+      "match": "^Deinde dicitur una ex (sequentibus )?antiphonis",
+      "status": "applied",
+      "rule": "Antienne finale à la Vierge, à la fin des complies."
+    },
+    {
+      "match": "^Antiphona Ad Tertiam",
+      "status": "applied",
+      "rule": "Antiennes propres de tierce, sexte et none."
+    },
+    {
+      "match": "^Vesperæ dicuntur tantum",
+      "status": "note",
+      "rule": "Voir notes."
+    },
+    {
+      "match": "^Completorium (de dominica post II Vesperas, \\d+, quod )?dicitur tantum",
+      "status": "note",
+      "rule": "Voir notes."
+    },
+    {
+      "match": "^Hac die Invitatorium dicitur semper",
+      "status": "note",
+      "rule": "Voir notes."
+    },
+    {
+      "match": "^Ad libitum dici potest hymnus (Dies ætásque|Salve dies)",
+      "status": "todo",
+      "rule": "Autre hymne au choix certains dimanches."
+    },
+    {
+      "match": "^Ad libitum dici potest hymnus,? Dies iræ",
+      "status": "note",
+      "rule": "Voir notes."
+    },
+    {
+      "match": "^Per hebdomadas I, III et V",
+      "status": "todo",
+      "rule": "Carême : alternance des hymnes de complies selon les semaines."
+    },
+    {
+      "match": "^Psalmi(,| et canticum,) cum suis antiphonis, sumi possunt",
+      "status": "todo",
+      "rule": "Psaumes d'un autre jour, au choix (Cendres, Jeudi saint)."
+    },
+    {
+      "match": "^(Si vero|Nisi) hæc dominica incidat",
+      "status": "todo",
+      "rule": "4e dimanche de l'Avent le 24 décembre."
+    },
+    {
+      "match": "^In regionibus ubi Epiphania",
+      "status": "todo",
+      "rule": "Épiphanie fixée au dimanche : quelles vêpres."
+    },
+    {
+      "match": "^\\(quando festum occurrit die dominica\\)",
+      "status": "todo",
+      "rule": "Premières vêpres d'une fête du Seigneur tombant un dimanche."
+    },
+    {
+      "match": "^Explicit ",
+      "status": "text",
+      "rule": "Fin d'un temps : simple information."
+    },
+    {
+      "match": "^(Sumantur textus aptiores|Sicubi vigilia protrahatur|Lectiones et oratio singulis)",
+      "status": "text",
+      "rule": "Conseil pour le choix des textes."
+    },
+    {
+      "match": "^Versus, lectiones et responsoria sumuntur",
+      "status": "applied",
+      "rule": "Office des lectures pris à un autre jour (Ascension)."
+    }
+  ]
+}

@@ -510,6 +510,24 @@ for k in texts:
             at = next(i for i, (e, _) in enumerate(new) if e["type"] in ("psalmus", "canticum"))
             new.insert(at, (dict(a, text="Allelúia, allelúia, allelúia."), dict(a)))
         texts[k]["hours"][hn] = [e for e, _ in new]; refs[k]["hours"][hn] = [r for _, r in new if r is not None]
+# Antiennes finales à la Vierge (fin des complies) : imprimées d'un seul bloc dans l'Ordinaire de chaque volume.
+# On les sépare : une entrée par antienne ; le Regina cæli (vol. II) est pour le temps pascal.
+finales = []
+for v in "2341":
+    for e in texts.get(f"ordinarium/{v}/canticum-evangelicum/3", {}).get("hours", {}).get("textus", []):
+        tx = e.get("text") or ""
+        if e["type"] != "rubrica" or not tx.startswith("Deinde dicitur una ex"): continue
+        body = re.sub(r"^Deinde dicitur una ex[^:.]*[:.]\s*", "", tx)
+        body = re.sub(r"\s*Vel etiam aliæ antiphonæ.*$", "", body)
+        for part in re.split(r"\s*(?:Vel alia:|ALIA|Alia)\s+|\s*(?=Tempore paschali:)", body):
+            when = "tempore-paschali" if part.startswith("Tempore paschali:") else None
+            part = re.sub(r"^Tempore \w+:\s*", "", part).strip()
+            inc = " ".join(part.split()[:3]).rstrip(",;")
+            if part and not any(f["incipit"] == inc for f in finales): finales.append(dict(type="antiphona-finalis", incipit=inc, text=part, when=when or "extra-tempus-paschale"))
+if finales:
+    refs["antiphonae-finales"] = dict(volume=2, page=878, hours=dict(completorium=[{k: x for k, x in f.items() if k != "text"} for f in finales]))
+    texts["antiphonae-finales"] = dict(volume=2, page=878, title=["Antiphonæ finales ad B. Mariam Virginem"], hours=dict(completorium=finales))
+    print("antiennes finales", [f["incipit"] for f in finales])
 # Oraisons : destinataire et famille de conclusion, d'après la fin imprimée
 ENDS = re.compile(r"(Per D[oó]minum|Per Christum|Qui vivis|Qui tecum|Qui vivit)[^.]*\.?")
 for k, o in texts.items():

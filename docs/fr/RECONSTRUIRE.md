@@ -10,6 +10,11 @@ python3 -I tools/olm/build_lectionary.py data-src/olm.auto.json data-src/olm.cor
 python3 -I tools/lh/extract_lines.py <liturgia-horarum.pdf> $W/lh.jsonl
 python3 -I tools/lh/parse_offices.py $W/lh.jsonl $P/data-src/offices.local.json
 python3 -I tools/lh/build_lh.py $P/data-src/offices.local.json packages/ordo/data/hours.json $P/packages/ordo-texts/data/hours.texts.json $P/corpus/bodies.la.json
+# Préfaces (Missale Romanum 2008 : https://archive.org/details/missale-romanum-2008)
+pdftotext <missale-romanum.pdf> $W/mr.txt
+python3 -I tools/missal/prefaces.py $W/mr.txt packages/ordo/data/prefaces.json $P/packages/ordo-texts/data/prefaces.la.json
+# Inventaire des consignes
+python3 -I tools/lh/rubrics_report.py $P/packages/ordo-texts/data/hours.texts.json packages/ordo/data/rubrics.json docs/RUBRICS.md
 # Code et tests
 npm install && npm run build
 ROMCAL_PATH=<romcal>/rites/roman1969/dist npm test

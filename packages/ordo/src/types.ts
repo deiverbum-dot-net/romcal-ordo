@@ -115,6 +115,8 @@ export interface DayOrdo {
   sundayCycle: 'A' | 'B' | 'C';
   weekdayCycle: 'I' | 'II';
   masses: Mass[];
+  /** Préfaces possibles à la messe du jour (identifiants de `data/prefaces.json`), la première par défaut. Vide : pas de messe. */
+  prefaces: string[];
   office: Office;
 }
 export interface OrdoOptions {

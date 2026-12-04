@@ -10,6 +10,8 @@ All files are in `packages/ordo/data`.
 | `sanctoral.json` | romcal id → its Mass and office |
 | `hymns.json` | id → `incipit`, `uses`, `stanzas`, `doxology`, `variableStanzas` |
 | `patristic.json` | id → `author`, `source`, `incipit`, `uses` |
+| `prefaces.json` | `prefaces`: id → title and page in the *Missale Romanum* (2008); `masses`: office key → prefaces printed for that Mass |
+| `rubrics.json` | `notes`: notes shown with the office; `patterns`: each kind of rubric and its status |
 | `antiphons.vulgate.json` | address → antiphon found word for word in the Vulgate |
 
 An address is `key|hour|index`. Psalms are numbered as in the Vulgate; `psalmHebrew` converts.

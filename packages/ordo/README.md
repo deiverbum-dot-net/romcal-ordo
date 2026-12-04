@@ -3,7 +3,7 @@
 [romcal](https://github.com/romcal/romcal) tells you **which day** it is in the Catholic calendar.
 This library tells you **what is read and prayed** on that day:
 
-- **Mass**: reading references from the *Ordo Lectionum Missae* (1981), with later additions;
+- **Mass**: reading references from the *Ordo Lectionum Missae* (1981), with later additions, and the prefaces allowed each day (*Missale Romanum*, 2008);
 - **Liturgy of the Hours**: psalms, canticles, readings, hymns, prayers and where each comes from (*Liturgia Horarum*).
 
 It gives **references, not full texts**. It contains no Bible text, hymn text, patristic reading or prayer. The only texts are fixed formulas and antiphons that match the Vulgate word for word.
@@ -29,6 +29,7 @@ const day = cal['2026-12-03'][0];          // Saint Francis Xavier
 
 const ordo = ordoOf(day);
 ordo.masses;                               // possible Masses, with readings
+ordo.prefaces;                             // ['pastores', 'sancti-1', 'sancti-2', 'adventus-1']
 ordo.office.hours.laudes;                  // Morning Prayer, element by element
 officesOf(day).map((x) => x.tag);          // ['default', 'feria']
 vespersOf(day, cal['2026-12-04'][0]);      // this evening's Vespers
@@ -46,6 +47,8 @@ conclusionOf(prayer.conclusio, 'sexta');   // 'Per Christum Dóminum nostrum.'
 | `ordoOf(day, options?)` | everything for one celebration |
 | `ordoCalendar(calendar)` | everything for a whole year |
 | `massesOf(day)` | Masses and readings |
+| `prefacesOf(day)`, `prefaceData` | prefaces allowed at Mass, first one by default; title and page of each |
+| `rubrics` | notes from the book (`office.notes`) and what the library does with each kind of rubric |
 | `officeOf(day, options?)` | all the hours |
 | `officesOf(day)` | every permitted way to say the office, tagged |
 | `vespersOf(today, tomorrow)` | this evening's Vespers (first Vespers if needed) |
@@ -62,6 +65,7 @@ conclusionOf(prayer.conclusio, 'sexta');   // 'Per Christum Dóminum nostrum.'
 - [Using romcal](docs/ROMCAL.md): day, psalter week, season
 - [Examples](docs/EXAMPLES.md)
 - [Data format](docs/DATA.md)
+- [Rubrics](docs/RUBRICS.md): every kind of rubric in the book, and whether it is handled
 - [Working notes, in French](docs/fr/)
 
 ## Licence

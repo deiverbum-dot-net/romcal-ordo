@@ -1,5 +1,5 @@
 import { GOSPEL_CANTICLE } from './fixed.js';
-import { vulgateAntiphons, hours, lectionary, lectionaryMeta, sanctoral } from './data.js';
+import { prefaceData, rubrics, vulgateAntiphons, hours, lectionary, lectionaryMeta, sanctoral } from './data.js';
 import { LDAY, OLM_COMMONS, ROMCAL_COMMONS, sundayLetter, temporalKeys, tempusKey, volume, weekdayNumber } from './keys.js';
 import { profileOf, suits, type Profile } from './profile.js';
 import type { Commune, DayOrdo, Hour, Mass, MassKind, Office, OfficeElement, OrdoOptions, Reading, ResolvedElement, RomcalCalendar, RomcalDay } from './types.js';
@@ -87,13 +87,52 @@ export function massesOf(d: RomcalDay): Mass[] {
   return out;
 }
 
+// ---- Préfaces ----------------------------------------------------------------
+/** Préfaces des communs des saints, quand la messe n'en a pas de propre. */
+const COMMON_PREFACES: Record<string, string[]> = {
+  martyrum: ['martyres-1', 'martyres-2'], 'unius-martyris': ['martyres-1', 'martyres-2'], pastorum: ['pastores', 'sancti-1', 'sancti-2'],
+  doctorum: ['pastores', 'sancti-1', 'sancti-2'], virginum: ['virgines', 'sancti-1', 'sancti-2'], religiosorum: ['virgines', 'sancti-1', 'sancti-2'],
+  'sanctorum-virorum': ['sancti-1', 'sancti-2'], 'sanctarum-mulierum': ['sancti-1', 'sancti-2'], educatorum: ['sancti-1', 'sancti-2'],
+  'operum-misericordiae': ['sancti-1', 'sancti-2'], apostolorum: ['apostoli-1', 'apostoli-2'], 'beatae-mariae': ['maria-1', 'maria-2'],
+  dedicationis: ['dedicatio-1', 'dedicatio-2'], defunctorum: ['defuncti-1', 'defuncti-2', 'defuncti-3', 'defuncti-4', 'defuncti-5'],
+};
+const nums = (base: string, n: number) => Array.from({ length: n }, (_, i) => `${base}-${i + 1}`);
+/** Préfaces du temps, pour les jours sans préface propre (rubriques du Missel en tête de chaque préface). */
+function seasonPrefaces(d: RomcalDay): string[] {
+  const md = d.date.slice(5), w = d.calendar.weekOfSeason, dow = d.calendar.dayOfWeek;
+  switch (d.seasons[0]) {
+    case 'ADVENT': return [md >= '12-17' ? 'adventus-2' : 'adventus-1'];
+    case 'CHRISTMAS_TIME': return /_after_epiphany$/.test(d.id) ? ['epiphania', ...nums('nativitas', 3)] : nums('nativitas', 3);
+    case 'LENT': return d.id.startsWith('holy_') || d.id.startsWith('palm_') ? ['passio-2'] : w === 5 && dow > 0 ? ['passio-1'] : nums('quadragesima', 4);
+    case 'EASTER_TIME': return [...nums('paschalis', 5), ...(w === 7 || (w === 6 && dow >= 4) ? nums('ascensio', 2) : [])];
+    case 'ORDINARY_TIME': return dow === 0 ? nums('dominicae-per-annum', 8) : nums('communis', 6);
+  }
+  return [];
+}
+/** Préfaces possibles à la messe du jour, la première par défaut : celle du propre, puis du commun, puis du temps. */
+export function prefacesOf(d: RomcalDay): string[] {
+  if (d.id === 'friday_of_the_passion_of_the_lord' || d.id === 'holy_saturday') return [];   // pas de messe (la Vigile pascale appartient au dimanche)
+  const P = prefaceData.masses, out: string[] = [];
+  const add = (l?: string[]) => { for (const x of l ?? []) if (!out.includes(x)) out.push(x); };
+  const t = temporalKeys(d);
+  if (t) { add(P[t.office]); for (const a of t.also ?? []) add(P[a]); }
+  else {
+    add(P[`sancti/${d.date.slice(5)}`]);
+    for (const c of communiaOf(d)) add(COMMON_PREFACES[c.commune]);
+    if (d.id === SATURDAY_MARY) add(COMMON_PREFACES['beatae-mariae']);
+  }
+  // Fériés et mémoires : la préface du temps (aux mémoires, au choix après celle du saint).
+  if (!out.length || isMemorial(d)) add(seasonPrefaces(d.weekday ?? d));
+  return out;
+}
+
 // ---- Office ----------------------------------------------------------------
 /** Catégories d'éléments : chacune est prise en bloc dans la première couche qui la contient. */
 const CAT: Record<string, string> = {
   psalmus: 'psalmi', canticum: 'psalmi', antiphona: 'psalmi', hymnus: 'hymnus', versus: 'versus', 'lectio-prior': 'prior', 'lectio-altera': 'altera',
-  'lectio-brevis': 'brevis', 'responsorium-breve': 'resp-breve', 'antiphona-evangelica': 'ant-ev', preces: 'preces', oratio: 'oratio', evangelium: 'evangelium',
+  'lectio-brevis': 'brevis', 'responsorium-breve': 'resp-breve', 'antiphona-evangelica': 'ant-ev', preces: 'preces', oratio: 'oratio', evangelium: 'evangelium', 'antiphona-finalis': 'finalis',
 };
-const ORDER = ['hymnus', 'psalmi', 'versus', 'prior', 'resp-prior', 'altera', 'resp-altera', 'evangelium', 'te-deum', 'brevis', 'resp-breve', 'ant-ev', 'preces', 'oratio', 'dimissio'];
+const ORDER = ['hymnus', 'psalmi', 'versus', 'prior', 'resp-prior', 'altera', 'resp-altera', 'evangelium', 'te-deum', 'brevis', 'resp-breve', 'ant-ev', 'preces', 'oratio', 'dimissio', 'finalis'];
 const ROMAN: Record<string, number> = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7 };
 /** La condition imprimée (« Tempore paschali », « Dom. II Adventus ») vaut-elle ce jour ? `undefined` : on ne sait pas. */
 function applies(when: string, d: RomcalDay): boolean | undefined {
@@ -108,6 +147,7 @@ function applies(when: string, d: RomcalDay): boolean | undefined {
   if (when === 'triduo-paschali-et-in-sollemnitatibus') return isTriduum(d) || (d.rank === 'SOLEMNITY' && dow !== 0 && !octave);
   if (when === 'in-sollemnitatibus') return d.rank === 'SOLEMNITY' && dow !== 0 && !octave;
   if (when === 'pro-commemoratione') return false;
+  if (when === 'extra-tempus-paschale') return season !== 'EASTER_TIME';
   // Fixée au jeudi, l'Ascension est passée ; là où elle est remise au dimanche, l'autre texte reste proposé.
   if (when === 'post-ascensionem') return true;
   if (when === 'in-nativitate-domini') return md === '12-25';
@@ -320,6 +360,8 @@ export function officeOf(day0: RomcalDay, opt: OrdoOptions = {}): Office {
       if (triduum) layers.push({ key: t!.office, hour: 'vesperae2', only: new Set(['resp-breve']) });
       else if (t?.office.startsWith('pascha/1/') || t?.office === 'pascha/2/dominica') layers.push({ key: 'pascha/1/dominica', hour: 'vesperae2', only: new Set(['resp-breve']) });
       layers.push({ key: `completorium/${v}/${key}` });
+      // Puis une antienne à la Vierge : au choix, sauf au temps pascal (Regina cæli).
+      layers.push({ key: 'antiphonae-finales' });
     } else if (ferial && !reduced) {
       // Mémoires : psalmodie de la férie sauf psaumes propres ; première lecture et petites heures de la férie.
       if (MINOR.has(hour)) { layers.length = 0; ferialLayer(); layers.push({ key: psalter }); }
@@ -384,10 +426,10 @@ export function officeOf(day0: RomcalDay, opt: OrdoOptions = {}): Office {
       l.push(...(list.length ? list : prayer));
     } else l.push(...prayer);
   }
+  // Consignes du livre pour ce jour (data/rubrics.json) : par identifiant romcal ou par clé de l'office.
   const notes: Partial<Record<Hour, string>> = {};
-  if (d.id === 'thursday_of_the_lords_supper') notes.vesperae2 = 'tantum-qui-missae-vespertinae-non-intersunt';
-  if (d.id === 'friday_of_the_passion_of_the_lord') { notes.lectionis = 'cum-populo'; notes.vesperae2 = 'tantum-qui-actioni-liturgicae-non-intersunt'; }
-  if (d.id === 'holy_saturday') { notes.lectionis = 'cum-populo'; notes.completorium = 'tantum-qui-vigiliae-paschali-non-intersunt'; }
+  const keys = [proper, ...main];
+  for (const n of rubrics.notes) if (n.days?.includes(d.id) || n.keys?.some((k) => keys.includes(k))) notes[n.hour] = n.code;
   if (Object.keys(notes).length) office.notes = notes;
   for (const [h, l] of Object.entries(office.hours) as [Hour, ResolvedElement[]][]) {
     for (let i = 0; i < l.length; i++) if (l[i].type === 'psalmus' || l[i].type === 'canticum') {
@@ -408,7 +450,7 @@ export function officeOf(day0: RomcalDay, opt: OrdoOptions = {}): Office {
 }
 /** Tout ce que l'ordo donne pour une célébration de romcal. */
 export function ordoOf(d: RomcalDay, opt?: OrdoOptions): DayOrdo {
-  return { date: d.date, id: d.id, rank: d.rank, sundayCycle: sundayLetter(d), weekdayCycle: weekdayNumber(d), masses: massesOf(d), office: officeOf(d, opt) };
+  return { date: d.date, id: d.id, rank: d.rank, sundayCycle: sundayLetter(d), weekdayCycle: weekdayNumber(d), masses: massesOf(d), prefaces: prefacesOf(d), office: officeOf(d, opt) };
 }
 /** Applique `ordoOf` à un calendrier entier ; plusieurs entrées par date si romcal propose plusieurs célébrations. */
 export function ordoCalendar(cal: RomcalCalendar, opt?: OrdoOptions): Record<string, DayOrdo[]> {
